@@ -6,627 +6,180 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>A Murder Puzzle — Personality &amp; Moral Decision-Making</title>
+<title>Personality Study</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2'%3E%3Cpath d='M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2'/%3E%3Crect x='9' y='3' width='6' height='4' rx='1'/%3E%3C/svg%3E">
 
 <!-- Social Media Preview Meta Tags -->
-<meta name="description" content="A research study on how personality influences the way people respond to moral dilemmas. All responses are anonymous.">
+<meta name="description" content="A study of how people describe their thoughts, feelings and behaviour in everyday life.">
 
 <!-- Open Graph (Facebook, Messenger, Reddit, LinkedIn, Discord, etc.) -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="A Murder Puzzle — How Does Your Personality Affect Moral Decision-Making?">
-<meta property="og:description" content="A research study examining how personality influences the way people respond to moral dilemmas. All responses are anonymous.">
-<!-- IMPORTANT: Replace YOUR-USERNAME and YOUR-REPO below with your actual GitHub Pages URL -->
-<meta property="og:url" content="https://PsychometricLab.github.io/PPS/">
-<meta property="og:image" content="https://PsychometricLab.github.io/PPS/og-preview.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A Murder Puzzle — Personality and Moral Decision-Making">
+<meta property="og:title" content="Personality Study">
+<meta property="og:description" content="A study of how people describe their thoughts, feelings and behaviour in everyday life.">
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A Murder Puzzle — How Does Your Personality Affect Moral Decision-Making?">
-<meta name="twitter:description" content="A research study examining how personality influences the way people respond to moral dilemmas. All responses are anonymous.">
-<meta name="twitter:image" content="https://PsychometricLab.github.io/PPS/og-preview.png">
+<meta name="twitter:title" content="Personality Study">
+<meta name="twitter:description" content="A study of how people describe their thoughts, feelings and behaviour in everyday life.">
 <script>
 (function(){var v='v='+Math.floor(Date.now()/60000);if(location.search.indexOf(v)===-1){location.replace(location.pathname+'?'+v)}})();
 </script>
 <!-- Zoom is intentionally left enabled (pinch, double-tap, and ctrl/trackpad zoom on all devices). -->
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="Prototypical%20Personality%20Scale_files/css2.css" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--primary:#5B6EE1;--primary-dark:#4A5BCB;--primary-light:rgba(91,110,225,.18);--accent:#C9456A;--bg:#0E1117;--bg-card:#161A22;--bg-card2:#1D222C;--text:#ECEEF3;--text-muted:rgba(205,210,222,.72);--text-light:rgba(165,172,190,.5);--border:rgba(255,255,255,.09);--border-light:rgba(255,255,255,.055);--error:#F87171;--error-bg:rgba(248,113,113,.12);--sel-border:#A07830;--sel-text:#E8B860;--heading:'Fraunces',Georgia,serif;--body:'Source Sans 3',-apple-system,sans-serif;--radius:12px;--radius-lg:20px;--shadow-sm:0 1px 2px rgba(0,0,0,.3);--shadow:0 4px 24px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06)}
-html{font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body{font-family:var(--body);color:var(--text);background:var(--bg);min-height:100vh;min-height:100svh;line-height:1.6;overflow-anchor:none}
-#app{overflow-x:hidden;width:100%}
-body.on-results{}
-.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.5rem 16vh;background:var(--bg);position:relative;overflow-x:hidden;overflow-y:visible}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(74,91,203,.18) 0%,transparent 65%),radial-gradient(ellipse 60% 50% at 85% 100%,rgba(74,91,203,.1) 0%,transparent 60%);pointer-events:none}
-.hero::after{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(255,255,255,.018) 39px,rgba(255,255,255,.018) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(255,255,255,.018) 39px,rgba(255,255,255,.018) 40px);pointer-events:none}
-.hero-rule{width:40px;height:2px;background:linear-gradient(90deg,transparent,rgba(146,158,230,.6),transparent);margin:0 auto 1.75rem;border-radius:2px}
-.hero-eyebrow{font-family:var(--body);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(146,158,230,.75);margin-bottom:1.4rem}
-.hero-badge{display:none}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
-.hero h1{font-family:var(--heading);font-size:min(5vw,2.2rem);font-weight:700;line-height:1.1;color:#F0EDF8;margin-bottom:1.25rem;white-space:nowrap;letter-spacing:-.02em}
-.hero-divider{width:56px;height:1px;background:linear-gradient(90deg,transparent,rgba(146,158,230,.5),transparent);margin:0 auto 1.5rem;border-radius:1px}
-.hero-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:1.4rem 2rem 1.5rem;max-width:460px;width:100%;backdrop-filter:blur(10px);box-shadow:0 4px 32px rgba(0,0,0,.25),0 0 0 1px rgba(255,255,255,.04),0 0 60px rgba(91,110,225,.05);margin-bottom:.25rem}
-.hero-sub{font-family:'DM Sans',sans-serif;font-size:1rem;color:rgba(216,220,232,.94);max-width:420px;line-height:1.7;font-weight:400;margin-bottom:.5rem}
-.hero-sub:last-child{margin-bottom:0}
-.hero-meta{display:flex;align-items:center;gap:0;margin:2.25rem 0 2.75rem;font-size:.82rem;color:rgba(185,180,215,.88);border:1px solid rgba(255,255,255,.08);border-radius:100px;padding:.5rem .25rem;background:rgba(255,255,255,.03);backdrop-filter:blur(4px)}
-.hero-meta-item{display:flex;align-items:center;gap:6px;padding:.1rem 1.1rem}
-.hero-meta-item+.hero-meta-item{border-left:1px solid rgba(255,255,255,.08)}
-.hero-meta-item svg{width:14px;height:14px;color:rgba(146,158,230,.7);flex-shrink:0}
-.btn-hero{font-family:var(--body);font-size:.95rem;font-weight:600;letter-spacing:.04em;padding:.95rem 2.8rem;border-radius:100px;border:none;cursor:pointer;color:#fff;background:linear-gradient(135deg,#5B6EE1 0%,#4A5BCB 100%);box-shadow:0 0 0 1px rgba(91,110,225,.35),0 4px 20px rgba(74,91,203,.45),0 1px 3px rgba(0,0,0,.4);transition:all .2s ease;position:relative;overflow:hidden}
-.btn-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,transparent 60%);border-radius:inherit}
-.btn-hero:hover{background:linear-gradient(135deg,#7063DC 0%,#5B50CC 100%);box-shadow:0 0 0 1px rgba(112,99,220,.5),0 6px 28px rgba(74,91,203,.55),0 1px 3px rgba(0,0,0,.4);transform:translateY(-1px)}
-.btn-hero:active{transform:translateY(0)}
-.explainer{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.5rem 14vh;background:var(--bg);position:relative}
-.explainer::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(100,86,212,.12) 0%,transparent 60%);pointer-events:none}
-.explainer-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem 2rem;max-width:540px;width:100%;box-shadow:var(--shadow);animation:fadeIn .5s ease;position:relative;z-index:1}
-.btn-explainer-back{display:block;margin:1.25rem auto 0;background:transparent;border:none;color:var(--text-light);font-family:var(--body);font-size:.85rem;cursor:pointer;padding:.4rem .8rem;opacity:.7;transition:opacity .15s ease;position:relative;z-index:1}
-.btn-explainer-back:hover{opacity:1;color:var(--primary)}
-.explainer h2{font-family:var(--heading);font-size:1.6rem;font-weight:700;margin-bottom:.5rem;color:var(--text)}
-.explainer-sub{font-family:'DM Sans',sans-serif;font-size:1rem;color:rgba(200,196,230,.92);font-weight:400;line-height:1.65;margin-bottom:2rem}
-.explainer-label{font-family:var(--heading);font-size:1rem;font-weight:600;color:var(--text-muted);margin-bottom:1.25rem;font-style:italic}
-.explainer-demo{margin-bottom:2rem}
-.tri-container{position:relative;padding:0 .5rem}
-.tri-numbers{display:flex;justify-content:space-between;margin-bottom:.6rem;position:relative;z-index:2}
-.tri-num{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.9rem;color:var(--text-muted);background:rgba(255,255,255,.06);border:2px solid var(--border);opacity:0;animation:numIn .35s ease forwards}
-.tri-num:nth-child(1){animation-delay:.3s}.tri-num:nth-child(2){animation-delay:.45s}.tri-num:nth-child(3){animation-delay:.6s}.tri-num:nth-child(4){animation-delay:.75s}.tri-num:nth-child(5){animation-delay:.9s}
-@keyframes numIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-.tri-shape{position:relative;height:28px;margin:0 18px;overflow:hidden;opacity:0;animation:triGrow .8s ease 1.15s forwards}
-@keyframes triGrow{from{opacity:0;clip-path:polygon(0% 100%,0% 100%,0% 100%)}to{opacity:1;clip-path:polygon(0% 100%,100% 100%,100% 0%)}}
-.tri-shape-inner{width:100%;height:100%;background:linear-gradient(90deg,rgba(100,86,212,.25),rgba(100,86,212,.7));border-radius:0 4px 4px 0;clip-path:polygon(0% 100%,100% 100%,100% 0%)}
-.tri-labels{display:flex;margin-top:.6rem}
-.tri-label-l,.tri-label-m,.tri-label-r{font-size:.75rem;font-weight:500;color:var(--text-light);opacity:0;animation:numIn .35s ease 1.35s forwards;flex:1}
-.tri-label-l{text-align:left}
-.tri-label-m{text-align:center}
-.tri-label-r{text-align:right;color:var(--primary);font-weight:600}
-.explainer-note{font-size:.88rem;color:var(--text-muted);line-height:1.6;margin:0 0 1.25rem}
-.explainer-note strong{color:var(--text);font-weight:600}
-.survey-shell{max-width:920px;margin:0 auto;padding:0 1.5rem 14vh;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg)}
-.progress-container{padding:1.25rem 0 .75rem;flex-shrink:0;border-bottom:1px solid var(--border-light)}
-.progress-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem}
-.progress-title{font-family:var(--heading);font-size:1.1rem;font-weight:700;color:var(--text);letter-spacing:-.02em;text-transform:none}
-.progress-pct{font-size:.78rem;font-weight:600;color:rgba(146,158,230,.8);letter-spacing:.04em}
-.progress-track{height:4px;background:rgba(255,255,255,.08);border-radius:100px;overflow:hidden}
-.progress-fill{height:100%;background:linear-gradient(90deg,#5B6EE1,#7C8AEA);border-radius:100px;transition:width .6s cubic-bezier(.25,.46,.45,.94)}
-.extent-header{font-family:var(--body);font-size:1.6rem;font-weight:600;text-align:center;color:var(--text);margin:0 0 .15rem;flex-shrink:0}
-.extent-header.hidden{display:none}
-.extent-header.first-load{opacity:0;animation:fadeIn .4s ease .5s forwards}
-.slide-area{flex:1;display:flex;flex-direction:column;justify-content:center;margin-top:15%}
-.content-anchor{position:relative}
-.text-section{position:absolute;bottom:100%;left:0;right:0;padding-bottom:.5rem}
-.scale-section{}
-.question-slide{overflow:hidden}
-.question-slide.first-load{opacity:0;animation:fadeIn .4s ease 1s forwards}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes slideInRight{from{transform:translateX(80px);opacity:0}to{transform:translateX(0);opacity:1}}
-@keyframes slideInLeft{from{transform:translateX(-80px);opacity:0}to{transform:translateX(0);opacity:1}}
-.slide-fwd{animation:slideInRight .25s ease}
-.slide-bwd{animation:slideInLeft .25s ease}
-.item-question{font-family:var(--body);font-size:1.1rem;font-weight:500;line-height:1.5;color:var(--text);text-align:center;margin-bottom:.75rem;text-wrap:balance}
-.item-question-special{font-family:var(--body);font-size:.95rem;font-weight:400;line-height:1.5;color:var(--text-muted);text-align:center;margin-bottom:.35rem;font-style:italic;text-wrap:balance}
-.item-question-special-main{font-family:var(--body);font-size:1.1rem;font-weight:500;line-height:1.5;color:var(--text);text-align:center;margin-bottom:.75rem;text-wrap:balance}
-.scale-wrap{display:flex;flex-direction:column;gap:6px;max-width:400px;margin:0 auto;width:100%}
-.scale-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:.7rem 1.25rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);cursor:pointer;transition:border-color .15s,background .15s;-webkit-tap-highlight-color:transparent;user-select:none;position:relative;overflow:hidden;z-index:0}
-.scale-btn::before{content:'';position:absolute;top:0;left:0;height:100%;width:0;z-index:-1;border-radius:inherit;transition:width .4s cubic-bezier(.25,.46,.45,.94)}
-.scale-btn[data-value="0"]::before{background:rgba(100,86,212,.15)}
-.scale-btn[data-value="1"]::before{background:linear-gradient(90deg,rgba(100,86,212,.1),rgba(100,86,212,.25))}
-.scale-btn[data-value="2"]::before{background:linear-gradient(90deg,rgba(100,86,212,.1),rgba(100,86,212,.35))}
-.scale-btn[data-value="3"]::before{background:linear-gradient(90deg,rgba(100,86,212,.1),rgba(100,86,212,.45))}
-.scale-btn[data-value="4"]::before{background:linear-gradient(90deg,rgba(100,86,212,.1),rgba(100,86,212,.55))}
-@media (hover:hover){.scale-btn:hover{border-color:rgba(146,158,230,.4);background:rgba(255,255,255,.04)}}
-.scale-btn.selected{border-color:rgba(224,184,96,.5);background:var(--bg-card)}
-.scale-btn.selected[data-value="0"]::before{width:2%}
-.scale-btn.selected[data-value="1"]::before{width:25%}
-.scale-btn.selected[data-value="2"]::before{width:50%}
-.scale-btn.selected[data-value="3"]::before{width:75%}
-.scale-btn.selected[data-value="4"]::before{width:100%}
-.scale-num{font-weight:600;font-size:.95rem;color:var(--text);transition:color .15s}
-.scale-lbl{font-size:.95rem;font-weight:400;color:var(--text-muted);line-height:1.3;transition:color .15s}
-.scale-btn.selected .scale-num{color:#E8C870}
-.scale-btn.selected .scale-lbl{color:#C8A850}
-.nav-row{display:flex;justify-content:space-between;align-items:center;padding:1rem 0 1.5rem;flex-shrink:0;gap:1rem;border-top:1px solid var(--border-light)}
-.btn-nav{font-family:var(--body);font-size:.92rem;font-weight:600;padding:.8rem 2rem;border-radius:100px;cursor:pointer;border:none;transition:all .15s ease}
-.btn-next{background:linear-gradient(135deg,#5B6EE1 0%,#4A5BCB 100%);color:#fff;box-shadow:0 0 0 1px rgba(91,110,225,.35),0 2px 12px rgba(74,91,203,.4)}
-.btn-next:hover{background:linear-gradient(135deg,#7063DC 0%,#5B50CC 100%);transform:translateY(-1px);box-shadow:0 0 0 1px rgba(112,99,220,.5),0 4px 18px rgba(74,91,203,.5)}.btn-next:active{transform:translateY(0)}
-.btn-back{background:transparent;color:var(--text-muted);border:1px solid var(--border)}
-.btn-back:hover{background:rgba(255,255,255,.05);color:var(--text);border-color:rgba(255,255,255,.2)}
-.error-msg{background:var(--error-bg);color:var(--error);padding:.65rem 1rem;border-radius:var(--radius);font-size:.82rem;font-weight:500;margin-bottom:.5rem;display:block;visibility:hidden;border:1px solid rgba(248,113,113,.2);text-align:center}
-.error-msg.visible{visibility:visible}
-.results{max-width:640px;margin:0 auto;padding:2.5rem 1.5rem 4rem;animation:fadeIn .5s ease}
-.results h1{font-family:var(--heading);font-size:2rem;font-weight:700;text-align:center;margin-bottom:.5rem;color:var(--text)}
-.results-sub{text-align:center;font-size:1rem;color:var(--text-muted);font-weight:300;margin-bottom:2.5rem;line-height:1.6}
-.dim-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem 1.75rem;margin-bottom:.85rem;box-shadow:var(--shadow-sm)}
-.dim-header{display:flex;justify-content:space-between;align-items:flex-start;gap:.85rem;margin-bottom:.4rem}
-.dim-name{font-family:var(--heading);font-size:1.05rem;font-weight:600;line-height:1.3;text-wrap:balance;flex:1;min-width:0}
-.dim-pct{font-size:1.05rem;font-weight:700;color:var(--primary);white-space:nowrap;flex-shrink:0;line-height:1.3}
-.dim-desc{font-size:.78rem;color:var(--text-muted);line-height:1.5;margin-bottom:.85rem}
-.dim-bar-track{height:6px;background:rgba(255,255,255,.07);border-radius:100px;overflow:hidden}
-.dim-bar-fill{height:100%;border-radius:100px;transition:width 1.2s cubic-bezier(.25,.46,.45,.94)}
-.dim-bar-fd{background:linear-gradient(90deg,#5B4DC7,#7B6FE0)}
-.dim-bar-im{background:linear-gradient(90deg,#E8567F,#F08BA5)}
-.dim-bar-cr{background:linear-gradient(90deg,#8B5CF6,#A78BFA)}
-.dim-bar-iss{background:linear-gradient(90deg,#D97B2B,#F0A854)}
-.dim-bar-iu{background:linear-gradient(90deg,#0EA5E9,#67D4F8)}
-.dim-bar-as{background:linear-gradient(90deg,#DC2626,#F87171)}
-.submitting-overlay{display:none;position:fixed;inset:0;background:rgba(12,18,32,.92);backdrop-filter:blur(8px);z-index:1000;align-items:center;justify-content:center;flex-direction:column}
-.submitting-overlay.visible{display:flex}
-.spinner{width:40px;height:40px;border:2px solid rgba(255,255,255,.1);border-top-color:rgba(146,158,230,.8);border-radius:50%;animation:spin .75s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.spinner-text{margin-top:1rem;color:var(--text-muted);font-size:.9rem;font-weight:400;letter-spacing:.04em}
-@media(max-width:640px){
-  .hero{padding:1.5rem 1.25rem}
-  .hero h1{white-space:nowrap}.hero-sub{font-size:1rem}
-  .hero-eyebrow{font-size:.68rem;margin-bottom:1.2rem}
-  .hero-rule{margin-bottom:1.2rem}
-  .hero-meta{flex-direction:column;gap:0;border-radius:16px;padding:.25rem 0;margin:1.75rem 0 2.25rem}
-  .hero-meta-item{padding:.5rem 1.25rem;width:100%;justify-content:center}
-  .hero-meta-item+.hero-meta-item{border-left:none;border-top:1px solid rgba(255,255,255,.08)}
-  .btn-hero{padding:.9rem 2.2rem;font-size:.95rem;width:100%;max-width:320px}
-  .survey-shell{padding:0 .75rem 0}
-  .extent-header{font-size:1.4rem}
-  .item-question{font-size:1.05rem}
-  .scale-btn{padding:.6rem 1rem}
-  .scale-num{font-size:.88rem}.scale-lbl{font-size:.88rem}
-  .btn-nav{padding:.7rem 1.5rem;font-size:.85rem}
-  .explainer{padding:1.5rem 1.25rem}
-  .explainer-card{padding:1.75rem 1.25rem}
-  .tri-num{width:30px;height:30px;font-size:.78rem}
-  .results{padding:1.5rem 1rem 3rem}
-  .results h1{font-size:1.6rem}
-  .dim-card{padding:1rem .9rem}
-  .dim-header{gap:.6rem;margin-bottom:.35rem}
-  .dim-name{font-size:.92rem;line-height:1.25}
-  .dim-pct{font-size:.92rem}
-  .dim-desc{font-size:.76rem;line-height:1.45;margin-bottom:.7rem}
-}
-@media(max-width:380px){
-  .hero h1{font-size:1.6rem}
-  .extent-header{font-size:1.2rem}
-  .item-question{font-size:.95rem}
-  .scale-btn{padding:.5rem .75rem}
-  .scale-lbl{font-size:.82rem}
-  .tri-num{width:26px;height:26px;font-size:.72rem}
-  .dim-card{padding:.9rem .8rem}
-  .dim-name{font-size:.88rem}
-  .dim-pct{font-size:.88rem}
-  .core-group{padding:1rem .7rem .7rem}
-}
-
-/* Likert colors */
-.likert .scale-btn::before{display:none}
-/* Uniform gold selection + green hover (no per-option colour bias) */
-.likert .scale-btn.selected{border-color:rgba(224,184,96,.55);background:var(--bg-card)}
-.likert .scale-btn.selected .scale-lbl{color:#E8C870}
-@media(hover:hover){.likert .scale-btn:hover{border-color:rgba(124,227,166,.45);background:rgba(255,255,255,.04)}.likert .scale-btn:hover .scale-lbl{color:#7CE3A6}}
-.likert .scale-btn:focus-visible{outline:none}
-.likert .scale-btn:focus-visible .scale-lbl{color:#7CE3A6}
-
-.demo-screen{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem 1.5rem 14vh;background:var(--bg);position:relative}
-.demo-screen::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(100,86,212,.1) 0%,transparent 60%);pointer-events:none}
-.demo-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem 2rem;max-width:500px;width:100%;box-shadow:var(--shadow);animation:fadeIn .5s ease;position:relative;z-index:1}
-.demo-card h2{font-family:var(--heading);font-size:1.6rem;font-weight:700;margin-bottom:.4rem;text-align:center;color:var(--text)}
-.demo-card .demo-sub{font-size:1rem;color:var(--text-muted);font-weight:300;line-height:1.65;margin-bottom:2rem;text-align:center}
-.demo-field{margin-bottom:1.5rem}
-.demo-field label{display:block;font-family:var(--body);font-size:.88rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.45rem}
-.demo-field label .optional{font-weight:400;color:var(--text-light);font-size:.82rem}
-.demo-field input[type="number"],.demo-field select,.demo-field textarea{width:100%;font-family:var(--body);font-size:1rem;padding:.7rem 1rem;border:1px solid var(--border);border-radius:var(--radius);background:rgba(255,255,255,.04);color:var(--text);transition:border-color .15s;outline:none;-webkit-appearance:none;-moz-appearance:none;appearance:none}
-.demo-field input[type="number"]::placeholder{color:var(--text-light)}
-.demo-field select option{background:#1A2540;color:var(--text)}
-.demo-checkbox-field{display:flex;align-items:flex-start;gap:.7rem;margin-bottom:.85rem;cursor:pointer}
-.demo-checkbox-field input[type="checkbox"]{margin-top:.15rem;width:20px;height:20px;flex-shrink:0;cursor:pointer;accent-color:var(--primary)}
-.demo-checkbox-field label{font-size:.9rem;color:var(--text-muted);cursor:pointer;line-height:1.4;font-weight:400;flex:1}
-.demo-field input[type="number"]:focus,.demo-field select:focus,.demo-field textarea:focus{border-color:rgba(146,158,230,.5);background:rgba(255,255,255,.06)}
-.demo-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23A09DB5' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem}
-.demo-field textarea{resize:vertical;min-height:80px;line-height:1.5}
-.demo-field input[type="number"]{-moz-appearance:textfield}
-.demo-field input[type="number"]::-webkit-outer-spin-button,.demo-field input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.demo-error{background:var(--error-bg);color:var(--error);padding:.65rem 1rem;border-radius:var(--radius);font-size:.82rem;font-weight:500;margin-bottom:1rem;display:none;border:1px solid rgba(248,113,113,.2);text-align:center}
-.demo-error.visible{display:block}
-.demo-submit{width:100%;font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:.04em;padding:1rem;border-radius:100px;border:none;cursor:pointer;color:#fff;background:linear-gradient(135deg,#5B6EE1 0%,#4A5BCB 100%);box-shadow:0 0 0 1px rgba(91,110,225,.35),0 4px 20px rgba(74,91,203,.4);transition:all .2s ease;margin-top:.5rem;position:relative;overflow:hidden}
-.demo-submit::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,transparent 60%);border-radius:inherit}
-.demo-submit:hover{background:linear-gradient(135deg,#7063DC 0%,#5B50CC 100%);box-shadow:0 0 0 1px rgba(112,99,220,.5),0 6px 28px rgba(74,91,203,.5);transform:translateY(-1px)}
-.demo-submit:active{transform:translateY(0)}
-.demo-back{display:block;margin:.85rem auto 0;padding:.5rem 1.25rem;background:none;border:none;font-family:var(--body);font-size:.92rem;font-weight:500;color:var(--text-muted);cursor:pointer;border-radius:100px}
-.demo-back:hover{color:var(--text);background:rgba(0,0,0,.04)}
-@media(max-width:640px){
-  .demo-card{padding:1.75rem 1.25rem}
-  .demo-card h2{font-size:1.35rem}
-}
-
-.core-group{position:relative;border:1px solid rgba(232,184,96,.16);border-radius:var(--radius-lg);padding:1.25rem 1rem .9rem;margin-bottom:.85rem;background:linear-gradient(180deg,rgba(232,184,96,.04),rgba(232,184,96,0))}
-.core-group .dim-card{margin-bottom:.6rem}
-.core-group .dim-card:last-child{margin-bottom:0}
-.core-label{font-family:var(--heading);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(232,184,96,.85);text-align:center;margin-bottom:.85rem}
-.btn-compare{display:block;margin:2rem auto .25rem;font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:.01em;padding:1rem 2rem;border-radius:100px;border:1.5px solid rgba(232,184,96,.55);background:linear-gradient(135deg,rgba(232,184,96,.22),rgba(232,184,96,.08));color:#FFE9BD;cursor:pointer;transition:all .2s ease;width:100%;max-width:420px;box-shadow:0 4px 20px rgba(232,184,96,.12)}
-.btn-compare:hover{background:linear-gradient(135deg,rgba(232,184,96,.32),rgba(232,184,96,.14));border-color:rgba(232,184,96,.75);transform:translateY(-1px);box-shadow:0 6px 24px rgba(232,184,96,.2)}
-.btn-compare:active{transform:translateY(0)}
-.compare-page{max-width:640px;margin:0 auto;padding:2rem 1.25rem 4rem;animation:fadeIn .5s ease}
-.compare-page h1{font-family:var(--heading);font-size:1.7rem;font-weight:700;text-align:center;margin-bottom:.5rem;color:var(--text)}
-.compare-sub{text-align:center;font-size:.95rem;color:var(--text-muted);font-weight:300;margin-bottom:2rem;line-height:1.55}
-.chart-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.4rem 1.1rem 1.1rem;margin-bottom:1rem;box-shadow:var(--shadow-sm)}
-.chart-title{font-family:var(--heading);font-size:1rem;font-weight:600;color:var(--text);margin-bottom:.85rem;line-height:1.3}
-.chart-svg{width:100%;height:auto;display:block;overflow:visible}
-.chart-callout{margin-top:.75rem;padding:.65rem .85rem;background:rgba(255,255,255,.03);border:1px solid var(--border-light);border-radius:10px;font-size:.85rem;line-height:1.45}
-.chart-score{color:var(--text);font-weight:600}
-.chart-pct{color:#E8B860;font-weight:700}
-.btn-back-results{display:block;margin:0 auto 1.5rem;background:transparent;border:1px solid var(--border);color:var(--text-muted);font-family:var(--body);font-size:.85rem;cursor:pointer;padding:.55rem 1.2rem;border-radius:100px;transition:all .15s ease}
-.btn-back-results:hover{background:rgba(255,255,255,.04);color:var(--text);border-color:rgba(255,255,255,.2)}
-@media(max-width:640px){
-  .compare-page{padding:1.25rem .75rem 3rem}
-  .compare-page h1{font-size:1.4rem}
-  .chart-card{padding:1.1rem .75rem .85rem}
-  .chart-title{font-size:.92rem}
-  .chart-callout{font-size:.8rem}
-  .core-label{font-size:.72rem}
-}
-
-.psy-page{max-width:760px;margin:0 auto;padding:2rem 1.25rem 4rem;animation:fadeIn .5s ease}
-.psy-page h1{font-family:var(--heading);font-size:1.7rem;font-weight:700;text-align:center;margin-bottom:.5rem;color:var(--text)}
-.psy-h2{font-family:var(--heading);font-size:1.15rem;font-weight:600;color:var(--text);margin:2rem 0 .35rem;border-bottom:1px solid var(--border-light);padding-bottom:.4rem}
-.psy-h3{font-family:var(--heading);font-size:.95rem;font-weight:600;color:rgba(220,215,235,.92);margin:1.25rem 0 .5rem}
-.psy-note{font-size:.85rem;color:var(--text-muted);font-weight:300;line-height:1.5;margin-bottom:.75rem}
-.psy-note em{font-style:italic;color:rgba(220,215,235,.85)}
-.psy-note-lg{font-size:.95rem;color:var(--text-muted);font-weight:300;line-height:1.55;margin-bottom:1rem}
-.irt-legend-list{list-style:none;margin:.1rem 0 .9rem;padding:0;font-size:.85rem;color:var(--text-muted);font-weight:300;line-height:1.6}
-.irt-legend-list li{padding:.05rem 0}
-.theta-glyph{font-family:Cambria,'Times New Roman',Georgia,serif;font-style:italic}
-.psy-table{width:100%;border-collapse:collapse;margin-bottom:1rem;font-family:var(--body);font-size:.85rem;background:rgba(255,255,255,.02);border:1px solid var(--border-light);border-radius:8px;overflow:hidden}
-.psy-table thead th{background:rgba(255,255,255,.04);color:rgba(220,215,235,.85);font-weight:600;text-align:left;padding:.55rem .7rem;font-size:.8rem;letter-spacing:.02em;border-bottom:1px solid var(--border-light)}
-.psy-table tbody td{padding:.5rem .7rem;border-bottom:1px solid rgba(255,255,255,.04);color:var(--text);vertical-align:top}
-.psy-table tbody tr:last-child td{border-bottom:none}
-.psy-table tbody tr:hover{background:rgba(255,255,255,.02)}
-.psy-table-compact{font-size:.78rem}
-.psy-table-compact th,.psy-table-compact td{padding:.35rem .5rem}
-.btn-psychometrics{display:block;margin:1rem auto .25rem;font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:.01em;padding:1rem 2rem;border-radius:100px;border:1.5px solid rgba(232,184,96,.55);background:linear-gradient(135deg,rgba(232,184,96,.22),rgba(232,184,96,.08));color:#FFE9BD;cursor:pointer;transition:all .2s ease;width:100%;max-width:420px;box-shadow:0 4px 20px rgba(232,184,96,.12)}
-.btn-psychometrics:hover{background:linear-gradient(135deg,rgba(232,184,96,.32),rgba(232,184,96,.14));border-color:rgba(232,184,96,.75);transform:translateY(-1px);box-shadow:0 6px 24px rgba(232,184,96,.2)}
-@media(max-width:640px){
-  .psy-page{padding:1.25rem .65rem 3rem}
-  .psy-page h1{font-size:1.4rem}
-  .psy-h2{font-size:1rem}
-  .psy-h3{font-size:.88rem}
-  .psy-table{font-size:.78rem}
-  .psy-table thead th{padding:.4rem .45rem;font-size:.72rem}
-  .psy-table tbody td{padding:.4rem .45rem}
-  .psy-table-compact{font-size:.7rem}
-  .psy-table-compact th,.psy-table-compact td{padding:.3rem .35rem}
-}
-
-.btn-back-bottom{display:block;margin:1.75rem auto 0;font-family:var(--body);font-size:.95rem;font-weight:600;padding:.85rem 1.75rem;border-radius:100px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.04);color:#E8E4F4;cursor:pointer;transition:all .2s ease;width:100%;max-width:420px}
-.btn-back-bottom:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);transform:translateY(-1px)}
-.btn-hub{display:block;margin:.85rem auto;font-family:var(--body);font-size:1.05rem;font-weight:600;letter-spacing:.01em;padding:1.1rem 1.5rem;border-radius:14px;border:1.5px solid rgba(155,141,255,.4);background:linear-gradient(135deg,rgba(123,111,224,.16),rgba(123,111,224,.05));color:#E0D9FF;cursor:pointer;transition:all .2s ease;width:100%;max-width:480px;text-align:center;box-shadow:0 4px 18px rgba(123,111,224,.1)}
-.btn-hub:hover{background:linear-gradient(135deg,rgba(123,111,224,.28),rgba(123,111,224,.14));border-color:rgba(155,141,255,.7);transform:translateY(-1px);box-shadow:0 6px 24px rgba(123,111,224,.2)}
-.btn-hub-desc{font-size:.8rem;font-weight:400;color:var(--text-muted);margin-top:.3rem;letter-spacing:0;text-transform:none}
-.psy-hub{max-width:520px;margin:0 auto;padding:2.5rem 1.25rem 4rem;animation:fadeIn .5s ease;text-align:center}
-.psy-hub h1{font-family:var(--heading);font-size:1.7rem;font-weight:700;margin-bottom:.5rem;color:var(--text)}
-.psy-hub-sub{font-size:.95rem;color:var(--text-muted);font-weight:300;margin-bottom:2rem;line-height:1.55}
-.psy-hub-text{margin:1.75rem auto 1.25rem;max-width:480px;text-align:left;font-size:.85rem;color:var(--text-muted);line-height:1.65;font-weight:300}
-.psy-hub-text p{margin-bottom:1rem}
-.psy-hub-text p:last-child{margin-bottom:0}
-.cfa-diagram-card{background:rgba(255,255,255,.02);border:1px solid var(--border-light);border-radius:10px;padding:1rem .75rem;margin:1rem 0 1.25rem;overflow-x:auto}
-.cfa-diagram-card svg{display:block;width:100%;height:auto;max-width:100%}
-.cfa-diagram-title{font-family:var(--heading);font-size:.95rem;font-weight:600;color:rgba(220,215,235,.92);margin-bottom:.5rem;text-align:center}
-.cfa-estimator-note{font-size:.78rem;color:var(--text-muted);font-style:italic;margin-bottom:.85rem;text-align:center}
-
-.irt-item{background:rgba(255,255,255,.025);border:1px solid var(--border-light);border-radius:10px;padding:1rem .9rem .85rem;margin-bottom:.85rem}
-.irt-item-text{font-family:var(--body);font-size:.92rem;font-weight:500;color:var(--text);line-height:1.4;margin-bottom:.4rem}
-.irt-item-params{margin-bottom:.6rem;margin-top:.1rem;line-height:1.45;color:var(--text-muted);overflow:hidden}
-.irt-item-params::after{content:"";display:table;clear:both}
-.irt-fac-name{float:left;font-size:.83rem;font-weight:600;color:rgba(232,184,96,.85);letter-spacing:.01em;max-width:55%}
-.irt-pp{float:right;font-size:.84rem;color:rgba(220,215,235,.88);font-variant-numeric:tabular-nums;text-align:right}
-.irt-pp em{font-style:italic;color:rgba(255,233,189,.95)}
-@media(max-width:480px){
-  .irt-fac-name{float:none;display:block;font-size:.78rem;max-width:100%;margin-bottom:.2rem}
-  .irt-pp{float:none;display:block;text-align:left;font-size:.78rem}
-}
-.lgnd-sw{display:inline-block;width:.65rem;height:.65rem;border-radius:2px;margin:0 .15rem 0 .25rem;vertical-align:baseline;position:relative;top:1px}
-
-.cfa-tabs{display:flex;gap:.4rem;margin:1rem 0 1.25rem;background:rgba(255,255,255,.03);border:1px solid var(--border-light);border-radius:100px;padding:.3rem}
-.cfa-tab{flex:1;font-family:var(--body);font-size:.85rem;font-weight:600;letter-spacing:.01em;padding:.55rem .85rem;border-radius:100px;border:none;background:transparent;color:var(--text-muted);cursor:pointer;transition:all .2s ease}
-.cfa-tab:hover{color:var(--text)}
-.cfa-tab-active{background:linear-gradient(135deg,rgba(232,184,96,.22),rgba(232,184,96,.1));color:#FFE9BD;box-shadow:0 2px 8px rgba(232,184,96,.15)}
-.cfa-view{display:none}
-.cfa-view-active{display:block;animation:fadeIn .3s ease}
-@media(max-width:640px){
-  .cfa-tab{font-size:.78rem;padding:.5rem .55rem}
-}
-.tif-chart-card{background:rgba(255,255,255,.025);border:1px solid var(--border-light);border-radius:10px;padding:1rem .9rem .85rem;margin-bottom:.85rem}
-.tif-chart-title{font-family:var(--heading);font-size:.95rem;font-weight:600;color:var(--text);margin-bottom:.5rem;line-height:1.3}
-.tif-chart-meta{font-size:.78rem;color:var(--text-muted);margin-bottom:.3rem}
-.tif-legend{font-size:.78rem;color:var(--text-muted);margin-top:.4rem;line-height:1.5}
-.tif-legend-line{display:inline-block;width:18px;height:2px;background:#7B6FE0;vertical-align:middle;margin:0 .25rem 0 .35rem;position:relative;top:-1px}
-.tif-legend-line.dashed{background:none;border-top:1.5px dashed rgba(180,175,210,0.55)}
-.tif-section-intro{font-size:.85rem;color:var(--text-muted);font-weight:300;line-height:1.55;margin:1.5rem 0 1rem}
-
-/* ===========================================================
-   NEW: Statement-card item layout (replaces .scale-btn flow)
-   =========================================================== */
-.item-area{
-  flex:1;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  padding:1.5rem 0;
-}
-.item-area.first-load{opacity:0;animation:fadeIn .5s ease .25s forwards}
-.item-area.slide-fwd{animation:slideInRight .28s ease}
-.item-area.slide-bwd{animation:slideInLeft .28s ease}
-
-.item-center{
-  width:100%;
-  max-width:880px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  margin:0 auto;
-  position:relative;
-}
-
-/* Prompt row hidden — items stand alone */
-.item-prompt{display:none}
-
-.stmt-stack{
-  display:flex;
-  flex-direction:column;
-  gap:.15rem;
-  width:100%;
-  max-width:880px;
-  margin:0 auto;
-}
-
-.stmt-card{
-  position:relative;
-  display:block;
-  padding:.55rem 1rem;
-  background:transparent;
-  border:none;
-  border-radius:0;
-  cursor:pointer;
-  user-select:none;
-  -webkit-tap-highlight-color:transparent;
-  transition:none;
-}
-/* No card chrome — text-only treatment */
-.stmt-card::before{display:none}
-.stmt-indicator{display:none}
-.stmt-check{display:none}
-
-.stmt-card:focus-visible{outline:none}
-.stmt-card:focus-visible .stmt-text{color:#7CE3A6}
-
+*{box-sizing:border-box}
+:root{--paper:#faf9f5;--ink:#232622;--wine:#872c37;--line:#c9c8bf;--muted:#5e625d;--serif:Georgia,"Times New Roman",serif}
+body{background:var(--paper);color:var(--ink);margin:0;font:17px/1.6 Arial,Helvetica,sans-serif}
+main{width:min(1080px,88%);margin:auto;min-height:100svh;display:flex;flex-direction:column;outline:none}
+header,.brand,.begin,.nav,.yn-row{display:flex;align-items:center}
+header{justify-content:space-between;padding:32px 0 23px;border-bottom:1px solid currentColor;gap:20px}
+.brand{font:22px/1.12 var(--serif);letter-spacing:-.02em;gap:14px}
+.brand svg{color:var(--wine);flex:none}
+.label{color:var(--wine);text-transform:uppercase;font:bold 12px/1.4 Arial;letter-spacing:.14em}
+header .label{white-space:nowrap}
+.cover{display:grid;grid-template-columns:55% 37%;justify-content:space-between;align-items:center;flex:1;padding:65px 0}
+.maze{width:100%;color:#32332e}
+h1,h2,p{margin:0}
+h1,.demo-card h2{font:normal 42px/1.14 var(--serif);letter-spacing:-.028em;text-wrap:balance}
+.cover h1{font-size:clamp(50px,6.85vw,84px);line-height:1;letter-spacing:-.055em}
+em{color:var(--wine);font-weight:400}
+.intro p{max-width:510px;color:#454942}
+.intro .lead{font:clamp(23px,2.1vw,28px)/1.32 var(--serif);letter-spacing:-.014em;margin:28px 0 17px;color:var(--ink);max-width:540px}
+.begin{gap:22px;margin-top:36px;color:var(--muted);font-size:14px}
+kbd{font:inherit;border:1px solid var(--line);border-bottom-width:2px;padding:3px 6px;border-radius:4px}
+button,input,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:3px;padding:12px 18px;min-height:48px}
+button{cursor:pointer;touch-action:manipulation;font-size:16px;line-height:1.4}
+:focus-visible:not(main){outline:3px solid #28648b;outline-offset:4px}
+#btnStart,#btnNext,.demo-submit{background:var(--wine);color:white;border:none;padding:15px 25px;font-weight:600}
+#btnStart:after,#btnNext:after,#btnBack:before{content:"";display:inline-block;width:21px;height:14px;vertical-align:-2px;background:currentColor;margin-left:26px;clip-path:polygon(0 44%,85% 44%,61% 8%,67% 0,100% 50%,67% 100%,61% 92%,85% 56%,0 56%)}
+#btnBack:before{transform:rotate(180deg);margin:0 12px 0 0}
+main:not(.welcome){max-width:940px}
+main:not(.welcome) header{border:0}
+.track{display:flex;gap:6px}
+.track div{flex:1;background:#e1dfd8}
+.track i{display:block;height:4px;background:var(--wine)}
+.question,.demo-screen,.thanks{width:min(100%,720px);margin:auto;padding:clamp(34px,7vh,80px) 0}
+.demo-screen{padding:32px 0;margin:0 auto}
+.question.likert h1{font-size:clamp(21px,2.4vw,26px);line-height:1.35;letter-spacing:-.01em;text-wrap:pretty}
+.question p,.demo-sub,.thanks p{margin-top:16px}
+.choices{margin-top:30px;border-top:1px solid var(--line)}
+.choices button{display:flex;align-items:center;gap:17px;width:100%;border:none;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:19px 16px;font-size:18px;line-height:1.45}
+.likert .choices button{padding-block:14px}
+.choices button:before{content:"";flex:none;width:18px;height:18px;box-sizing:border-box;border:1.5px solid #797972;border-radius:50%}
+.choices .selected,.yn-btn.selected{color:#6d1b29;background:#f3e7e6}
+.choices .selected:before{border-color:var(--wine);background:var(--wine);box-shadow:inset 0 0 0 4px #f3e7e6}
+.nav{justify-content:space-between;margin-top:32px}
+#btnBack{border:0;padding-left:0;order:-1}
 @media(hover:hover){
-  .stmt-card:hover .stmt-text{color:#7CE3A6}    /* soft green on hover */
+.choices button:not(.selected):hover,.yn-btn:not(.selected):hover{background:#eeede6}
+#btnStart:hover,#btnNext:hover,.demo-submit:hover{background:#641d2a}
+#btnBack:hover{text-decoration:underline}
 }
-.stmt-card:active .stmt-text{opacity:.8}
-
-.stmt-card.selected .stmt-text{
-  color:#E8C870;
+.error-msg,.demo-error{display:none;color:#a42020;margin-top:15px}
+.visible{display:block}
+.error-state{color:#a42020}
+.demo-screen{max-width:620px}
+.demo-field{margin:17px 0}
+label{display:block;margin-bottom:6px;font-weight:bold;font-size:16px}
+input,select{width:100%;padding:9px 12px;background:white}
+.yn-row{gap:8px}
+.yn-btn{min-width:96px}
+.yn-btn.selected{border-color:var(--wine);background:var(--wine);color:white}
+.submitting-overlay{display:none;position:fixed;inset:0;background:var(--paper);place-items:center;font:26px var(--serif)}
+.submitting-overlay.visible{display:grid}
+.spinner{display:none}
+@media(pointer:coarse){.begin span{display:none}}
+@media(max-width:800px){
+.cover{grid-template-columns:60% 35%}
+.cover h1{font-size:6.9vw}
 }
-
-.stmt-text{
-  display:block;
-  width:100%;
-  margin:0 auto;                  /* keep centered even when JS sets a max-width */
-  font-family:var(--body);
-  font-size:1.05rem;
-  font-weight:400;
-  line-height:1.55;
-  color:#FFFFFF;                  /* white at rest */
-  text-align:center;
-  white-space:normal;             /* always allow wrapping; JS unifyStmtWrap keeps it uniform */
-  text-wrap:balance;              /* balance the lines when wrapping */
-  transition:color .15s ease;
+@media(max-width:680px){
+body{font-size:16px}
+header{padding:20px 0 16px}
+.brand{font-size:19px;gap:10px}
+.brand svg{width:28px}
+.welcome header .label{display:none}
+.label{font-size:11px}
+.cover{display:flex;flex-direction:column;justify-content:center;padding:28px 0 34px;gap:20px}
+.maze{order:-1;width:min(40vw,20svh)}
+.cover h1{font-size:11.7vw}
+.intro .lead{font-size:22px;margin:19px 0 13px}
+.begin{margin-top:24px}
+h1,.demo-card h2{font-size:32px}
+.question{margin:0 auto}
+.choices button,.likert .choices button{padding:15px 6px;gap:12px;font-size:16px}
+.nav{margin-top:24px}
+#btnStart,#btnNext{padding:14px 19px}
 }
-
-/* Tighter mobile tweaks */
-@media(max-width:640px){
-  .item-area{padding:1rem 0}
-  .stmt-card{padding:.55rem .5rem}
-  .stmt-text{
-    font-size:1rem;
-    line-height:1.5;
-    white-space:normal;    /* mobile: allow wrapping; text-wrap:balance + JS unify keep it tidy */
-  }
+.question.pps .choices button > span{
+  display:block;flex:1 1 0;min-width:0;text-align:center;
+  white-space:normal;text-wrap:balance;overflow-wrap:anywhere
 }
-@media(max-width:380px){
-  .stmt-card{padding:.5rem .35rem}
-  .stmt-text{font-size:.95rem}
+.question{margin:0 auto;padding:16px 0 24px;flex:none}
+.question .choices{margin-top:20px}
+.question p{margin-top:10px}
+@media(max-width:680px),(max-height:740px){
+  .question{padding-top:12px}
+  .question:is(.pps,.npi) h1{font-size:clamp(24px,6vw,30px)}
+  .question p{line-height:1.4;margin-top:8px}
+  .question .choices{margin-top:14px}
 }
-
-/* New explainer styles */
-.explainer-eyebrow{font-family:var(--body);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(146,158,230,.8);margin-bottom:1rem;text-align:center}
-.explainer-demo-v2{display:flex;flex-direction:column;gap:.4rem;margin:0 0 1.5rem;background:rgba(0,0,0,.18);padding:1rem .85rem;border-radius:14px;border:1px solid rgba(255,255,255,.04)}
-.demo-stmt{display:flex;align-items:center;gap:.65rem;padding:.6rem .7rem;border-radius:9px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.05);font-size:.85rem;color:rgba(200,196,230,.78);line-height:1.35;transition:none;text-align:left}
-.demo-stmt span:last-child{flex:1}
-.demo-dot{flex-shrink:0;width:13px;height:13px;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.02);position:relative}
-.demo-stmt.is-selected{background:linear-gradient(135deg,rgba(232,184,96,.1),rgba(232,184,96,.03));border-color:rgba(232,184,96,.55);color:#F5E9CC;animation:demoPulse 2.2s ease-in-out 1s infinite}
-.demo-stmt.is-selected .demo-dot{border-color:rgba(232,184,96,.85);background:linear-gradient(135deg,#F0C878,#D9A040);box-shadow:0 0 0 3px rgba(232,184,96,.12)}
-.demo-stmt.is-selected .demo-dot::after{content:'';position:absolute;inset:2px;border-radius:50%;background:linear-gradient(135deg,rgba(28,20,8,.4),transparent)}
-@keyframes demoPulse{0%,100%{box-shadow:0 0 0 0 rgba(232,184,96,0)}50%{box-shadow:0 0 0 4px rgba(232,184,96,.08)}}
-
-</style>
-<style>
-/* ===== Added: dilemma, thank-you, yes/no, welcome-title screens ===== */
-.hero h1.hero-puzzle{white-space:normal;font-size:clamp(1.7rem,6vw,2.4rem)}
-.dilemma-screen{max-width:760px;margin:0 auto;padding:0 1.5rem 16vh;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg)}
-.dilemma-body{flex:1;padding:1.5rem 0 0}
-.dilemma-title{font-family:var(--heading);font-size:1.7rem;font-weight:700;color:var(--text);text-align:center;margin:.5rem 0 1.4rem;text-wrap:balance;letter-spacing:-.02em}
-.dilemma-scenario{font-size:1.02rem;line-height:1.75;color:var(--text);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.4rem 1.5rem;margin-bottom:1.6rem;box-shadow:var(--shadow-sm)}
-.dilemma-prompt{font-size:1.02rem;font-weight:600;color:var(--text);text-align:center;margin-bottom:.35rem}
-.dilemma-prompt.error-state{color:var(--error)}
-.dilemma-prompt.error-state+.stmt-stack .stmt-text{color:var(--error)}
-@media(max-width:640px){.dilemma-screen{padding:0 1rem 0}.dilemma-title{font-size:1.4rem}.dilemma-scenario{font-size:.96rem;padding:1.1rem 1.15rem}}
-.thankyou-screen{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:2rem 1.5rem;background:var(--bg);text-align:center}
-.thankyou-card{max-width:480px;animation:fadeIn .5s ease}
-.thankyou-card h1{font-family:var(--heading);font-size:2rem;font-weight:700;color:var(--text);margin:.4rem 0 .85rem;letter-spacing:-.02em}
-.thankyou-id{display:inline-flex;flex-direction:column;align-items:center;gap:.3rem;margin:0 auto 1.4rem;padding:.75rem 1.4rem;border:1px solid var(--border);border-radius:14px;background:rgba(255,255,255,.6);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted)}
-.thankyou-id span{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1.15rem;font-weight:600;letter-spacing:.02em;text-transform:none;color:var(--text);user-select:all;-webkit-user-select:all}
-.thankyou-card p.thankyou-results{margin-bottom:1.2rem}
-.thankyou-card p{font-size:1.05rem;color:var(--text-muted);line-height:1.65;margin-bottom:2rem}
-.thankyou-check{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#22A822,#4ACA4A);color:#fff;font-size:2rem;display:flex;align-items:center;justify-content:center;margin:0 auto 1.1rem;box-shadow:0 6px 24px rgba(34,168,34,.35)}
-.yn-row{display:flex;gap:.75rem;margin-top:.45rem}
-.yn-btn{flex:1;font-family:var(--body);font-size:1rem;font-weight:600;padding:.85rem;border-radius:100px;border:1.5px solid var(--border);background:var(--bg-card);color:var(--text-muted);cursor:pointer;transition:all .15s ease;-webkit-tap-highlight-color:transparent}
-.yn-btn:hover{border-color:rgba(146,158,230,.4);color:var(--text)}
-.yn-btn.selected{border-color:rgba(100,86,212,.75);background:rgba(100,86,212,.16);color:#C7BEF7}
-.progress-seg-track{display:flex;gap:6px}
-.progress-seg{flex:1;height:4px;background:rgba(255,255,255,.08);border-radius:100px;overflow:hidden}
-.progress-seg-fill{height:100%;background:linear-gradient(90deg,#5B6EE1,#7C8AEA);border-radius:100px;transition:width .6s cubic-bezier(.25,.46,.45,.94)}
-.anon-note{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.1rem;padding:.5rem .95rem;border-radius:100px;background:rgba(100,86,212,.12);border:1px solid rgba(100,86,212,.32);font-size:.84rem;color:#C7BEF7;font-weight:500;line-height:1.3;text-align:left}
-.anon-note svg{flex-shrink:0}
-
-/* --- Float-top header (keeps statements/question centered; instructions & error grow upward) --- */
-.item-float-top{position:static;display:flex;flex-direction:column;align-items:center;width:100%;padding-bottom:.55rem}
-.item-anchor{width:100%;display:flex;flex-direction:column;align-items:center}
-.stmt-anchor{position:relative;width:100%}
-.pps-instr-pin{position:absolute;left:0;right:0;bottom:100%}
-.pps-instr-pin.in-flow{position:static}
-.pps-instruction{text-align:center;max-width:600px;margin:0 auto 1.15rem;font-size:1.05rem;font-weight:500;color:var(--text);line-height:1.55;text-wrap:balance}
-.item-note{font-size:1rem;color:var(--text);font-style:italic;line-height:1.5;text-align:center;max-width:560px;margin:0 auto 1.1rem;padding:.6rem .95rem;background:rgba(255,255,255,.045);border:1px solid var(--border-light);border-radius:10px;text-wrap:balance}
-@media(max-width:640px){.pps-instruction{font-size:.98rem}}
-</style>
-
-<style>
-/* =================== PROFESSIONAL WHITE THEME =================== */
-:root{
-  --bg:#FBFBFD;--bg-card:#FFFFFF;--bg-card2:#F2F3F7;
-  --text:#1C2024;--text-muted:#5A6270;--text-light:#8A92A0;
-  --border:#E3E6EB;--border-light:#EDEFF3;
-  --primary:#5360E0;--primary-dark:#4450C8;--primary-light:rgba(83,96,224,.12);
-  --error:#DC2626;--error-bg:#FEF2F2;
-  --shadow-sm:0 1px 2px rgba(20,25,40,.06);
-  --shadow:0 6px 24px rgba(20,25,40,.08),0 0 0 1px rgba(20,25,40,.04);
-}
-body{background:var(--bg);color:var(--text)}
-
-/* hero */
-.hero{background:var(--bg)}
-.hero::before{background:radial-gradient(ellipse 80% 55% at 50% 0%,rgba(83,96,224,.06) 0%,transparent 65%)}
-.hero::after{background-image:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(20,25,40,.018) 39px,rgba(20,25,40,.018) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(20,25,40,.018) 39px,rgba(20,25,40,.018) 40px)}
-.hero h1{color:var(--text)}
-.hero-eyebrow{color:var(--primary-dark)}
-.hero-rule{background:linear-gradient(90deg,transparent,rgba(83,96,224,.45),transparent)}
-.hero-divider{background:linear-gradient(90deg,transparent,rgba(83,96,224,.35),transparent)}
-.hero-card{background:#FFFFFF;border:1px solid var(--border);backdrop-filter:none;box-shadow:0 4px 24px rgba(20,25,40,.07),0 0 0 1px rgba(20,25,40,.03)}
-.hero-sub{color:#3A4250}
-.hero-meta{color:#4A5260;border:1px solid var(--border);background:#FFFFFF;backdrop-filter:none}
-.hero-meta-item+.hero-meta-item{border-left:1px solid var(--border)}
-.hero-meta-item svg{color:var(--primary)}
-@media(max-width:640px){.hero-meta-item+.hero-meta-item{border-left:none;border-top:1px solid var(--border)}}
-
-/* progress */
-.progress-track,.progress-seg{background:#E6E8EE}
-.progress-pct{color:var(--primary-dark)}
-
-/* likert buttons */
-.scale-btn{background:#FFFFFF;border:1px solid var(--border)}
-.scale-lbl{color:#39414E}
-@media(hover:hover){.scale-btn:hover{border-color:rgba(83,96,224,.4);background:#F5F6FA}}
-.likert .scale-btn.selected{border-color:var(--primary);background:rgba(83,96,224,.07)}
-.likert .scale-btn.selected .scale-lbl{color:var(--primary-dark)}
-@media(hover:hover){.likert .scale-btn:hover{border-color:rgba(83,96,224,.45);background:#F5F6FA}.likert .scale-btn:hover .scale-lbl{color:var(--primary-dark)}}
-.likert .scale-btn:focus-visible .scale-lbl{color:var(--primary-dark)}
-
-/* statement cards (text-only -> add soft selected pill on white) */
-.stmt-card{border-radius:10px;transition:background .15s ease}
-.stmt-text{color:#2A2F37}
-@media(hover:hover){.stmt-card:hover .stmt-text{color:var(--primary-dark)}}
-.stmt-card:focus-visible .stmt-text{color:var(--primary-dark)}
-.stmt-card.selected{background:rgba(83,96,224,.09)}
-.stmt-card.selected .stmt-text{color:var(--primary-dark)}
-
-/* dilemma */
-.dilemma-scenario{background:#FFFFFF;border:1px solid var(--border);color:var(--text);box-shadow:0 2px 12px rgba(20,25,40,.05)}
-
-
-/* per-item note callout */
-.item-note{background:#EEF0F6;border:1px solid var(--border);color:#2A2F37}
-
-/* demographics */
-.demo-card{background:#FFFFFF;border:1px solid var(--border);box-shadow:var(--shadow)}
-.demo-screen::before{background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(83,96,224,.05) 0%,transparent 60%)}
-.demo-field input[type="number"],.demo-field select,.demo-field textarea{background:#FFFFFF;border:1px solid var(--border);color:var(--text)}
-.demo-field input[type="number"]:focus,.demo-field select:focus,.demo-field textarea:focus{border-color:var(--primary);background:#FFFFFF}
-.demo-field select option{background:#FFFFFF;color:var(--text)}
-.demo-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235A6270' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
-
-/* yes/no */
-.yn-btn{background:#FFFFFF;border:1.5px solid var(--border);color:#5A6270}
-.yn-btn:hover{border-color:rgba(83,96,224,.4);color:var(--text)}
-.yn-btn.selected{border-color:var(--primary);background:rgba(83,96,224,.1);color:var(--primary-dark)}
-
-/* nav back */
-.btn-back{border:1px solid var(--border);color:#5A6270}
-.btn-back:hover{background:#F2F3F7;color:var(--text);border-color:#C8CDD6}
-
-/* errors */
-.error-msg{background:var(--error-bg);color:var(--error);border:1px solid rgba(220,38,38,.25)}
-.demo-error{background:var(--error-bg);color:var(--error);border:1px solid rgba(220,38,38,.25)}
-
-/* submit overlay */
-.submitting-overlay{background:rgba(255,255,255,.94)}
-.spinner{border:2px solid rgba(20,25,40,.12);border-top-color:var(--primary)}
-
-/* thank-you */
-.thankyou-card p{color:var(--text-muted)}
-
-/* =================== STAGGERED DILEMMA INTRO ANIMATION =================== */
-@keyframes dZoom{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
-@keyframes dUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-.dilemma-title{animation:dZoom .6s cubic-bezier(.22,.61,.36,1) both}
-.dilemma-scenario{animation:dUp .55s ease .38s both}
-.dilemma-prompt{animation:dUp .45s ease .72s both}
-.dilemma-screen .stmt-card{animation:dUp .45s ease both}
-.dilemma-screen .stmt-card:nth-child(1){animation-delay:.92s}
-.dilemma-screen .stmt-card:nth-child(2){animation-delay:1.06s}
-
-.demo-field select{-webkit-appearance:menulist!important;-moz-appearance:menulist!important;appearance:menulist!important;background-image:none!important;padding-right:1rem!important}
-/* === Scroll room: full screen of pull-up space ONLY on the 3 moral-dilemma screens === */
-@media(max-width:640px){
-  .dilemma-screen{min-height:200svh;padding-bottom:100svh}
-  .survey-shell{padding-bottom:calc(1.5rem + env(safe-area-inset-bottom,0px))}
-  .demo-screen,.hero,.explainer,.thankyou-screen{padding-bottom:calc(2rem + env(safe-area-inset-bottom,0px))}
-}
-/* NPI buttons + instructions page */
-.npi-wrap{max-width:520px}
-.npi-wrap .scale-btn{padding:.9rem 1.25rem;text-align:center}
-.npi-wrap .scale-lbl{font-size:1rem;line-height:1.45;color:#2A2F37}
-.instr-plain{max-width:33.5rem;width:fit-content;margin:0 auto;text-align:left}
-.instr-text{font-size:1.05rem;font-weight:600;line-height:1.55;color:var(--text);text-align:left;margin-bottom:1.1rem}
-.instr-list{font-size:1.05rem;font-weight:400;line-height:1.6;color:var(--text);text-align:left;list-style:disc outside;padding-left:1.4rem}
-.instr-list li{margin-bottom:.9rem;padding-left:.2rem;text-wrap:balance}
-.instr-list li::marker{color:var(--primary)}
-.instr-list li:last-child{margin-bottom:0}
-@media(max-width:640px){.instr-text,.instr-list{font-size:.98rem}.npi-wrap .scale-lbl{font-size:.95rem}}
-</style>
-</head>
-<body>
-<div id="app"><div class="hero"><h1 class="hero-puzzle">A Murder Puzzle</h1><div class="hero-card"><p class="hero-sub">This study examines the link between personality and how people respond to moral dilemmas.</p><p class="hero-sub" style="margin-top:0.6rem;font-size:.95rem">You’ll be presented with 3 moral dilemmas. After each dilemma you will take a short, validated personality scale. There are no right or wrong answers — please just answer honestly.</p><p class="hero-sub" style="margin-top:0.7rem"><strong>All responses are anonymous.</strong></p><p class="hero-sub" style="margin-top:0.5rem;font-size:.85rem;opacity:.85">If on desktop, you can press <strong>Enter</strong> to move to the next question.</p></div><button class="btn-hero" id="btnStart">Begin</button></div></div>
-<div class="submitting-overlay" id="submitting"><div class="spinner"></div><div class="spinner-text" id="spinnerText"></div></div>
+</style></head><body><main id="app" tabindex="-1"></main><div class="submitting-overlay" id="submitting"><div class="spinner"></div><div class="spinner-text" id="spinnerText"></div></div>
 <script>
 const GOOGLE_SCRIPT_URL='https://script.google.com/macros/s/AKfycbzWSWPf6hQHjsOtV4BG8EwulXQhnucBNK_6saXB914B1ZZrarsvBAPdeiHesToDxhKpjg/exec';
-// PPS: each item has 5 first-person statements in display order.
-// Each statement is {v: score 0-4, t: text}. Scoring uses .v, never the display index.
-var S1_ITEMS=[{"id": "PPSInterpersonal4charmonandoff", "factor": "INT", "statements": [{"v": 0, "t": "I can’t turn my charm on and off like a tap."}, {"v": 1, "t": "To a slight extent, I can turn my charm on and off like a tap."}, {"v": 2, "t": "To a moderate extent, I can turn my charm on and off like a tap."}, {"v": 3, "t": "To a considerable extent, I can turn my charm on and off like a tap."}, {"v": 4, "t": "To a complete extent, I can turn my charm on and off like a tap."}], "note": null, "displayNum": 1}, {"id": "PPSAffective1coldunemotional", "factor": "AFF", "statements": [{"v": 0, "t": "I am not a cold and unemotional person."}, {"v": 1, "t": "I am a slightly cold and unemotional person."}, {"v": 2, "t": "I am a moderately cold and unemotional person."}, {"v": 3, "t": "I am a considerably cold and unemotional person."}, {"v": 4, "t": "I am a completely cold and unemotional person."}], "note": null, "displayNum": 2}, {"id": "PPSLifestyle1disregardtasks", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t disregard tasks I’m expected to take care of."}, {"v": 1, "t": "I slightly disregard tasks I’m expected to take care of."}, {"v": 2, "t": "I moderately disregard tasks I’m expected to take care of."}, {"v": 3, "t": "I considerably disregard tasks I’m expected to take care of."}, {"v": 4, "t": "I completely disregard tasks I’m expected to take care of."}], "note": null, "displayNum": 3}, {"id": "PPSInterpersonal3bullshitartist", "factor": "INT", "statements": [{"v": 0, "t": "I’m not a good bullshit artist."}, {"v": 1, "t": "I’m a slightly good bullshit artist."}, {"v": 2, "t": "I’m a moderately good bullshit artist."}, {"v": 3, "t": "I’m a considerably good bullshit artist."}, {"v": 4, "t": "I’m an extremely good bullshit artist."}], "note": null, "displayNum": 4}, {"id": "PPSAffective3friendpain", "factor": "AFF", "statements": [{"v": 0, "t": "I feel affected by a friend’s emotional pain."}, {"v": 1, "t": "I feel slightly unaffected by a friend’s emotional pain."}, {"v": 2, "t": "I feel moderately unaffected by a friend’s emotional pain."}, {"v": 3, "t": "I feel considerably unaffected by a friend’s emotional pain."}, {"v": 4, "t": "I feel completely unaffected by a friend’s emotional pain."}], "note": null, "displayNum": 5}, {"id": "PPSLifestyle2rashdecisions", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t make rash decisions that I might regret later."}, {"v": 1, "t": "I make slightly rash decisions that I might regret later."}, {"v": 2, "t": "I make moderately rash decisions that I might regret later."}, {"v": 3, "t": "I make considerably rash decisions that I might regret later."}, {"v": 4, "t": "I make completely rash decisions that I might regret later."}], "note": null, "displayNum": 6}, {"id": "PPSAffective7notsorry", "factor": "AFF", "statements": [{"v": 0, "t": "I am sorry for the things that I have done."}, {"v": 1, "t": "To a slight extent, I’m not sorry for the things I’ve done."}, {"v": 2, "t": "To a moderate extent, I’m not sorry for the things I’ve done."}, {"v": 3, "t": "To a considerable extent, I’m not sorry for the things I’ve done."}, {"v": 4, "t": "To a complete extent, I’m not sorry for the things I’ve done."}], "note": null, "displayNum": 7}, {"id": "PPSInterpersonal1manipulationnaturally", "factor": "INT", "statements": [{"v": 0, "t": "Manipulation does not come naturally to me."}, {"v": 1, "t": "Manipulation comes slightly naturally to me."}, {"v": 2, "t": "Manipulation comes moderately naturally to me."}, {"v": 3, "t": "Manipulation comes considerably naturally to me."}, {"v": 4, "t": "Manipulation comes completely naturally to me."}], "note": null, "displayNum": 8}, {"id": "PPSLifestyle3irresponsibly", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t behave irresponsibly."}, {"v": 1, "t": "I behave slightly irresponsibly."}, {"v": 2, "t": "I behave moderately irresponsibly."}, {"v": 3, "t": "I behave considerably irresponsibly."}, {"v": 4, "t": "I behave completely irresponsibly."}], "note": null, "displayNum": 9}, {"id": "PPSLifestyle5payownway", "factor": "LIF", "statements": [{"v": 0, "t": "I pay my own way and don’t let others foot the bill."}, {"v": 1, "t": "To a slight extent, I fail to pay my own way and let others foot the bill."}, {"v": 2, "t": "To a moderate extent, I fail to pay my own way and let others foot the bill."}, {"v": 3, "t": "To a considerable extent, I fail to pay my own way and let others foot the bill."}, {"v": 4, "t": "To a complete extent, I fail to pay my own way and let others foot the bill."}], "note": null, "displayNum": 10}, {"id": "PPSAffective8lackempathy", "factor": "AFF", "statements": [{"v": 0, "t": "I have no lack of empathy."}, {"v": 1, "t": "I have a slight lack of empathy."}, {"v": 2, "t": "I have a moderate lack of empathy."}, {"v": 3, "t": "I have a considerable lack of empathy."}, {"v": 4, "t": "I have a complete lack of empathy."}], "note": null, "displayNum": 11}, {"id": "PPSInterpersonal5falsepersona", "factor": "INT", "statements": [{"v": 0, "t": "I cannot adopt a false persona to con others."}, {"v": 1, "t": "I can adopt a slightly false persona to con others."}, {"v": 2, "t": "I can adopt a moderately false persona to con others."}, {"v": 3, "t": "I can adopt a considerably false persona to con others."}, {"v": 4, "t": "I can adopt a completely false persona to con others."}], "note": null, "displayNum": 12}, {"id": "PPSLifestyle7unreliable", "factor": "LIF", "statements": [{"v": 0, "t": "I am not unreliable."}, {"v": 1, "t": "I am slightly unreliable a lot of the time."}, {"v": 2, "t": "I am moderately unreliable a lot of the time."}, {"v": 3, "t": "I am considerably unreliable a lot of the time."}, {"v": 4, "t": "I am completely unreliable a lot of the time."}], "note": null, "displayNum": 13}, {"id": "PPSAffective9personalresponsibility", "factor": "AFF", "statements": [{"v": 0, "t": "I feel personally responsible if my actions have hurt others."}, {"v": 1, "t": "I feel a slight lack of personal responsibility if my actions have hurt others."}, {"v": 2, "t": "I feel a moderate lack of personal responsibility if my actions have hurt others."}, {"v": 3, "t": "I feel a considerable lack of personal responsibility if my actions have hurt others."}, {"v": 4, "t": "I feel a complete lack of personal responsibility if my actions have hurt others."}], "note": null, "displayNum": 14}, {"id": "PPSInterpersonal6talkmyway", "factor": "INT", "statements": [{"v": 0, "t": "I can’t talk my way past almost any person."}, {"v": 1, "t": "To a slight extent, I can talk my way past almost any person."}, {"v": 2, "t": "To a moderate extent, I can talk my way past almost any person."}, {"v": 3, "t": "To a considerable extent, I can talk my way past almost any person."}, {"v": 4, "t": "To a complete extent, I can talk my way past almost any person."}], "note": null, "displayNum": 15}, {"id": "PPSLifestyle6immediatepleasures", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t chase immediate pleasures at the expense of long-term stability."}, {"v": 1, "t": "I chase immediate pleasures to a slight extent, even at the expense of long-term stability."}, {"v": 2, "t": "I chase immediate pleasures to a moderate extent, even at the expense of long-term stability."}, {"v": 3, "t": "I chase immediate pleasures to a considerable extent, even at the expense of long-term stability."}, {"v": 4, "t": "I chase immediate pleasures to a complete extent, even at the expense of long-term stability."}], "note": null, "displayNum": 16}, {"id": "PPSAffective4shallowfeelings", "factor": "AFF", "statements": [{"v": 0, "t": "I don’t have shallow feelings or lack emotional depth."}, {"v": 1, "t": "To a slight extent, I have shallow feelings and lack emotional depth."}, {"v": 2, "t": "To a moderate extent, I have shallow feelings and lack emotional depth."}, {"v": 3, "t": "To a considerable extent, I have shallow feelings and lack emotional depth."}, {"v": 4, "t": "To a complete extent, I have shallow feelings and lack emotional depth."}], "note": null, "displayNum": 17}, {"id": "PPSLifestyle4disregardconsequences", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t disregard possible consequences."}, {"v": 1, "t": "I slightly disregard possible consequences."}, {"v": 2, "t": "I moderately disregard possible consequences."}, {"v": 3, "t": "I considerably disregard possible consequences."}, {"v": 4, "t": "I completely disregard possible consequences."}], "note": null, "displayNum": 18}, {"id": "PPSInterpersonal7outsmartoutclass", "factor": "INT", "statements": [{"v": 0, "t": "I don’t outsmart and outclass other people with ease."}, {"v": 1, "t": "To a slight extent, I outsmart and outclass other people with ease."}, {"v": 2, "t": "To a moderate extent, I outsmart and outclass other people with ease."}, {"v": 3, "t": "To a considerable extent, I outsmart and outclass other people with ease."}, {"v": 4, "t": "To a complete extent, I outsmart and outclass other people with ease."}], "note": null, "displayNum": 19}, {"id": "PPSAffective5guiltfree", "factor": "AFF", "statements": [{"v": 0, "t": "When I do something wrong, I feel guilt."}, {"v": 1, "t": "When I do something wrong, I feel slightly free from guilt."}, {"v": 2, "t": "When I do something wrong, I feel moderately free from guilt."}, {"v": 3, "t": "When I do something wrong, I feel considerably free from guilt."}, {"v": 4, "t": "When I do something wrong, I feel completely free from guilt."}], "note": null, "displayNum": 20}, {"id": "PPSInterpersonal8getothersdowant", "factor": "INT", "statements": [{"v": 0, "t": "I can’t get others to do what I want without them even realizing."}, {"v": 1, "t": "To a slight extent, I can get others to do what I want without them even realizing."}, {"v": 2, "t": "To a moderate extent, I can get others to do what I want without them even realizing."}, {"v": 3, "t": "To a considerable extent, I can get others to do what I want without them even realizing."}, {"v": 4, "t": "To a complete extent, I can get others to do what I want without them even realizing."}], "note": null, "displayNum": 21}, {"id": "PPSLifestyle8disregardobligations", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t disregard my obligations to others."}, {"v": 1, "t": "I slightly disregard my obligations to others."}, {"v": 2, "t": "I moderately disregard my obligations to others."}, {"v": 3, "t": "I considerably disregard my obligations to others."}, {"v": 4, "t": "I completely disregard my obligations to others."}], "note": null, "displayNum": 22}, {"id": "PPSAffective6welfareregisters", "factor": "AFF", "statements": [{"v": 0, "t": "Other people’s welfare doesn’t fail to register for me emotionally."}, {"v": 1, "t": "To a slight extent, other people’s welfare fails to register for me emotionally."}, {"v": 2, "t": "To a moderate extent, other people’s welfare fails to register for me emotionally."}, {"v": 3, "t": "To a considerable extent, other people’s welfare fails to register for me emotionally."}, {"v": 4, "t": "To a complete extent, other people’s welfare fails to register for me emotionally."}], "note": null, "displayNum": 23}, {"id": "PPSInterpersonal9winningsmile", "factor": "INT", "statements": [{"v": 0, "t": "I can’t hide ulterior motives with a winning smile."}, {"v": 1, "t": "To a slight extent, I can hide ulterior motives with a winning smile."}, {"v": 2, "t": "To a moderate extent, I can hide ulterior motives with a winning smile."}, {"v": 3, "t": "To a considerable extent, I can hide ulterior motives with a winning smile."}, {"v": 4, "t": "To a complete extent, I can hide ulterior motives with a winning smile."}], "note": null, "displayNum": 24}, {"id": "PPSLifestyle9longtermgoals", "factor": "LIF", "statements": [{"v": 0, "t": "I am committed to my long-term goals and plans for my future."}, {"v": 1, "t": "To a slight extent, I fail to commit to long-term goals and plans for my future."}, {"v": 2, "t": "To a moderate extent, I fail to commit to long-term goals and plans for my future."}, {"v": 3, "t": "To a considerable extent, I fail to commit to long-term goals and plans for my future."}, {"v": 4, "t": "To a complete extent, I fail to commit to long-term goals and plans for my future."}], "note": null, "displayNum": 25}, {"id": "PPSAffective2lackremorse", "factor": "AFF", "statements": [{"v": 0, "t": "I don’t lack remorse."}, {"v": 1, "t": "I lack remorse to a slight extent."}, {"v": 2, "t": "I lack remorse to a moderate extent."}, {"v": 3, "t": "I lack remorse to a considerable extent."}, {"v": 4, "t": "I lack remorse to a complete extent."}], "note": null, "displayNum": 26}, {"id": "PPSInterpersonal10cheekygetaway", "factor": "INT", "statements": [{"v": 0, "t": "I have no cheeky ability to get away with things that others can’t get away with."}, {"v": 1, "t": "To a slight extent, I have a cheeky ability to get away with things that others can’t."}, {"v": 2, "t": "To a moderate extent, I have a cheeky ability to get away with things that others can’t."}, {"v": 3, "t": "To a considerable extent, I have a cheeky ability to get away with things that others can’t."}, {"v": 4, "t": "To a complete extent, I have a cheeky ability to get away with things that others can’t."}], "note": null, "displayNum": 27}, {"id": "PPSLifestyle10dontpayformyself", "factor": "LIF", "statements": [{"v": 0, "t": "I don’t let others pay my way, if I can pay for myself."}, {"v": 1, "t": "To a slight extent, I let others pay my way, even when I could pay for myself."}, {"v": 2, "t": "To a moderate extent, I let others pay my way, even when I could pay for myself."}, {"v": 3, "t": "To a considerable extent, I let others pay my way, even when I could pay for myself."}, {"v": 4, "t": "To a complete extent, I let others pay my way, even when I could pay for myself."}], "note": null, "displayNum": 28}, {"id": "PPSAffective0Turnoffempathy", "factor": "AFF", "statements": [{"v": 0, "t": "I cannot turn off my empathy just by choosing to."}, {"v": 1, "t": "I can turn off my empathy to a slight extent, just by choosing to."}, {"v": 2, "t": "I can turn off my empathy to a moderate extent, just by choosing to."}, {"v": 3, "t": "I can turn off my empathy to a considerable extent, just by choosing to."}, {"v": 4, "t": "I can turn off my empathy to a complete extent, just by choosing to."}], "note": null, "displayNum": 29}, {"id": "PPSInterpersonal2likeandtrust", "factor": "INT", "statements": [{"v": 0, "t": "I cannot get people to like me and trust me when they shouldn’t."}, {"v": 1, "t": "To a slight extent, I can get people to like me and trust me when they shouldn’t."}, {"v": 2, "t": "To a moderate extent, I can get people to like me and trust me when they shouldn’t."}, {"v": 3, "t": "To a considerable extent, I can get people to like me and trust me when they shouldn’t."}, {"v": 4, "t": "To a complete extent, I can get people to like me and trust me when they shouldn’t."}], "note": null, "displayNum": 30}];
-var DILEMMAS=[{"id": "MORAL1", "title": "Scenario 1", "scenario": "Dr. Tess Lee is an excellent surgeon. Every organ she transplants works.\n\nRight now, she has five patients who each need an organ. Two need a lung, two need a kidney, and one needs a heart. If they do not get the organs today, all five will die.\n\nTime is almost up when a young, lone backpacker comes to the hospital for a routine check-up. He is healthy and is the only person with exactly the right blood type. If Dr. Lee kills the backpacker to transplant his organs into the five patients, then the five patients will live. If she does not kill the backpacker, the five patients will die. As no one knows the backpacker, no one will ever find out she killed him, and Dr. Tess will never be prosecuted. Should Dr. Tess kill one person to save five?", "options": ["No, Dr. Tess should not operate.", "Yes, Dr. Tess should operate."]}, {"id": "MORAL2", "title": "Scenario 2", "scenario": "This is the same situation as before, with one difference:\nDr. Tess is informed that earlier that morning, the backpacker was driving recklessly and crashed into the car that had the five patients in it. The backpacker was unharmed, but the crash directly caused the severe trauma and organ failure that the five patients are now being treated for.\n\nIf the doctor kills the driver and harvests his organs, the five innocent victims will live. If the doctor does not, the five victims will die. If she does operate, no one will discover the murder; it will be concluded that the backpacker died as a result of the accident, and Dr. Tess will not be prosecuted.", "options": ["No, Dr. Tess should not operate.", "Yes, Dr. Tess should operate."]}, {"id": "MORAL3", "title": "Scenario 3", "scenario": "In this scenario, the five patients’ organs are failing because Dr. Tess had actually poisoned them on purpose the day before. She did this because the patients had named her in their wills, so she would inherit their money if they died. The poison is undetectable, so even after an autopsy Dr. Tess will never be discovered.\n\nBut now she regrets what she did, and wants to save them. She cannot stop the poison from destroying their organs, as there is no antidote. She also learns that if they die, she will not receive any money. The only way to save the five patients now is to kill the backpacker and use his organs. She will not be found out or prosecuted either way. If she does nothing, then by the end of the day she will have murdered five innocent patients. If she operates, she will have only murdered one innocent patient instead of five.", "options": ["No, Dr. Tess should not operate.", "Yes, Dr. Tess should operate."]}];
+var S1_ITEMS=[
+{"id": "PPSInterpersonal3charmonandoff", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I cannot turn my charm on and off like a tap."}, {"v": 1, "t": "To a partial extent, I can turn my charm on and off like a tap."}, {"v": 2, "t": "To a considerable extent, I can turn my charm on and off like a tap."}]},
+{"id": "PPSAffective1coldunemotional", "factor": "Affective", "statements": [{"v": 0, "t": "I am not a cold and unemotional person."}, {"v": 1, "t": "I am a partly cold and unemotional person."}, {"v": 2, "t": "I am a considerably cold and unemotional person."}]},
+{"id": "PPSLifestyle1disregardtasks", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t disregard tasks I’m expected to take care of."}, {"v": 1, "t": "I partly disregard tasks I’m expected to take care of."}, {"v": 2, "t": "I considerably disregard tasks I’m expected to take care of."}]},
+{"id": "PPSInterpersonal2bullshitartist", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I’m not a good bullshit artist."}, {"v": 1, "t": "I’m a partly good bullshit artist."}, {"v": 2, "t": "I’m a considerably good bullshit artist."}]},
+{"id": "PPSAffective3friendpain", "factor": "Affective", "statements": [{"v": 0, "t": "I feel considerably affected by a friend’s emotional pain."}, {"v": 1, "t": "I feel partly unaffected by a friend’s emotional pain."}, {"v": 2, "t": "I feel considerably unaffected by a friend’s emotional pain."}]},
+{"id": "PPSLifestyle2rashdecisions", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t make rash decisions that I might regret later."}, {"v": 1, "t": "I make partly rash decisions that I might regret later."}, {"v": 2, "t": "I make considerably rash decisions that I might regret later."}]},
+{"id": "PPSInterpersonal1manipulationnaturally", "factor": "Interpersonal", "statements": [{"v": 0, "t": "Manipulation does not come naturally to me."}, {"v": 1, "t": "Manipulation comes partly naturally to me."}, {"v": 2, "t": "Manipulation comes considerably naturally to me."}]},
+{"id": "PPSAffective7notsorry", "factor": "Affective", "statements": [{"v": 0, "t": "I am sorry for the things that I have done."}, {"v": 1, "t": "To a partial extent, I’m not sorry for the things I’ve done."}, {"v": 2, "t": "To a considerable extent, I’m not sorry for the things I’ve done."}]},
+{"id": "PPSLifestyle3irresponsibly", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t behave irresponsibly."}, {"v": 1, "t": "I behave partly irresponsibly."}, {"v": 2, "t": "I behave considerably irresponsibly."}]},
+{"id": "PPSInterpersonal10intellectualcircles", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I don't run intellectual circles around others and beat people at their own games."}, {"v": 1, "t": "To a partial extent, I run intellectual circles around others and beat people at their own games."}, {"v": 2, "t": "To a considerable extent, I run intellectual circles around others and beat people at their own games."}]},
+{"id": "VALID1PPSHORSE", "factor": "Validity", "statements": [{"v": 0, "t": "I have given birth to a horse."}, {"v": 1, "t": "I believe urinating should be illegal."}, {"v": 2, "t": "I am less than 900 years old."}]},
+{"id": "PPSLifestyle10livingoffothers", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I have no history of living off friends, family, or welfare when I could have worked to support myself instead."}, {"v": 1, "t": "I partly have a history of living off friends, family, or welfare when I could have worked to support myself instead."}, {"v": 2, "t": "I have a considerable history of living off friends, family, or welfare when I could have worked to support myself instead."}]},
+{"id": "PPSAffective8lackempathy", "factor": "Affective", "statements": [{"v": 0, "t": "I have no lack of empathy."}, {"v": 1, "t": "I have a partial lack of empathy."}, {"v": 2, "t": "I have a considerable lack of empathy."}]},
+{"id": "PPSInterpersonal4falsepersona", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I cannot adopt a false persona to con others."}, {"v": 1, "t": "I can adopt a partly false persona to con others."}, {"v": 2, "t": "I can adopt a considerably false persona to con others."}]},
+{"id": "PPSLifestyle7unreliable", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I am not unreliable."}, {"v": 1, "t": "I am partly unreliable a lot of the time."}, {"v": 2, "t": "I am considerably unreliable a lot of the time."}]},
+{"id": "PPSAffective9personalresponsibility", "factor": "Affective", "statements": [{"v": 0, "t": "I feel personally responsible if my actions have hurt others."}, {"v": 1, "t": "I feel a partial lack of personal responsibility if my actions have hurt others."}, {"v": 2, "t": "I feel a considerable lack of personal responsibility if my actions have hurt others."}]},
+{"id": "PPSInterpersonal5talkmyway", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I can’t talk my way past almost any person."}, {"v": 1, "t": "To a partial extent, I can talk my way past almost any person."}, {"v": 2, "t": "To a considerable extent, I can talk my way past almost any person."}]},
+{"id": "PPSLifestyle6immediatepleasures", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t chase immediate pleasures at the expense of long-term stability."}, {"v": 1, "t": "I chase immediate pleasures to a partial extent, even at the expense of long-term stability."}, {"v": 2, "t": "I chase immediate pleasures to a considerable extent, even at the expense of long-term stability."}]},
+{"id": "PPSAffective4shallowfeelings", "factor": "Affective", "statements": [{"v": 0, "t": "I don’t have shallow feelings or lack emotional depth."}, {"v": 1, "t": "To a partial extent, I have shallow feelings and lack emotional depth."}, {"v": 2, "t": "To a considerable extent, I have shallow feelings and lack emotional depth."}]},
+{"id": "PPSInterpersonal11turnonthecharm", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I don’t have a history of turning on the charm with people I don’t like or care about."}, {"v": 1, "t": "I have a partial history of turning on the charm with people I don’t even like or care about."}, {"v": 2, "t": "I have a considerable history of turning on the charm with people I don’t even like or care about."}]},
+{"id": "PPSLifestyle5payownway", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I pay my own way and don’t let others foot the bill."}, {"v": 1, "t": "To a partial extent, I fail to pay my own way and let others foot the bill."}, {"v": 2, "t": "To a considerable extent, I fail to pay my own way and let others foot the bill."}]},
+{"id": "VALID2PPSCEMENT", "factor": "Validity", "statements": [{"v": 0, "t": "My grandma sells the finest heroin."}, {"v": 1, "t": "I weigh more now than I did in preschool."}, {"v": 2, "t": "I am on a cement-only diet."}]},
+{"id": "PPSAffective10badthingsstrangers", "factor": "Affective", "statements": [{"v": 0, "t": "I care if bad things happen to people I don’t even know."}, {"v": 1, "t": "To a partial extent, I don’t care if bad things happen to people I don’t even know."}, {"v": 2, "t": "To a considerable extent, I don’t care if bad things happen to people I don’t even know."}]},
+{"id": "PPSInterpersonal12cleverschemes", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I don’t carry out clever schemes or scams in a self-assured or brazen way."}, {"v": 1, "t": "To a partial extent, I carry out clever schemes or scams in a self-assured or brazen way."}, {"v": 2, "t": "To a considerable extent, I carry out clever schemes or scams in a self-assured or brazen way."}]},
+{"id": "PPSLifestyle4disregardconsequences", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t disregard possible consequences."}, {"v": 1, "t": "I partly disregard possible consequences."}, {"v": 2, "t": "I considerably disregard possible consequences."}]},
+{"id": "PPSAffective5guiltfree", "factor": "Affective", "statements": [{"v": 0, "t": "When I do something wrong, I feel guilt."}, {"v": 1, "t": "When I do something wrong, I feel partly free from guilt."}, {"v": 2, "t": "When I do something wrong, I feel considerably free from guilt."}]},
+{"id": "PPSInterpersonal6outsmartoutclass", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I don’t outsmart and outclass other people with ease."}, {"v": 1, "t": "To a partial extent, I outsmart and outclass other people with ease."}, {"v": 2, "t": "To a considerable extent, I outsmart and outclass other people with ease."}]},
+{"id": "PPSAffective6welfareregisters", "factor": "Affective", "statements": [{"v": 0, "t": "Other people’s welfare doesn’t fail to register for me emotionally."}, {"v": 1, "t": "Other people’s welfare partly fails to register for me emotionally."}, {"v": 2, "t": "Other people’s welfare considerably fails to register for me emotionally."}]},
+{"id": "PPSInterpersonal7getothersdowant", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I can’t get others to do what I want without them even realizing."}, {"v": 1, "t": "To a partial extent, I can get others to do what I want without them even realizing."}, {"v": 2, "t": "To a considerable extent, I can get others to do what I want without them even realizing."}]},
+{"id": "PPSLifestyle8disregardobligations", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t disregard my obligations to others."}, {"v": 1, "t": "I partly disregard my obligations to others."}, {"v": 2, "t": "I considerably disregard my obligations to others."}]},
+{"id": "PPSAffective2lackremorse", "factor": "Affective", "statements": [{"v": 0, "t": "I don’t lack remorse."}, {"v": 1, "t": "I lack remorse to a partial extent."}, {"v": 2, "t": "I lack remorse to a considerable extent."}]},
+{"id": "PPSInterpersonal8winningsmile", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I can’t hide ulterior motives with a winning smile."}, {"v": 1, "t": "To a partial extent, I can hide ulterior motives with a winning smile."}, {"v": 2, "t": "To a considerable extent, I can hide ulterior motives with a winning smile."}]},
+{"id": "PPSLifestyle9longtermgoals", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t fail to commit to my long-term goals and plans for my future."}, {"v": 1, "t": "To a partial extent, I fail to commit to long-term goals and plans for my future."}, {"v": 2, "t": "To a considerable extent, I fail to commit to long-term goals and plans for my future."}]},
+{"id": "PPSAffective11othersfeelings", "factor": "Affective", "statements": [{"v": 0, "t": "I care about other people's feelings."}, {"v": 1, "t": "I partly don’t care about other people's feelings."}, {"v": 2, "t": "I considerably don’t care about other people's feelings."}]},
+{"id": "PPSInterpersonal9cheekygetaway", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I have no cheeky ability to get away with things that others can’t get away with."}, {"v": 1, "t": "To a partial extent, I have a cheeky ability to get away with things that others can’t."}, {"v": 2, "t": "To a considerable extent, I have a cheeky ability to get away with things that others can’t."}]},
+{"id": "PPSLifestyle11wilduninhibited", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I have not often engaged in wild and uninhibited behaviour."}, {"v": 1, "t": "I have partly often engaged in wild and uninhibited behaviour."}, {"v": 2, "t": "I have considerably often engaged in wild and uninhibited behaviour."}]},
+{"id": "PPSInterpersonal13tellabiglie", "factor": "Interpersonal", "statements": [{"v": 0, "t": "It’s not easy for me to look someone directly in the eye and tell a big lie."}, {"v": 1, "t": "It’s partly easy for me to look someone directly in the eye and tell a big lie."}, {"v": 2, "t": "It’s considerably easy for me to look someone directly in the eye and tell a big lie."}]},
+{"id": "PPSAffective12acceptresponsibility", "factor": "Affective", "statements": [{"v": 0, "t": "When I do wrong, I feel compelled to accept responsibility and apologise."}, {"v": 1, "t": "To a partial extent, I don't feel compelled to accept responsibility or apologise for anything."}, {"v": 2, "t": "To a considerable extent, I don't feel compelled to accept responsibility or apologise for anything."}]},
+{"id": "PPSLifestyle12disregardrules", "factor": "Lifestyle", "statements": [{"v": 0, "t": "I don’t often disregard rules."}, {"v": 1, "t": "I partly often disregard rules."}, {"v": 2, "t": "I considerably often disregard rules."}]},
+{"id": "PPSInterpersonal14manipulatoratheart", "factor": "Interpersonal", "statements": [{"v": 0, "t": "I am not a manipulator at heart."}, {"v": 1, "t": "To a partial extent, I am a manipulator at heart."}, {"v": 2, "t": "To a considerable extent, I am a manipulator at heart."}]},
+{"id": "PPSAffective13localdeath", "factor": "Affective", "statements": [{"v": 0, "t": "When a local person dies on the news, I feel considerably sad for their family."}, {"v": 1, "t": "When a local person dies on the news, I feel partly sad for their family."}, {"v": 2, "t": "When a local person dies on the news, I feel nothing."}]}];
 // NPI-16 (forced choice). Response stored as 0 = A, 1 = B; 'key' = narcissistic option (Ames et al., 2006).
 var NPI_ITEMS=[{"id": "NPI1", "a": "When people compliment me I sometimes get embarrassed.", "b": "I know that I am good because everybody keeps telling me so.", "key": "B"}, {"id": "NPI2", "a": "I prefer to blend in with the crowd.", "b": "I like to be the center of attention.", "key": "B"}, {"id": "NPI3", "a": "I am no better or worse than most people.", "b": "I think I am a special person.", "key": "B"}, {"id": "NPI4", "a": "I like to have authority over other people.", "b": "I don’t mind following orders.", "key": "A"}, {"id": "NPI5", "a": "I find it easy to manipulate people.", "b": "I don’t like it when I find myself manipulating people.", "key": "A"}, {"id": "NPI6", "a": "I insist upon getting the respect that is due me.", "b": "I usually get the respect that I deserve.", "key": "A"}, {"id": "NPI7", "a": "I try not to be a show off.", "b": "I will usually show off if I get the chance.", "key": "B"}, {"id": "NPI8", "a": "I always know what I am doing.", "b": "Sometimes I am not sure of what I am doing.", "key": "A"}, {"id": "NPI9", "a": "Sometimes I tell good stories.", "b": "Everybody likes to hear my stories.", "key": "B"}, {"id": "NPI10", "a": "I expect a great deal from other people.", "b": "I like to do things for other people.", "key": "A"}, {"id": "NPI11", "a": "I really like to be the center of attention.", "b": "It makes me uncomfortable to be the center of attention.", "key": "A"}, {"id": "NPI12", "a": "Being an authority doesn’t mean that much to me.", "b": "People always seem to recognize my authority.", "key": "B"}, {"id": "NPI13", "a": "I am going to be a great person.", "b": "I hope I am going to be successful.", "key": "A"}, {"id": "NPI14", "a": "People sometimes believe what I tell them.", "b": "I can make anybody believe anything I want them to.", "key": "B"}, {"id": "NPI15", "a": "I am more capable than other people.", "b": "There is a lot that I can learn from other people.", "key": "A"}, {"id": "NPI16", "a": "I am much like everybody else.", "b": "I am an extraordinary person.", "key": "B"}];
-var NPI_INSTRUCTION_INTRO="On the next screen there will be two statements.";
-var NPI_INSTRUCTION_POINTS=["Choose the statement that comes closest to describing your feelings and beliefs about yourself.","You may feel that both, or neither statement describes you well, but pick the one that comes closest compared to the other."];
 // LSRP (36 items + 1 validity item). Recorded 1–4 (1 = Disagree Strongly, 4 = Agree Strongly). No reverse-scoring applied.
-var LSRP_ITEMS=[{"id": "LSRPCallous1Feelbademotionalpain", "factor": "Callous", "text": "I feel bad if my words or actions cause someone else to feel emotional pain.", "order": 1}, {"id": "LSRPEgocentric1Justifiedanything", "factor": "Egocentric", "text": "In today’s world, I feel justified in doing anything I can get away with to succeed.", "order": 1}, {"id": "LSRPAntisocial1Dontfollowrules", "factor": "Antisocial", "text": "I know rules are there, but I don’t tend to follow them.", "order": 1}, {"id": "LSRPCallous2Nothurtothers", "factor": "Callous", "text": "I make a point of trying not to hurt others in pursuit of my goals.", "order": 2}, {"id": "LSRPEgocentric2Survivaloffittest", "factor": "Egocentric", "text": "Success is based on survival of the fittest; I am not concerned about the losers.", "order": 2}, {"id": "LSRPAntisocial2Oftenbored", "factor": "Antisocial", "text": "I am often bored.", "order": 2}, {"id": "LSRPEgocentric3Enjoymanipulating", "factor": "Egocentric", "text": "I enjoy manipulating other people’s feelings.", "order": 3}, {"id": "LSRPCallous3Emotionalatfunerals", "factor": "Callous", "text": "People are too emotional at funerals.", "order": 3}, {"id": "LSRPAntisocial3Sametrouble", "factor": "Antisocial", "text": "I find myself in the same kinds of trouble, time after time.", "order": 3}, {"id": "VALIDCEMENT", "factor": "Validity", "text": "I eat cement occasionally.", "order": 2}, {"id": "LSRPEgocentric4Moneymostimportant", "factor": "Egocentric", "text": "Making a lot of money is my most important goal.", "order": 4}, {"id": "LSRPCallous4Upsetothersexpense", "factor": "Callous", "text": "I would be upset if my success came at someone else’s expense.", "order": 4}, {"id": "LSRPAntisocial4Beforethinking", "factor": "Antisocial", "text": "I often do things before thinking them through.", "order": 4}, {"id": "LSRPEgocentric5Tellwhattheywanttohear", "factor": "Egocentric", "text": "I tell other people what they want to hear so that they will do what I want them to do.", "order": 5}, {"id": "LSRPCallous5Cheatingnotjustifiable", "factor": "Callous", "text": "Cheating is not justifiable because it is unfair to others.", "order": 5}, {"id": "LSRPAntisocial5Shoutingmatches", "factor": "Antisocial", "text": "I have been in a lot of shouting matches with other people.", "order": 5}, {"id": "LSRPEgocentric6Whatsrightgetaway", "factor": "Egocentric", "text": "For me, what’s right is whatever I can get away with.", "order": 6}, {"id": "LSRPCallous6Crysadmovies", "factor": "Callous", "text": "I tend to cry in sad movies.", "order": 6}, {"id": "LSRPAntisocial6Planningthingsout", "factor": "Antisocial", "text": "I like planning things out.", "order": 6}, {"id": "LSRPEgocentric7Rippedoffdeserveit", "factor": "Egocentric", "text": "People who are stupid enough to get ripped off usually deserve it.", "order": 7}, {"id": "LSRPAntisocial7Troubledoesntbother", "factor": "Antisocial", "text": "Getting into trouble doesn’t bother me.", "order": 7}, {"id": "LSRPCallous7Notthinkfeelings", "factor": "Callous", "text": "I tend not to think about other people’s feelings.", "order": 7}, {"id": "LSRPEgocentric8Lookingoutformyself", "factor": "Egocentric", "text": "Looking out for myself is my top priority.", "order": 8}, {"id": "LSRPAntisocial8Blowingtop", "factor": "Antisocial", "text": "When I get frustrated, I often “let off steam” by blowing my top.", "order": 8}, {"id": "LSRPCallous8Wouldntlie", "factor": "Callous", "text": "Even if I were trying very hard to sell something, I wouldn’t lie about it.", "order": 8}, {"id": "LSRPAntisocial9Cantkeepoutoftrouble", "factor": "Antisocial", "text": "I usually can’t keep out of trouble for too long.", "order": 9}, {"id": "LSRPEgocentric9Admirecleverscam", "factor": "Egocentric", "text": "I often admire a really clever scam.", "order": 9}, {"id": "LSRPCallous9Feelbaddowrong", "factor": "Callous", "text": "I feel bad when I do something wrong.", "order": 9}, {"id": "LSRPAntisocial10Loseinterest", "factor": "Antisocial", "text": "I quickly lose interest in tasks I start.", "order": 10}, {"id": "VALIDADULTHORSE", "factor": "Validity", "text": "I have given birth to a horse.", "order": 1}, {"id": "LSRPEgocentric10Goodies", "factor": "Egocentric", "text": "My main purpose in life is getting as many goodies as I can.", "order": 10}, {"id": "LSRPCallous10Feelsadmyself", "factor": "Callous", "text": "When people are sad around me, I feel sad myself.", "order": 10}, {"id": "LSRPAntisocial11Considerconsequences", "factor": "Antisocial", "text": "Before I do anything, I carefully consider the possible consequences.", "order": 11}, {"id": "LSRPEgocentric11Bottomline", "factor": "Egocentric", "text": "I let others worry about higher values; my main concern is with the bottom line.", "order": 11}, {"id": "LSRPCallous11Warmperson", "factor": "Callous", "text": "My friends consider me a warm person.", "order": 11}, {"id": "LSRPAntisocial12Rebel", "factor": "Antisocial", "text": "I am a bit of a rebel.", "order": 12}, {"id": "LSRPCallous12Notemotional", "factor": "Callous", "text": "I’m not a very emotional person.", "order": 12}, {"id": "LSRPAntisocial13Dontplanahead", "factor": "Antisocial", "text": "I don’t plan anything very far in advance.", "order": 13}];
+var LSRP_ITEMS=[{"id": "LSRPCallous1Feelbademotionalpain", "factor": "Callous", "text": "I feel bad if my words or actions cause someone else to feel emotional pain.", "order": 1}, {"id": "LSRPEgocentric1Justifiedanything", "factor": "Egocentric", "text": "In today’s world, I feel justified in doing anything I can get away with to succeed.", "order": 1}, {"id": "LSRPAntisocial1Dontfollowrules", "factor": "Antisocial", "text": "I know rules are there, but I don’t tend to follow them.", "order": 1}, {"id": "LSRPCallous2Nothurtothers", "factor": "Callous", "text": "I make a point of trying not to hurt others in pursuit of my goals.", "order": 2}, {"id": "LSRPEgocentric2Survivaloffittest", "factor": "Egocentric", "text": "Success is based on survival of the fittest; I am not concerned about the losers.", "order": 2}, {"id": "LSRPAntisocial2Oftenbored", "factor": "Antisocial", "text": "I am often bored.", "order": 2}, {"id": "LSRPEgocentric3Enjoymanipulating", "factor": "Egocentric", "text": "I enjoy manipulating other people’s feelings.", "order": 3}, {"id": "LSRPCallous3Emotionalatfunerals", "factor": "Callous", "text": "People are too emotional at funerals.", "order": 3}, {"id": "LSRPAntisocial3Sametrouble", "factor": "Antisocial", "text": "I find myself in the same kinds of trouble, time after time.", "order": 3}, {"id": "VALID3MORSECODE", "factor": "Validity", "text": "Morse code is the only language I speak.", "order": 2}, {"id": "LSRPEgocentric4Moneymostimportant", "factor": "Egocentric", "text": "Making a lot of money is my most important goal.", "order": 4}, {"id": "LSRPCallous4Upsetothersexpense", "factor": "Callous", "text": "I would be upset if my success came at someone else’s expense.", "order": 4}, {"id": "LSRPAntisocial4Beforethinking", "factor": "Antisocial", "text": "I often do things before thinking them through.", "order": 4}, {"id": "LSRPEgocentric5Tellwhattheywanttohear", "factor": "Egocentric", "text": "I tell other people what they want to hear so that they will do what I want them to do.", "order": 5}, {"id": "LSRPCallous5Cheatingnotjustifiable", "factor": "Callous", "text": "Cheating is not justifiable because it is unfair to others.", "order": 5}, {"id": "LSRPAntisocial5Shoutingmatches", "factor": "Antisocial", "text": "I have been in a lot of shouting matches with other people.", "order": 5}, {"id": "LSRPEgocentric6Whatsrightgetaway", "factor": "Egocentric", "text": "For me, what’s right is whatever I can get away with.", "order": 6}, {"id": "LSRPCallous6Crysadmovies", "factor": "Callous", "text": "I tend to cry in sad movies.", "order": 6}, {"id": "LSRPAntisocial6Planningthingsout", "factor": "Antisocial", "text": "I like planning things out.", "order": 6}, {"id": "LSRPEgocentric7Rippedoffdeserveit", "factor": "Egocentric", "text": "People who are stupid enough to get ripped off usually deserve it.", "order": 7}, {"id": "LSRPAntisocial7Troubledoesntbother", "factor": "Antisocial", "text": "Getting into trouble doesn’t bother me.", "order": 7}, {"id": "LSRPCallous7Notthinkfeelings", "factor": "Callous", "text": "I tend not to think about other people’s feelings.", "order": 7}, {"id": "LSRPEgocentric8Lookingoutformyself", "factor": "Egocentric", "text": "Looking out for myself is my top priority.", "order": 8}, {"id": "LSRPAntisocial8Blowingtop", "factor": "Antisocial", "text": "When I get frustrated, I often “let off steam” by blowing my top.", "order": 8}, {"id": "LSRPCallous8Wouldntlie", "factor": "Callous", "text": "Even if I were trying very hard to sell something, I wouldn’t lie about it.", "order": 8}, {"id": "LSRPAntisocial9Cantkeepoutoftrouble", "factor": "Antisocial", "text": "I usually can’t keep out of trouble for too long.", "order": 9}, {"id": "LSRPEgocentric9Admirecleverscam", "factor": "Egocentric", "text": "I often admire a really clever scam.", "order": 9}, {"id": "LSRPCallous9Feelbaddowrong", "factor": "Callous", "text": "I feel bad when I do something wrong.", "order": 9}, {"id": "LSRPAntisocial10Loseinterest", "factor": "Antisocial", "text": "I quickly lose interest in tasks I start.", "order": 10}, {"id": "LSRPEgocentric10Goodies", "factor": "Egocentric", "text": "My main purpose in life is getting as many goodies as I can.", "order": 10}, {"id": "LSRPCallous10Feelsadmyself", "factor": "Callous", "text": "When people are sad around me, I feel sad myself.", "order": 10}, {"id": "LSRPAntisocial11Considerconsequences", "factor": "Antisocial", "text": "Before I do anything, I carefully consider the possible consequences.", "order": 11}, {"id": "LSRPEgocentric11Bottomline", "factor": "Egocentric", "text": "I let others worry about higher values; my main concern is with the bottom line.", "order": 11}, {"id": "LSRPCallous11Warmperson", "factor": "Callous", "text": "My friends consider me a warm person.", "order": 11}, {"id": "LSRPAntisocial12Rebel", "factor": "Antisocial", "text": "I am a bit of a rebel.", "order": 12}, {"id": "LSRPCallous12Notemotional", "factor": "Callous", "text": "I’m not a very emotional person.", "order": 12}, {"id": "LSRPAntisocial13Dontplanahead", "factor": "Antisocial", "text": "I don’t plan anything very far in advance.", "order": 13}];
 var LSRP_ANCHORS=["Disagree Strongly", "Disagree Somewhat", "Agree Somewhat", "Agree Strongly"];
 // Triarchic items (Boldness / Meanness / Disinhibition + 1 validity item), shown after the LSRP.
 // Boldness / Meanness / Disinhibition recorded 0–3 (0 = False, 3 = True). No reverse-scoring applied.
-// VALIDZANZIBAR uses the same 4-point agree scale as the LSRP, recorded 1–4 (1 = Disagree Strongly, 4 = Agree Strongly).
-var TRI_ITEMS=[{"id": "VALIDZANZIBAR", "factor": "Validity", "text": "I am a close, personal friend of the Prime Minister of Zanzibar.", "order": 1, "anchors": ["Disagree Strongly", "Disagree Somewhat", "Agree Somewhat", "Agree Strongly"]}, {"id": "MEAN5", "factor": "Meanness", "text": "I am sensitive to the feelings of others.", "order": 5}, {"id": "DIS1", "factor": "Disinhibition", "text": "I have had problems at work because I was irresponsible.", "order": 1}, {"id": "BOLD1", "factor": "Boldness", "text": "I’m a born leader.", "order": 1}, {"id": "MEAN2", "factor": "Meanness", "text": "I don’t have much sympathy for people.", "order": 2}, {"id": "BOLD2", "factor": "Boldness", "text": "I can convince people to do what I want.", "order": 2}, {"id": "DIS2", "factor": "Disinhibition", "text": "I have lost a friend because of irresponsible things I’ve done.", "order": 2}, {"id": "MEAN3", "factor": "Meanness", "text": "It doesn’t bother me to see someone else in pain.", "order": 3}, {"id": "BOLD4", "factor": "Boldness", "text": "I function well in new situations, even when unprepared.", "order": 4}, {"id": "DIS3", "factor": "Disinhibition", "text": "Others have told me they are concerned about my lack of self-control.", "order": 3}, {"id": "MEAN4", "factor": "Meanness", "text": "I sympathize with others’ problems.", "order": 4}, {"id": "BOLD5", "factor": "Boldness", "text": "I don’t like to take the lead in groups.", "order": 5}, {"id": "DIS4", "factor": "Disinhibition", "text": "I jump into things without thinking.", "order": 4}, {"id": "MEAN1", "factor": "Meanness", "text": "I don’t see any point in worrying if what I do hurts someone else.", "order": 1}, {"id": "BOLD6", "factor": "Boldness", "text": "I am not very good at influencing people.", "order": 6}, {"id": "DIS5", "factor": "Disinhibition", "text": "My impulsive decisions have caused problems with loved ones.", "order": 5}];
+// VALID5ZANZIBAR uses the same 4-point agree scale as the LSRP, recorded 1–4 (1 = Disagree Strongly, 4 = Agree Strongly).
+var TRI_ITEMS=[{"id": "VALID5ZANZIBAR", "factor": "Validity", "text": "I am a close, personal friend of the Prime Minister of Zanzibar.", "order": 1, "anchors": ["Disagree Strongly", "Disagree Somewhat", "Agree Somewhat", "Agree Strongly"]}, {"id": "MEAN5", "factor": "Meanness", "text": "I am sensitive to the feelings of others.", "order": 5}, {"id": "DIS1", "factor": "Disinhibition", "text": "I have had problems at work because I was irresponsible.", "order": 1}, {"id": "BOLD1", "factor": "Boldness", "text": "I’m a born leader.", "order": 1}, {"id": "MEAN2", "factor": "Meanness", "text": "I don’t have much sympathy for people.", "order": 2}, {"id": "BOLD2", "factor": "Boldness", "text": "I can convince people to do what I want.", "order": 2}, {"id": "DIS2", "factor": "Disinhibition", "text": "I have lost a friend because of irresponsible things I’ve done.", "order": 2}, {"id": "MEAN3", "factor": "Meanness", "text": "It doesn’t bother me to see someone else in pain.", "order": 3}, {"id": "BOLD3", "factor": "Boldness", "text": "I function well in new situations, even when unprepared.", "order": 4}, {"id": "DIS3", "factor": "Disinhibition", "text": "Others have told me they are concerned about my lack of self-control.", "order": 3}, {"id": "MEAN4", "factor": "Meanness", "text": "I sympathize with others’ problems.", "order": 4}, {"id": "BOLD4", "factor": "Boldness", "text": "I don’t like to take the lead in groups.", "order": 5}, {"id": "DIS4", "factor": "Disinhibition", "text": "I jump into things without thinking.", "order": 4}, {"id": "MEAN1", "factor": "Meanness", "text": "I don’t see any point in worrying if what I do hurts someone else.", "order": 1}, {"id": "BOLD5", "factor": "Boldness", "text": "I am not very good at influencing people.", "order": 6}, {"id": "DIS5", "factor": "Disinhibition", "text": "My impulsive decisions have caused problems with loved ones.", "order": 5}];
 var TRI_ANCHORS=["False", "Somewhat False", "Somewhat True", "True"];
-var PPS_INSTRUCTION_MAIN="Pick the statement that best describes how you have been most of the time, in most situations during the last 5 years.";
-var SURVEY_TITLE="A Murder Puzzle";
+var PPS_INSTRUCTION_MAIN = "Consider how you tend to be most of the time, across most situations.";
+var SURVEY_TITLE="Personality Study";
 // === Redirect target: change this URL to your Reddit post before publishing ===
 var REDDIT_URL="https://www.reddit.com/r/SampleSize/";
 
@@ -634,25 +187,20 @@ var REDDIT_URL="https://www.reddit.com/r/SampleSize/";
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 
 // Build the ordered screen list:
-// Dilemma 1 -> NPI-16 -> Dilemma 2 -> PPS -> Dilemma 3 -> LSRP -> Triarchic items
 var SCREENS=[];
 SCREENS.push({type:'welcome'});
-SCREENS.push({type:'dilemma',d:DILEMMAS[0],section:0});
-SCREENS.push({type:'instructions',text:NPI_INSTRUCTION_INTRO,points:NPI_INSTRUCTION_POINTS,section:0});
-NPI_ITEMS.forEach(function(it){SCREENS.push({type:'npi',item:it,auto:true,section:0});});
-SCREENS.push({type:'dilemma',d:DILEMMAS[1],section:1});
+NPI_ITEMS.forEach(function(it){SCREENS.push({type:'npi',item:it,section:0});});
 S1_ITEMS.forEach(function(it){SCREENS.push({type:'pps',item:it,section:1});});
-SCREENS.push({type:'dilemma',d:DILEMMAS[2],section:2});
-LSRP_ITEMS.forEach(function(it){SCREENS.push({type:'likert',item:it,anchors:LSRP_ANCHORS,base:1,auto:true,section:2});});
-TRI_ITEMS.forEach(function(it){SCREENS.push({type:'likert',item:it,anchors:it.anchors||TRI_ANCHORS,base:(it.factor==='Validity'?1:0),auto:true,section:2});});
+LSRP_ITEMS.forEach(function(it){SCREENS.push({type:'likert',item:it,scale:'lsrp',anchors:LSRP_ANCHORS,base:1,section:2});});
+TRI_ITEMS.forEach(function(it){SCREENS.push({type:'likert',item:it,anchors:it.anchors||TRI_ANCHORS,base:(it.factor==='Validity'?1:0),section:2});});
 SCREENS.push({type:'demographics'});
 SCREENS.push({type:'thankyou'});
 
-var QUESTION_TYPES={dilemma:1,likert:1,pps:1,npi:1};
+var QUESTION_TYPES={likert:1,pps:1,npi:1};
 var ANSWERABLE=[];
 SCREENS.forEach(function(s,i){if(QUESTION_TYPES[s.type])ANSWERABLE.push(i);});
 var SECTIONS=[[],[],[]];
-SCREENS.forEach(function(s,i){if((QUESTION_TYPES[s.type]||s.type==='instructions')&&typeof s.section==='number')SECTIONS[s.section].push(i);});
+SCREENS.forEach(function(s,i){if((QUESTION_TYPES[s.type])&&typeof s.section==='number')SECTIONS[s.section].push(i);});
 var FIRST_PPS=-1;for(var fp=0;fp<SCREENS.length;fp++){if(SCREENS[fp].type==='pps'){FIRST_PPS=fp;break;}}
 var FIRST_NPI=-1;for(var fn=0;fn<SCREENS.length;fn++){if(SCREENS[fn].type==='npi'){FIRST_NPI=fn;break;}}
 var THANKYOU_INDEX=SCREENS.length-1;
@@ -808,10 +356,9 @@ function fmtLA(ms){
 }
 // Reading-time measures (seconds, 1 decimal), used as an attention / data-quality proxy:
 //   homescreentime     = time on the welcome screen, from page load until "Begin" is pressed
-//   NPIinstructiontime = time on the NPI instructions page
 // Only counts while the tab is visible (a link opened in a background tab doesn't inflate it).
 // If the participant comes back to either screen, the extra time is added.
-var READ_TIMERS={welcome:'homeMs',instructions:'npiInstrMs'};
+var READ_TIMERS={welcome:'homeMs'};
 var readKey=null,readStart=null;
 function readTimerStop(){if(readKey&&readStart!==null){state[readKey]=(state[readKey]||0)+(Date.now()-readStart);}readKey=null;readStart=null;}
 function readTimerStart(){
@@ -824,234 +371,173 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
 function clockArriveDetails(){var now=Date.now();state.endTime=now;state.pauseStart=now;}
 function clockLeaveDetails(){if(state.pauseStart){state.pausedMs=(state.pausedMs||0)+(Date.now()-state.pauseStart);}state.pauseStart=null;state.endTime=null;}
 
-function slideClass(){return state.slideDir==='bwd'?'slide-bwd':'slide-fwd';}
-function progressBar(idx){
-  var sc=SCREENS[idx];var sec=(sc&&typeof sc.section==='number')?sc.section:0;
-  var lst=SECTIONS[sec]||[];var pos=lst.indexOf(idx);
-  var segs='';
-  for(var j=0;j<3;j++){
-    var fill=(j<sec)?100:((j===sec&&lst.length)?Math.round(((pos+1)/lst.length)*100):0);
-    segs+='<div class="progress-seg"><div class="progress-seg-fill" style="width:'+fill+'%"></div></div>';
-  }
-  return '<div class="progress-container"><div class="progress-top"><span class="progress-title">'+esc(SURVEY_TITLE)+'</span><span class="progress-pct">Part '+(sec+1)+' of 3</span></div><div class="progress-seg-track">'+segs+'</div></div>';
+const mark = `<svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7">
+<path d="M18 31C14 27 7 27 2 27V6Q13 6 18 11Q23 6 34 6V27Q23 27 18 31Z M18 11V31 M6 3Q14 3 18 7Q22 3 30 3 M6 10Q11 10 14 12 M6 14Q11 14 14 16 M6 18Q11 18 14 20 M6 22Q11 22 14 24 M30 10Q25 10 22 12 M30 14Q25 14 22 16 M30 18Q25 18 22 20 M30 22Q25 22 22 24"/></svg>`;
+function header(s){
+  const active = Number.isInteger(s.section);
+  const label = active ? 'Part '+(s.section+1)+' of 3' : ({welcome:'',demographics:'Final details',thankyou:''})[s.type];
+  const bars = active ? SECTIONS.map((list,i)=>{
+    const pct = i<s.section ? 100 : i>s.section ? 0 : 100*(list.indexOf(state.currentPage)+1)/list.length;
+    return `<div><i style="width:${pct}%"></i></div>`;
+  }).join('') : '';
+  return `<header><div class="brand">${mark}${s.type==='welcome'?'Psychometrics Lab':SURVEY_TITLE}</div><div class="label">${label}</div></header>${active?'<div class="track">'+bars+'</div>':''}`;
 }
-function navRow(){return '<div class="nav-row"><button class="btn-nav btn-back" id="btnBack">Back</button><button class="btn-nav btn-next" id="btnNext">Continue</button></div>';}
+function welcome(){
+  return `<section class="cover"><div class="intro">
+    <h1>Personality. <em></em></h1>
+    <p class="lead">This study is concerned with developing and validating a novel personality scale against two established measures. All answers are anonymous.</p>
+    <p>There are no right or wrong answers. Please answer accurately, and have fun. It should take less than 10 minutes.</p>
+    <div class="begin"><button id="btnStart">Begin study</button><span>or press <kbd>Enter</kbd></span></div>
+  </div><svg class="maze" aria-hidden="true" viewBox="-155 -155 310 324" fill="none"><path stroke="currentColor" stroke-width="2.6" stroke-linecap="square" d="M6.82 138.83L7.31 148.82M6.82 138.83A139 139 0 0 1 -6.82 138.83M-6.82 138.83A139 139 0 0 1 -20.40 137.50M-7.31 148.82A149 149 0 0 1 -21.86 147.39M-21.86 147.39A149 149 0 0 1 -36.20 144.53M-18.93 127.60L-20.40 137.50M-18.93 127.60A129 129 0 0 1 -31.34 125.13M-28.91 115.43A119 119 0 0 1 -40.09 112.04M-17.46 117.71A119 119 0 0 1 -28.91 115.43M-5.84 118.86A119 119 0 0 1 -17.46 117.71M5.84 118.86L6.33 128.84M5.35 108.87A109 109 0 0 1 -5.35 108.87M15.99 107.82L17.46 117.71M14.53 97.93L15.99 107.82M14.53 97.93A99 99 0 0 1 4.86 98.88M4.86 98.88A99 99 0 0 1 -4.86 98.88M-4.86 98.88A99 99 0 0 1 -14.53 97.93M-14.53 97.93A99 99 0 0 1 -24.06 96.03M-24.06 96.03L-26.48 105.73M-24.06 96.03A99 99 0 0 1 -33.35 93.21M-33.35 93.21A99 99 0 0 1 -42.33 89.49M-42.33 89.49A99 99 0 0 1 -50.90 84.92M-50.90 84.92A99 99 0 0 1 -58.97 79.52M-58.97 79.52A99 99 0 0 1 -66.48 73.35M-59.77 65.94A89 89 0 0 1 -65.94 59.77M-53.02 71.49L-58.97 79.52M-40.61 67.76L-45.76 76.34M-40.61 67.76A79 79 0 0 1 -53.05 58.54M-38.05 80.46L-42.33 89.49M-26.61 74.38A79 79 0 0 1 -40.61 67.76M-11.59 78.14A79 79 0 0 1 -26.61 74.38M3.88 78.90L4.37 88.89M3.88 78.90A79 79 0 0 1 -11.59 78.14M4.37 88.89A89 89 0 0 1 -4.37 88.89M13.06 88.04L14.53 97.93M19.20 76.63L21.63 86.33M19.20 76.63A79 79 0 0 1 3.88 78.90M29.98 83.80A89 89 0 0 1 21.63 86.33M38.05 80.46L42.33 89.49M33.78 71.42A79 79 0 0 1 19.20 76.63M47.06 63.45L53.02 71.49M47.06 63.45A79 79 0 0 1 33.78 71.42M59.77 65.94L66.48 73.35M58.54 53.05A79 79 0 0 1 47.06 63.45M67.76 40.61L76.34 45.76M67.76 40.61A79 79 0 0 1 58.54 53.05M71.49 53.02L79.52 58.97M79.52 58.97L87.55 64.93M87.55 64.93L95.58 70.89M95.58 70.89L103.61 76.85M88.17 79.92A119 119 0 0 1 79.92 88.17M103.61 76.85A129 129 0 0 1 95.58 86.63M110.65 66.32A129 129 0 0 1 103.61 76.85M116.61 55.15A129 129 0 0 1 110.65 66.32M121.46 43.46L130.87 46.83M121.46 43.46A129 129 0 0 1 116.61 55.15M140.29 50.20A149 149 0 0 1 134.69 63.71M125.65 59.43A139 139 0 0 1 119.22 71.46M134.69 63.71A149 149 0 0 1 127.80 76.60M119.22 71.46A139 139 0 0 1 111.65 82.80M127.80 76.60A149 149 0 0 1 119.68 88.76M111.65 82.80A139 139 0 0 1 102.99 93.35M119.68 88.76A149 149 0 0 1 110.40 100.06M102.99 93.35A139 139 0 0 1 93.35 102.99M110.40 100.06A149 149 0 0 1 100.06 110.40M93.35 102.99A139 139 0 0 1 82.80 111.65M100.06 110.40A149 149 0 0 1 88.76 119.68M82.80 111.65A139 139 0 0 1 71.46 119.22M88.76 119.68A149 149 0 0 1 76.60 127.80M71.46 119.22A139 139 0 0 1 59.43 125.65M76.60 127.80A149 149 0 0 1 63.71 134.69M59.43 125.65A139 139 0 0 1 46.83 130.87M63.71 134.69A149 149 0 0 1 50.20 140.29M50.20 140.29A149 149 0 0 1 36.20 144.53M43.46 121.46A129 129 0 0 1 31.34 125.13M55.15 116.61L59.43 125.65M50.88 107.57A119 119 0 0 1 40.09 112.04M61.18 102.07L66.32 110.65M61.18 102.07A119 119 0 0 1 50.88 107.57M76.85 103.61A129 129 0 0 1 66.32 110.65M86.63 95.58L93.35 102.99M79.92 88.17L86.63 95.58M79.92 88.17A119 119 0 0 1 70.89 95.58M64.93 87.55L70.89 95.58M58.97 79.52A99 99 0 0 1 50.90 84.92M66.48 73.35A99 99 0 0 1 58.97 79.52M73.35 66.48L80.76 73.20M80.76 73.20L88.17 79.92M73.20 80.76A109 109 0 0 1 64.93 87.55M65.94 59.77L73.35 66.48M65.94 59.77A89 89 0 0 1 59.77 65.94M42.33 89.49A99 99 0 0 1 33.35 93.21M33.35 93.21A99 99 0 0 1 24.06 96.03M24.06 96.03L26.48 105.73M24.06 96.03A99 99 0 0 1 14.53 97.93M40.09 112.04L43.46 121.46M40.09 112.04A119 119 0 0 1 28.91 115.43M17.46 117.71A119 119 0 0 1 5.84 118.86M31.34 125.13L33.77 134.83M31.34 125.13A129 129 0 0 1 18.93 127.60M33.77 134.83L36.20 144.53M36.20 144.53A149 149 0 0 1 21.86 147.39M20.40 137.50A139 139 0 0 1 6.82 138.83M21.86 147.39A149 149 0 0 1 7.31 148.82M6.33 128.84A129 129 0 0 1 -6.33 128.84M-6.33 128.84A129 129 0 0 1 -18.93 127.60M46.60 98.53A109 109 0 0 1 36.72 102.63M56.04 93.49L61.18 102.07M56.04 93.49A109 109 0 0 1 46.60 98.53M45.76 76.34L50.90 84.92M45.76 76.34A89 89 0 0 1 38.05 80.46M134.83 33.77A139 139 0 0 1 130.87 46.83M144.53 36.20A149 149 0 0 1 140.29 50.20M137.50 20.40A139 139 0 0 1 134.83 33.77M147.39 21.86A149 149 0 0 1 144.53 36.20M138.83 6.82A139 139 0 0 1 137.50 20.40M148.82 7.31A149 149 0 0 1 147.39 21.86M138.83 -6.82A139 139 0 0 1 138.83 6.82M148.82 -7.31A149 149 0 0 1 148.82 7.31M137.50 -20.40L147.39 -21.86M147.39 -21.86A149 149 0 0 1 148.82 -7.31M127.60 -18.93L137.50 -20.40M117.71 -17.46A119 119 0 0 1 118.86 -5.84M115.43 -28.91L125.13 -31.34M105.73 -26.48L115.43 -28.91M105.73 -26.48A109 109 0 0 1 107.82 -15.99M107.82 -15.99A109 109 0 0 1 108.87 -5.35M108.87 -5.35A109 109 0 0 1 108.87 5.35M108.87 5.35A109 109 0 0 1 107.82 15.99M97.93 14.53A99 99 0 0 1 96.03 24.06M98.88 4.86A99 99 0 0 1 97.93 14.53M98.88 -4.86A99 99 0 0 1 98.88 4.86M97.93 -14.53A99 99 0 0 1 98.88 -4.86M96.03 -24.06L105.73 -26.48M86.33 -21.63L96.03 -24.06M86.33 -21.63A89 89 0 0 1 88.04 -13.06M76.63 -19.20L86.33 -21.63M76.63 -19.20A79 79 0 0 1 78.90 -3.88M78.90 -3.88A79 79 0 0 1 78.14 11.59M88.89 -4.37L98.88 -4.86M88.89 4.37A89 89 0 0 1 88.04 13.06M78.14 11.59L88.04 13.06M68.25 10.12A69 69 0 0 1 64.97 23.25M68.92 -3.39L78.90 -3.88M58.93 -2.89A59 59 0 0 1 58.36 8.66M57.23 -14.34L66.93 -16.77M57.23 -14.34A59 59 0 0 1 58.93 -2.89M62.38 -29.50L71.42 -33.78M53.34 -25.23A59 59 0 0 1 57.23 -14.34M47.39 -35.15L55.42 -41.10M47.39 -35.15A59 59 0 0 1 53.34 -25.23M55.42 -41.10L63.45 -47.06M63.45 -47.06L71.49 -53.02M71.49 -53.02L79.52 -58.97M76.34 -45.76A89 89 0 0 1 80.46 -38.05M84.92 -50.90L93.49 -56.04M93.49 -56.04L102.07 -61.18M102.07 -61.18L110.65 -66.32M110.65 -66.32L119.22 -71.46M116.61 -55.15A129 129 0 0 1 121.46 -43.46M134.69 -63.71A149 149 0 0 1 140.29 -50.20M119.22 -71.46A139 139 0 0 1 125.65 -59.43M127.80 -76.60A149 149 0 0 1 134.69 -63.71M111.65 -82.80L119.68 -88.76M119.68 -88.76A149 149 0 0 1 127.80 -76.60M103.61 -76.85A129 129 0 0 1 110.65 -66.32M95.58 -86.63L102.99 -93.35M95.58 -86.63A129 129 0 0 1 103.61 -76.85M110.40 -100.06A149 149 0 0 1 119.68 -88.76M93.35 -102.99A139 139 0 0 1 102.99 -93.35M100.06 -110.40A149 149 0 0 1 110.40 -100.06M82.80 -111.65L88.76 -119.68M88.76 -119.68A149 149 0 0 1 100.06 -110.40M76.85 -103.61L82.80 -111.65M76.85 -103.61A129 129 0 0 1 86.63 -95.58M79.92 -88.17A119 119 0 0 1 88.17 -79.92M70.89 -95.58L76.85 -103.61M64.93 -87.55L70.89 -95.58M58.97 -79.52A99 99 0 0 1 66.48 -73.35M50.90 -84.92L56.04 -93.49M45.76 -76.34L50.90 -84.92M45.76 -76.34A89 89 0 0 1 53.02 -71.49M53.02 -71.49A89 89 0 0 1 59.77 -65.94M59.77 -65.94A89 89 0 0 1 65.94 -59.77M73.35 -66.48L80.76 -73.20M73.20 -80.76L79.92 -88.17M66.48 -73.35L73.20 -80.76M66.48 -73.35A99 99 0 0 1 73.35 -66.48M88.17 -79.92L95.58 -86.63M88.17 -79.92A119 119 0 0 1 95.58 -70.89M79.52 -58.97L87.55 -64.93M79.52 -58.97A99 99 0 0 1 84.92 -50.90M53.05 -58.54L59.77 -65.94M46.34 -51.13A69 69 0 0 1 55.42 -41.10M35.47 -59.18A69 69 0 0 1 46.34 -51.13M23.25 -64.97A69 69 0 0 1 35.47 -59.18M10.12 -68.25L11.59 -78.14M10.12 -68.25A69 69 0 0 1 23.25 -64.97M11.59 -78.14L13.06 -88.04M26.61 -74.38A79 79 0 0 1 40.61 -67.76M29.98 -83.80L33.35 -93.21M29.98 -83.80A89 89 0 0 1 38.05 -80.46M33.35 -93.21L36.72 -102.63M36.72 -102.63L40.09 -112.04M40.09 -112.04L43.46 -121.46M43.46 -121.46L46.83 -130.87M55.15 -116.61A129 129 0 0 1 66.32 -110.65M63.71 -134.69A149 149 0 0 1 76.60 -127.80M76.60 -127.80A149 149 0 0 1 88.76 -119.68M66.32 -110.65L71.46 -119.22M61.18 -102.07L66.32 -110.65M56.04 -93.49A109 109 0 0 1 64.93 -87.55M46.60 -98.53L50.88 -107.57M42.33 -89.49L46.60 -98.53M42.33 -89.49A99 99 0 0 1 50.90 -84.92M50.88 -107.57L55.15 -116.61M46.83 -130.87A139 139 0 0 1 59.43 -125.65M50.20 -140.29A149 149 0 0 1 63.71 -134.69M33.77 -134.83L36.20 -144.53M36.20 -144.53A149 149 0 0 1 50.20 -140.29M31.34 -125.13A129 129 0 0 1 43.46 -121.46M18.93 -127.60A129 129 0 0 1 31.34 -125.13M6.33 -128.84A129 129 0 0 1 18.93 -127.60M-6.33 -128.84A129 129 0 0 1 6.33 -128.84M-18.93 -127.60A129 129 0 0 1 -6.33 -128.84M-31.34 -125.13L-33.77 -134.83M-31.34 -125.13A129 129 0 0 1 -18.93 -127.60M-36.20 -144.53A149 149 0 0 1 -21.86 -147.39M-20.40 -137.50A139 139 0 0 1 -6.82 -138.83M-21.86 -147.39A149 149 0 0 1 -7.31 -148.82M-6.82 -138.83A139 139 0 0 1 6.82 -138.83M-7.31 -148.82A149 149 0 0 1 7.31 -148.82M6.82 -138.83A139 139 0 0 1 20.40 -137.50M7.31 -148.82A149 149 0 0 1 21.86 -147.39M20.40 -137.50A139 139 0 0 1 33.77 -134.83M21.86 -147.39A149 149 0 0 1 36.20 -144.53M-46.83 -130.87L-50.20 -140.29M-50.20 -140.29A149 149 0 0 1 -36.20 -144.53M-43.46 -121.46A129 129 0 0 1 -31.34 -125.13M-55.15 -116.61A129 129 0 0 1 -43.46 -121.46M-66.32 -110.65L-71.46 -119.22M-61.18 -102.07L-66.32 -110.65M-56.04 -93.49L-61.18 -102.07M-56.04 -93.49A109 109 0 0 1 -46.60 -98.53M-42.33 -89.49L-46.60 -98.53M-38.05 -80.46L-42.33 -89.49M-38.05 -80.46A89 89 0 0 1 -29.98 -83.80M-29.98 -83.80A89 89 0 0 1 -21.63 -86.33M-33.35 -93.21L-36.72 -102.63M-24.06 -96.03A99 99 0 0 1 -14.53 -97.93M-26.48 -105.73L-28.91 -115.43M-14.53 -97.93L-15.99 -107.82M-13.06 -88.04A89 89 0 0 1 -4.37 -88.89M-21.63 -86.33L-24.06 -96.03M-19.20 -76.63A79 79 0 0 1 -3.88 -78.90M-33.78 -71.42L-38.05 -80.46M-29.50 -62.38A69 69 0 0 1 -16.77 -66.93M-41.10 -55.42L-47.06 -63.45M-35.15 -47.39L-41.10 -55.42M-29.19 -39.36L-35.15 -47.39M-29.19 -39.36A49 49 0 0 1 -20.95 -44.30M-20.95 -44.30A49 49 0 0 1 -11.91 -47.53M-25.23 -53.34L-29.50 -62.38M-14.34 -57.23A59 59 0 0 1 -2.89 -58.93M-16.77 -66.93L-19.20 -76.63M-3.88 -78.90L-4.37 -88.89M4.37 -88.89L4.86 -98.88M13.06 -88.04A89 89 0 0 1 21.63 -86.33M21.63 -86.33A89 89 0 0 1 29.98 -83.80M14.53 -97.93L15.99 -107.82M14.53 -97.93A99 99 0 0 1 24.06 -96.03M5.35 -108.87L5.84 -118.86M4.86 -98.88A99 99 0 0 1 14.53 -97.93M-4.86 -98.88L-5.35 -108.87M-4.37 -88.89L-4.86 -98.88M-4.37 -88.89A89 89 0 0 1 4.37 -88.89M-5.35 -108.87L-5.84 -118.86M5.84 -118.86A119 119 0 0 1 17.46 -117.71M17.46 -117.71A119 119 0 0 1 28.91 -115.43M26.48 -105.73L28.91 -115.43M26.48 -105.73A109 109 0 0 1 36.72 -102.63M-17.46 -117.71A119 119 0 0 1 -5.84 -118.86M-28.91 -115.43A119 119 0 0 1 -17.46 -117.71M-36.72 -102.63L-40.09 -112.04M-36.72 -102.63A109 109 0 0 1 -26.48 -105.73M-50.88 -107.57L-55.15 -116.61M-50.88 -107.57A119 119 0 0 1 -40.09 -112.04M-2.89 -58.93L-3.39 -68.92M-2.89 -58.93A59 59 0 0 1 8.66 -58.36M7.19 -48.47L8.66 -58.36M7.19 -48.47A49 49 0 0 1 16.51 -46.14M16.51 -46.14A49 49 0 0 1 25.19 -42.03M13.14 -36.72A39 39 0 0 1 26.19 -28.90M-1.91 -38.95L-2.40 -48.94M-1.91 -38.95A39 39 0 0 1 13.14 -36.72M-11.91 -47.53L-14.34 -57.23M-16.67 -35.26L-20.95 -44.30M-12.40 -26.22L-16.67 -35.26M-12.40 -26.22A29 29 0 0 1 -1.42 -28.97M-1.42 -28.97A29 29 0 0 1 9.77 -27.30M-14.08 -12.76A19 19 0 0 1 -0.93 -18.98M-18.98 0.93A19 19 0 0 1 -14.08 -12.76M-12.76 14.08L-19.48 21.49M-12.76 14.08A19 19 0 0 1 -18.98 0.93M-19.48 21.49L-26.19 28.90M-26.22 12.40A29 29 0 0 1 -28.97 1.42M-28.97 1.42A29 29 0 0 1 -27.30 -9.77M-27.30 -9.77A29 29 0 0 1 -21.49 -19.48M-36.72 -13.14L-46.14 -16.51M-21.49 -19.48L-28.90 -26.19M-21.49 -19.48A29 29 0 0 1 -12.40 -26.22M-42.03 -25.19A49 49 0 0 1 -36.31 -32.91M-46.14 -16.51A49 49 0 0 1 -42.03 -25.19M-48.47 -7.19L-58.36 -8.66M-38.95 1.91L-48.94 2.40M-38.95 1.91A39 39 0 0 1 -36.72 -13.14M-48.94 2.40L-58.93 2.89M-58.93 2.89L-68.92 3.39M-68.92 3.39L-78.90 3.88M-78.90 3.88L-88.89 4.37M-68.25 -10.12L-78.14 -11.59M-58.36 -8.66L-68.25 -10.12M-58.36 -8.66A59 59 0 0 1 -55.55 -19.88M-55.55 -19.88A59 59 0 0 1 -50.61 -30.33M-64.97 -23.25L-74.38 -26.61M-50.61 -30.33L-59.18 -35.47M-50.61 -30.33A59 59 0 0 1 -43.72 -39.62M-43.72 -39.62A59 59 0 0 1 -35.15 -47.39M-51.13 -46.34L-58.54 -53.05M-58.54 -53.05L-65.94 -59.77M-47.06 -63.45A79 79 0 0 1 -33.78 -71.42M-53.02 -71.49A89 89 0 0 1 -45.76 -76.34M-59.77 -65.94L-66.48 -73.35M-59.77 -65.94A89 89 0 0 1 -53.02 -71.49M-66.48 -73.35L-73.20 -80.76M-73.20 -80.76L-79.92 -88.17M-88.17 -79.92L-95.58 -86.63M-88.17 -79.92A119 119 0 0 1 -79.92 -88.17M-95.58 -86.63L-102.99 -93.35M-110.40 -100.06A149 149 0 0 1 -100.06 -110.40M-100.06 -110.40A149 149 0 0 1 -88.76 -119.68M-86.63 -95.58L-93.35 -102.99M-86.63 -95.58A129 129 0 0 1 -76.85 -103.61M-82.80 -111.65L-88.76 -119.68M-88.76 -119.68A149 149 0 0 1 -76.60 -127.80M-71.46 -119.22A139 139 0 0 1 -59.43 -125.65M-76.60 -127.80A149 149 0 0 1 -63.71 -134.69M-59.43 -125.65A139 139 0 0 1 -46.83 -130.87M-63.71 -134.69A149 149 0 0 1 -50.20 -140.29M-70.89 -95.58L-76.85 -103.61M-64.93 -87.55L-70.89 -95.58M-58.97 -79.52L-64.93 -87.55M-58.97 -79.52A99 99 0 0 1 -50.90 -84.92M-50.90 -84.92A99 99 0 0 1 -42.33 -89.49M-111.65 -82.80L-119.68 -88.76M-119.68 -88.76A149 149 0 0 1 -110.40 -100.06M-103.61 -76.85A129 129 0 0 1 -95.58 -86.63M-110.65 -66.32A129 129 0 0 1 -103.61 -76.85M-116.61 -55.15A129 129 0 0 1 -110.65 -66.32M-121.46 -43.46A129 129 0 0 1 -116.61 -55.15M-125.13 -31.34L-134.83 -33.77M-115.43 -28.91L-125.13 -31.34M-115.43 -28.91A119 119 0 0 1 -112.04 -40.09M-102.63 -36.72L-112.04 -40.09M-93.21 -33.35A99 99 0 0 1 -89.49 -42.33M-96.03 -24.06L-105.73 -26.48M-86.33 -21.63A89 89 0 0 1 -83.80 -29.98M-88.04 -13.06A89 89 0 0 1 -86.33 -21.63M-88.89 -4.37A89 89 0 0 1 -88.04 -13.06M-88.89 4.37A89 89 0 0 1 -88.89 -4.37M-88.04 13.06L-97.93 14.53M-76.63 19.20A79 79 0 0 1 -78.90 3.88M-71.42 33.78L-80.46 38.05M-71.42 33.78A79 79 0 0 1 -76.63 19.20M-83.80 29.98L-93.21 33.35M-86.33 21.63A89 89 0 0 1 -88.04 13.06M-93.21 33.35L-102.63 36.72M-93.21 33.35A99 99 0 0 1 -96.03 24.06M-102.63 36.72L-112.04 40.09M-105.73 26.48A109 109 0 0 1 -107.82 15.99M-115.43 28.91L-125.13 31.34M-117.71 17.46A119 119 0 0 1 -118.86 5.84M-127.60 18.93L-137.50 20.40M-118.86 5.84L-128.84 6.33M-118.86 5.84A119 119 0 0 1 -118.86 -5.84M-118.86 -5.84A119 119 0 0 1 -117.71 -17.46M-128.84 -6.33L-138.83 -6.82M-148.82 -7.31A149 149 0 0 1 -147.39 -21.86M-138.83 6.82A139 139 0 0 1 -138.83 -6.82M-148.82 7.31A149 149 0 0 1 -148.82 -7.31M-137.50 20.40A139 139 0 0 1 -138.83 6.82M-147.39 21.86A149 149 0 0 1 -148.82 7.31M-134.83 33.77A139 139 0 0 1 -137.50 20.40M-144.53 36.20A149 149 0 0 1 -147.39 21.86M-130.87 46.83A139 139 0 0 1 -134.83 33.77M-140.29 50.20A149 149 0 0 1 -144.53 36.20M-125.65 59.43L-134.69 63.71M-134.69 63.71A149 149 0 0 1 -140.29 50.20M-116.61 55.15A129 129 0 0 1 -121.46 43.46M-110.65 66.32A129 129 0 0 1 -116.61 55.15M-103.61 76.85A129 129 0 0 1 -110.65 66.32M-95.58 86.63A129 129 0 0 1 -103.61 76.85M-86.63 95.58L-93.35 102.99M-86.63 95.58A129 129 0 0 1 -95.58 86.63M-100.06 110.40A149 149 0 0 1 -110.40 100.06M-102.99 93.35A139 139 0 0 1 -111.65 82.80M-110.40 100.06A149 149 0 0 1 -119.68 88.76M-111.65 82.80A139 139 0 0 1 -119.22 71.46M-119.68 88.76A149 149 0 0 1 -127.80 76.60M-119.22 71.46A139 139 0 0 1 -125.65 59.43M-127.80 76.60A149 149 0 0 1 -134.69 63.71M-82.80 111.65L-88.76 119.68M-88.76 119.68A149 149 0 0 1 -100.06 110.40M-76.85 103.61A129 129 0 0 1 -86.63 95.58M-66.32 110.65A129 129 0 0 1 -76.85 103.61M-55.15 116.61L-59.43 125.65M-55.15 116.61A129 129 0 0 1 -66.32 110.65M-63.71 134.69A149 149 0 0 1 -76.60 127.80M-50.20 140.29A149 149 0 0 1 -63.71 134.69M-43.46 121.46L-46.83 130.87M-40.09 112.04L-43.46 121.46M-40.09 112.04A119 119 0 0 1 -50.88 107.57M-46.60 98.53A109 109 0 0 1 -56.04 93.49M-56.04 93.49A109 109 0 0 1 -64.93 87.55M-64.93 87.55A109 109 0 0 1 -73.20 80.76M-79.92 88.17A119 119 0 0 1 -88.17 79.92M-88.17 79.92A119 119 0 0 1 -95.58 70.89M-95.58 70.89A119 119 0 0 1 -102.07 61.18M-93.49 56.04L-102.07 61.18M-93.49 56.04A109 109 0 0 1 -98.53 46.60M-107.57 50.88L-116.61 55.15M-112.04 40.09A119 119 0 0 1 -115.43 28.91M-121.46 43.46L-130.87 46.83M-125.13 31.34A129 129 0 0 1 -127.60 18.93M-89.49 42.33A99 99 0 0 1 -93.21 33.35M-84.92 50.90L-93.49 56.04M-76.34 45.76L-84.92 50.90M-63.45 47.06A79 79 0 0 1 -71.42 33.78M-53.05 58.54L-59.77 65.94M-46.34 51.13A69 69 0 0 1 -55.42 41.10M-35.47 59.18L-40.61 67.76M-30.33 50.61A59 59 0 0 1 -39.62 43.72M-19.88 55.55A59 59 0 0 1 -30.33 50.61M-8.66 58.36L-10.12 68.25M-7.19 48.47L-8.66 58.36M-7.19 48.47A49 49 0 0 1 -16.51 46.14M-13.14 36.72L-16.51 46.14M-26.19 28.90A39 39 0 0 1 -35.26 16.67M-39.36 29.19L-47.39 35.15M-44.30 20.95A49 49 0 0 1 -47.53 11.91M-53.34 25.23A59 59 0 0 1 -57.23 14.34M-47.39 35.15A59 59 0 0 1 -53.34 25.23M-39.62 43.72L-46.34 51.13M-32.91 36.31A49 49 0 0 1 -39.36 29.19M-25.19 42.03L-30.33 50.61M-25.19 42.03A49 49 0 0 1 -32.91 36.31M-55.42 41.10L-63.45 47.06M-62.38 29.50A69 69 0 0 1 -66.93 16.77M-66.93 16.77A69 69 0 0 1 -68.92 3.39M-35.26 16.67L-44.30 20.95M-35.26 16.67A39 39 0 0 1 -38.95 1.91M-9.77 27.30A29 29 0 0 1 -19.48 21.49M1.42 28.97L1.91 38.95M1.42 28.97A29 29 0 0 1 -9.77 27.30M16.67 35.26L20.95 44.30M16.67 35.26A39 39 0 0 1 1.91 38.95M20.95 44.30L25.23 53.34M25.23 53.34L29.50 62.38M11.91 47.53L14.34 57.23M11.91 47.53A49 49 0 0 1 2.40 48.94M2.40 48.94A49 49 0 0 1 -7.19 48.47M2.89 58.93L3.39 68.92M-10.12 68.25A69 69 0 0 1 -23.25 64.97M-23.25 64.97A69 69 0 0 1 -35.47 59.18M16.77 66.93A69 69 0 0 1 3.39 68.92M29.50 62.38A69 69 0 0 1 16.77 66.93M41.10 55.42L47.06 63.45M35.15 47.39A59 59 0 0 1 25.23 53.34M43.72 39.62L51.13 46.34M36.31 32.91L43.72 39.62M28.90 26.19A39 39 0 0 1 16.67 35.26M36.72 13.14L46.14 16.51M36.72 13.14A39 39 0 0 1 28.90 26.19M48.47 7.19L58.36 8.66M38.95 -1.91L48.94 -2.40M38.95 -1.91A39 39 0 0 1 36.72 13.14M47.53 -11.91A49 49 0 0 1 48.94 -2.40M44.30 -20.95A49 49 0 0 1 47.53 -11.91M39.36 -29.19L47.39 -35.15M26.19 -28.90L32.91 -36.31M19.48 -21.49L26.19 -28.90M19.48 -21.49A29 29 0 0 1 26.22 -12.40M12.76 -14.08L19.48 -21.49M12.76 -14.08A19 19 0 0 1 18.98 -0.93M18.98 -0.93A19 19 0 0 1 14.08 12.76M14.08 12.76A19 19 0 0 1 0.93 18.98M0.93 18.98A19 19 0 0 1 -12.76 14.08M12.40 26.22A29 29 0 0 1 1.42 28.97M27.30 9.77A29 29 0 0 1 21.49 19.48M28.97 -1.42L38.95 -1.91M28.97 -1.42A29 29 0 0 1 27.30 9.77M35.26 -16.67L44.30 -20.95M32.91 -36.31L39.62 -43.72M30.33 -50.61A59 59 0 0 1 39.62 -43.72M19.88 -55.55L23.25 -64.97M19.88 -55.55A59 59 0 0 1 30.33 -50.61M58.36 8.66L68.25 10.12M55.55 19.88A59 59 0 0 1 50.61 30.33M64.97 23.25L74.38 26.61M50.61 30.33L59.18 35.47M42.03 25.19L50.61 30.33M42.03 25.19A49 49 0 0 1 36.31 32.91M51.13 46.34A69 69 0 0 1 41.10 55.42M74.38 26.61L83.80 29.98M86.33 21.63L96.03 24.06M86.33 21.63A89 89 0 0 1 83.80 29.98M96.03 24.06L105.73 26.48M105.73 26.48L115.43 28.91M117.71 17.46A119 119 0 0 1 115.43 28.91M118.86 5.84L128.84 6.33M118.86 5.84A119 119 0 0 1 117.71 17.46M128.84 -6.33L138.83 -6.82M118.86 -5.84L128.84 -6.33M118.86 -5.84A119 119 0 0 1 118.86 5.84M127.60 18.93A129 129 0 0 1 125.13 31.34M125.13 31.34A129 129 0 0 1 121.46 43.46M102.63 36.72L112.04 40.09M93.21 33.35L102.63 36.72M93.21 33.35A99 99 0 0 1 89.49 42.33M89.49 42.33A99 99 0 0 1 84.92 50.90M98.53 46.60L107.57 50.88M107.57 50.88L116.61 55.15M93.49 56.04L102.07 61.18M84.92 50.90L93.49 56.04M76.34 45.76A89 89 0 0 1 71.49 53.02M80.46 38.05L89.49 42.33M80.46 38.05A89 89 0 0 1 76.34 45.76M29.19 39.36L35.15 47.39M-65.94 59.77L-73.35 66.48M-71.49 53.02A89 89 0 0 1 -76.34 45.76M-79.52 58.97L-87.55 64.93M-73.20 80.76L-79.92 88.17M-73.20 80.76A109 109 0 0 1 -80.76 73.20M-73.35 66.48L-80.76 73.20M-73.35 66.48A99 99 0 0 1 -79.52 58.97M-80.46 38.05A89 89 0 0 1 -83.80 29.98M-61.18 102.07L-66.32 110.65M-61.18 102.07A119 119 0 0 1 -70.89 95.58M-36.72 102.63L-40.09 112.04M-36.72 102.63A109 109 0 0 1 -46.60 98.53M-33.77 134.83L-36.20 144.53M-33.77 134.83A139 139 0 0 1 -46.83 130.87M-36.20 144.53A149 149 0 0 1 -50.20 140.29M-71.46 119.22A139 139 0 0 1 -82.80 111.65M-76.60 127.80A149 149 0 0 1 -88.76 119.68M-147.39 -21.86A149 149 0 0 1 -144.53 -36.20M-134.83 -33.77A139 139 0 0 1 -130.87 -46.83M-144.53 -36.20A149 149 0 0 1 -140.29 -50.20M-130.87 -46.83A139 139 0 0 1 -125.65 -59.43M-140.29 -50.20A149 149 0 0 1 -134.69 -63.71M-125.65 -59.43A139 139 0 0 1 -119.22 -71.46M-134.69 -63.71A149 149 0 0 1 -127.80 -76.60M-119.22 -71.46A139 139 0 0 1 -111.65 -82.80M-127.80 -76.60A149 149 0 0 1 -119.68 -88.76M-127.60 -18.93L-137.50 -20.40M-117.71 -17.46L-127.60 -18.93M-107.82 -15.99L-117.71 -17.46M-105.73 -26.48A109 109 0 0 1 -102.63 -36.72M-97.93 -14.53A99 99 0 0 1 -96.03 -24.06M-98.88 -4.86A99 99 0 0 1 -97.93 -14.53M-98.88 4.86A99 99 0 0 1 -98.88 -4.86M-97.93 14.53L-107.82 15.99M-97.93 14.53A99 99 0 0 1 -98.88 4.86M-107.82 15.99L-117.71 17.46M-108.87 5.35A109 109 0 0 1 -108.87 -5.35M-108.87 -5.35A109 109 0 0 1 -107.82 -15.99M-74.38 -26.61L-83.80 -29.98M-74.38 -26.61A79 79 0 0 1 -67.76 -40.61M-67.76 -40.61A79 79 0 0 1 -58.54 -53.05M-76.34 -45.76L-84.92 -50.90M-89.49 -42.33L-98.53 -46.60M-80.46 -38.05L-89.49 -42.33M-80.46 -38.05A89 89 0 0 1 -76.34 -45.76M-98.53 -46.60L-107.57 -50.88M-93.49 -56.04A109 109 0 0 1 -87.55 -64.93M-87.55 -64.93L-95.58 -70.89M-87.55 -64.93A109 109 0 0 1 -80.76 -73.20M-73.35 -66.48A99 99 0 0 1 -66.48 -73.35M-79.52 -58.97L-87.55 -64.93M-71.49 -53.02L-79.52 -58.97M-71.49 -53.02A89 89 0 0 1 -65.94 -59.77M-65.94 -59.77A89 89 0 0 1 -59.77 -65.94M-107.57 -50.88L-116.61 -55.15M-107.57 -50.88A119 119 0 0 1 -102.07 -61.18M40.61 -67.76A79 79 0 0 1 53.05 -58.54M140.29 -50.20A149 149 0 0 1 144.53 -36.20M121.46 -43.46L130.87 -46.83M112.04 -40.09A119 119 0 0 1 115.43 -28.91M107.57 -50.88L116.61 -55.15M98.53 -46.60L107.57 -50.88M98.53 -46.60A109 109 0 0 1 102.63 -36.72M93.21 -33.35L102.63 -36.72M83.80 -29.98A89 89 0 0 1 86.33 -21.63M80.46 -38.05L89.49 -42.33M71.42 -33.78L80.46 -38.05M71.42 -33.78A79 79 0 0 1 76.63 -19.20M89.49 -42.33L98.53 -46.60M125.13 -31.34A129 129 0 0 1 127.60 -18.93M134.83 -33.77L144.53 -36.20M144.53 -36.20A149 149 0 0 1 147.39 -21.86M-13.06 88.04A89 89 0 0 1 -21.63 86.33M-21.63 86.33A89 89 0 0 1 -29.98 83.80M-29.98 83.80A89 89 0 0 1 -38.05 80.46M-5.35 108.87L-5.84 118.86M-5.35 108.87A109 109 0 0 1 -15.99 107.82"/><path stroke="var(--wine)" stroke-width="2.5" d="M0 0L8.09 -22.60A24 24 0 0 1 12.34 -20.59L17.48 -29.16A34 34 0 0 0 4.99 -33.63L4.99 -33.63A34 34 0 0 0 -8.26 -32.98L-8.26 -32.98A34 34 0 0 0 -8.26 -32.98L-10.69 -42.68A44 44 0 0 1 -6.46 -43.52L-7.92 -53.42A54 54 0 0 1 2.65 -53.93L2.65 -53.93L2.16 -43.95A44 44 0 0 1 6.46 -43.52L6.46 -43.52A44 44 0 0 1 22.62 -37.74L22.62 -37.74A44 44 0 0 1 26.21 -35.34L32.17 -43.37A54 54 0 0 0 23.09 -48.82L23.09 -48.82A54 54 0 0 0 13.12 -52.38L13.12 -52.38A54 54 0 0 0 13.12 -52.38L15.55 -62.08A64 64 0 0 0 3.14 -63.92L3.14 -63.92A64 64 0 0 0 3.14 -63.92L3.63 -73.91A74 74 0 0 0 -10.86 -73.20L-10.86 -73.20L-9.39 -63.31A64 64 0 0 0 -9.39 -63.31L-9.39 -63.31A64 64 0 0 0 -21.56 -60.26L-21.56 -60.26L-18.19 -50.84A54 54 0 0 0 -18.19 -50.84L-18.19 -50.84A54 54 0 0 0 -27.76 -46.32L-27.76 -46.32A54 54 0 0 0 -27.76 -46.32L-32.90 -54.89A64 64 0 0 0 -32.90 -54.89L-38.04 -63.47A74 74 0 0 1 -24.93 -69.67L-24.93 -69.67A74 74 0 0 0 -24.93 -69.67L-28.30 -79.09A84 84 0 0 1 -12.33 -83.09L-12.33 -83.09A84 84 0 0 0 -16.39 -82.39L-18.34 -92.19A94 94 0 0 1 -9.21 -93.55L-9.21 -93.55A94 94 0 0 0 -9.21 -93.55L-10.19 -103.50A104 104 0 0 0 -10.19 -103.50L-11.17 -113.45A114 114 0 0 0 -22.24 -111.81L-22.24 -111.81L-20.29 -102.00A104 104 0 0 0 -20.29 -102.00L-20.29 -102.00A104 104 0 0 0 -30.19 -99.52L-30.19 -99.52L-27.29 -89.95A94 94 0 0 0 -27.29 -89.95L-27.29 -89.95A94 94 0 0 0 -35.97 -86.84L-35.97 -86.84A94 94 0 0 0 -35.97 -86.84L-39.80 -96.08A104 104 0 0 0 -39.80 -96.08L-43.63 -105.32A114 114 0 0 0 -53.74 -100.54L-53.74 -100.54A114 114 0 0 0 -53.74 -100.54L-58.45 -109.36A124 124 0 0 0 -58.45 -109.36L-63.17 -118.18A134 134 0 0 1 -51.28 -123.80L-51.28 -123.80A134 134 0 0 1 -38.90 -128.23L-38.90 -128.23A134 134 0 0 0 -38.90 -128.23L-41.80 -137.80A144 144 0 0 1 -28.09 -141.23L-28.09 -141.23L-26.14 -131.43A134 134 0 0 0 -26.14 -131.43L-26.14 -131.43A134 134 0 0 1 -13.13 -133.35L-13.13 -133.35A134 134 0 0 1 -0.00 -134.00L-0.00 -134.00A134 134 0 0 1 13.13 -133.35L13.13 -133.35A134 134 0 0 1 26.14 -131.43L26.14 -131.43A134 134 0 0 1 38.90 -128.23L38.90 -128.23A134 134 0 0 0 38.90 -128.23L41.80 -137.80A144 144 0 0 1 55.11 -133.04L55.11 -133.04A144 144 0 0 1 67.88 -127.00L67.88 -127.00L63.17 -118.18A134 134 0 0 0 63.17 -118.18L63.17 -118.18A134 134 0 0 0 51.28 -123.80L51.28 -123.80L47.45 -114.56A124 124 0 0 0 47.45 -114.56L47.45 -114.56L43.63 -105.32A114 114 0 0 0 43.63 -105.32L43.63 -105.32L39.80 -96.08A104 104 0 0 0 39.80 -96.08L39.80 -96.08L35.97 -86.84A94 94 0 0 0 35.97 -86.84L35.97 -86.84A94 94 0 0 1 44.31 -82.90L44.31 -82.90L39.60 -74.08A84 84 0 0 0 35.91 -75.94L35.91 -75.94A84 84 0 0 0 20.41 -81.48L20.41 -81.48L17.98 -71.78A74 74 0 0 0 17.98 -71.78L17.98 -71.78A74 74 0 0 1 31.64 -66.90L31.64 -66.90A74 74 0 0 1 44.08 -59.44L44.08 -59.44A74 74 0 0 1 54.83 -49.70L54.83 -49.70A74 74 0 0 0 54.83 -49.70L62.24 -56.41A84 84 0 0 1 64.93 -53.29L72.66 -59.63A94 94 0 0 0 66.47 -66.47L66.47 -66.47A94 94 0 0 0 59.63 -72.66L59.63 -72.66A94 94 0 0 0 52.22 -78.16L52.22 -78.16A94 94 0 0 0 52.22 -78.16L57.78 -86.47A104 104 0 0 1 65.98 -80.39L65.98 -80.39A104 104 0 0 0 65.98 -80.39L72.32 -88.12A114 114 0 0 0 72.32 -88.12L78.66 -95.85A124 124 0 0 1 87.68 -87.68L87.68 -87.68A124 124 0 0 0 87.68 -87.68L94.75 -94.75A134 134 0 0 0 85.01 -103.58L85.01 -103.58A134 134 0 0 0 85.01 -103.58L91.35 -111.31A144 144 0 0 1 101.82 -101.82L101.82 -101.82A144 144 0 0 1 111.31 -91.35L111.31 -91.35L103.58 -85.01A134 134 0 0 0 103.58 -85.01L103.58 -85.01A134 134 0 0 1 111.42 -74.45L111.42 -74.45A134 134 0 0 0 111.42 -74.45L119.73 -80.00A144 144 0 0 1 127.00 -67.88L127.00 -67.88A144 144 0 0 1 133.04 -55.11L133.04 -55.11L123.80 -51.28A134 134 0 0 0 123.80 -51.28L123.80 -51.28A134 134 0 0 0 118.18 -63.17L118.18 -63.17L109.36 -58.45A124 124 0 0 0 109.36 -58.45L109.36 -58.45L100.54 -53.74A114 114 0 0 0 100.54 -53.74L100.54 -53.74L91.72 -49.03A104 104 0 0 0 91.72 -49.03L91.72 -49.03L82.90 -44.31A94 94 0 0 0 82.90 -44.31L82.90 -44.31A94 94 0 0 0 78.16 -52.22L78.16 -52.22L69.84 -46.67A84 84 0 0 1 72.05 -43.18L72.05 -43.18L63.47 -38.04A74 74 0 0 0 63.47 -38.04L63.47 -38.04L54.89 -32.90A64 64 0 0 0 54.89 -32.90L54.89 -32.90A64 64 0 0 1 60.26 -21.56L60.26 -21.56A64 64 0 0 0 60.26 -21.56L69.67 -24.93A74 74 0 0 1 73.20 -10.86L73.20 -10.86L63.31 -9.39A64 64 0 0 0 63.31 -9.39L63.31 -9.39A64 64 0 0 1 63.92 3.14L63.92 3.14A64 64 0 0 0 63.92 3.14L73.91 3.63A74 74 0 0 1 71.78 17.98L71.78 17.98A74 74 0 0 0 71.78 17.98L81.48 20.41A84 84 0 0 0 82.39 16.39L92.19 18.34A94 94 0 0 0 93.55 9.21L93.55 9.21A94 94 0 0 0 94.00 0.00L94.00 0.00L84.00 0.00A84 84 0 0 1 83.90 4.12L83.90 4.12A84 84 0 0 0 83.09 -12.33L83.09 -12.33A84 84 0 0 1 83.60 -8.23L93.55 -9.21A94 94 0 0 0 92.19 -18.34L92.19 -18.34A94 94 0 0 0 92.19 -18.34L102.00 -20.29A104 104 0 0 1 103.50 -10.19L103.50 -10.19A104 104 0 0 1 104.00 -0.00L104.00 0.00A104 104 0 0 1 103.50 10.19L103.50 10.19A104 104 0 0 1 102.00 20.29L102.00 20.29A104 104 0 0 0 102.00 20.29L111.81 22.24A114 114 0 0 0 113.45 11.17L113.45 11.17A114 114 0 0 0 114.00 0.00L114.00 0.00A114 114 0 0 0 113.45 -11.17L113.45 -11.17A114 114 0 0 0 111.81 -22.24L111.81 -22.24A114 114 0 0 0 111.81 -22.24L121.62 -24.19A124 124 0 0 1 123.40 -12.15L123.40 -12.15A124 124 0 0 0 123.40 -12.15L133.35 -13.13A134 134 0 0 0 133.35 -13.13L143.31 -14.11A144 144 0 0 1 144.00 -0.00L144.00 0.00A144 144 0 0 1 143.31 14.11L143.31 14.11A144 144 0 0 1 141.23 28.09L141.23 28.09A144 144 0 0 1 137.80 41.80L137.80 41.80A144 144 0 0 1 133.04 55.11L133.04 55.11L123.80 51.28A134 134 0 0 0 123.80 51.28L123.80 51.28A134 134 0 0 1 118.18 63.17L118.18 63.17A134 134 0 0 1 111.42 74.45L111.42 74.45A134 134 0 0 1 103.58 85.01L103.58 85.01A134 134 0 0 1 94.75 94.75L94.75 94.75L87.68 87.68A124 124 0 0 0 87.68 87.68L87.68 87.68A124 124 0 0 0 95.85 78.66L95.85 78.66L88.12 72.32A114 114 0 0 0 88.12 72.32L88.12 72.32L80.39 65.98A104 104 0 0 0 80.39 65.98L80.39 65.98L72.66 59.63A94 94 0 0 0 72.66 59.63L72.66 59.63L64.93 53.29A84 84 0 0 0 67.47 50.04L67.47 50.04A84 84 0 0 1 56.41 62.24L56.41 62.24A84 84 0 0 1 53.29 64.93L59.63 72.66A94 94 0 0 1 52.22 78.16L52.22 78.16L46.67 69.84A84 84 0 0 1 43.18 72.05L43.18 72.05A84 84 0 0 1 28.30 79.09L28.30 79.09A84 84 0 0 0 32.15 77.61L35.97 86.84A94 94 0 0 1 27.29 89.95L27.29 89.95A94 94 0 0 1 18.34 92.19L18.34 92.19L16.39 82.39A84 84 0 0 1 12.33 83.09L12.33 83.09A84 84 0 0 1 8.23 83.60L9.21 93.55A94 94 0 0 1 0.00 94.00L0.00 94.00A94 94 0 0 1 -9.21 93.55L-9.21 93.55L-8.23 83.60A84 84 0 0 0 -4.12 83.90L-4.12 83.90A84 84 0 0 1 -20.41 81.48L-20.41 81.48A84 84 0 0 1 -35.91 75.94L-35.91 75.94A84 84 0 0 1 -39.60 74.08L-44.31 82.90A94 94 0 0 1 -52.22 78.16L-52.22 78.16L-46.67 69.84A84 84 0 0 1 -50.04 67.47L-50.04 67.47A84 84 0 0 1 -53.29 64.93L-59.63 72.66A94 94 0 0 1 -66.47 66.47L-66.47 66.47A94 94 0 0 0 -66.47 66.47L-73.54 73.54A104 104 0 0 0 -65.98 80.39L-65.98 80.39A104 104 0 0 0 -57.78 86.47L-57.78 86.47A104 104 0 0 0 -49.03 91.72L-49.03 91.72A104 104 0 0 0 -39.80 96.08L-39.80 96.08A104 104 0 0 0 -30.19 99.52L-30.19 99.52A104 104 0 0 0 -30.19 99.52L-33.09 109.09A114 114 0 0 0 -22.24 111.81L-22.24 111.81L-20.29 102.00A104 104 0 0 0 -20.29 102.00L-20.29 102.00A104 104 0 0 0 -10.19 103.50L-10.19 103.50A104 104 0 0 0 0.00 104.00L0.00 104.00A104 104 0 0 0 10.19 103.50L10.19 103.50A104 104 0 0 0 10.19 103.50L11.17 113.45A114 114 0 0 1 0.00 114.00L0.00 114.00A114 114 0 0 0 0.00 114.00L0.00 124.00A124 124 0 0 1 -12.15 123.40L-12.15 123.40A124 124 0 0 1 -24.19 121.62L-24.19 121.62A124 124 0 0 1 -36.00 118.66L-36.00 118.66A124 124 0 0 0 -36.00 118.66L-38.90 128.23A134 134 0 0 0 -26.14 131.43L-26.14 131.43A134 134 0 0 0 -26.14 131.43L-28.09 141.23A144 144 0 0 0 -14.11 143.31L-14.11 143.31A144 144 0 0 0 0.00 144.00L0.00 144.00L0 164"/><circle r="7" fill="var(--wine)"/><circle cy="163" r="4" fill="var(--wine)"/></svg></section>`;
+}
+function options(id,labels,base=0,manual=false){
+  return '<div class="choices">'+labels.map((text,i)=>{
+    const value=base+i, selected=state.responses[id]===value;
+    return `<button type="button" class="${manual?'stmt-card':'scale-btn'}${selected?' selected':''}" data-item="${id}" data-value="${value}" aria-pressed="${selected}"><span>${esc(text)}</span></button>`;
+  }).join('')+'</div>';
+}
+function question(s){
+  let title='',body='',answers='';
+  const it=s.item;
+    if(s.type==='pps'){
+      title='Which statement is most accurate?';
+      body='<p><i>'+esc(PPS_INSTRUCTION_MAIN)+'</i></p>';
+      answers=options(it.id,it.statements.map(x=>x.t),0,true);
+    }else if(s.type==='npi'){
+      title='Which statement is most accurate for you?';
+      body='<p><i>You may feel that both, or neither statement describes you well, but pick the one that comes closest compared to the other.</i></p>';
+      answers=options(it.id,[it.a,it.b]);
+    }else{
+      title=it.text;
+      answers=options(it.id,s.anchors,s.base);
+    }
+  return `<section class="question ${s.type}${s.scale?' '+s.scale:''}"><h1>${esc(title)}</h1>${body}${answers}
+    <div class="error-msg" role="alert" id="itemError"></div>
+    <div class="nav"><button id="btnBack">Back</button><button id="btnNext">Continue</button></div></section>`;
+}
+// Split at word boundaries, minimising the difference between line widths.
+function balancedLines(widths, count, available) {
+  const n=widths.length;
+  const ideal=widths[0][n]/count;
+  let previous=[{cost:0, ends:[]}];
+  for(let line=1;line<=count;line++){
+    const next=[];
+    for(let end=line;end<=n-count+line;end++){
+      for(let start=end-1;start>=line-1;start--){
+        const width=widths[start][end];
+        if(width>available)break;
+        if(!previous[start])continue;
+        const cost=previous[start].cost+(width-ideal)**2;
+        if(!next[end]||cost<next[end].cost)
+          next[end]={cost,ends:previous[start].ends.concat(end)};
+      }
+    }
+    previous=next;
+  }
+  return previous[n]?.ends;
+}
+
+function unifyStmtWrap(){
+  const labels=Array.from(document.querySelectorAll('.question.pps .choices button > span'));
+  if(!labels.length)return;
+  // Measure the actual rendered type, without the radio control or button padding.
+  for(const label of labels){
+    label.textContent=label.dataset.original ??= label.textContent;
+    label.style.whiteSpace='nowrap';
+  }
+  const available=Math.min(...labels.map(label=>label.getBoundingClientRect().width));
+  const range=document.createRange();
+  const rows=labels.map(label=>{
+    const words=Array.from(label.textContent.matchAll(/\S+/g));
+    const widths=words.map((word,i)=>{
+      const row=[];
+      range.setStart(label.firstChild,word.index);
+      for(let j=i;j<words.length;j++){
+        range.setEnd(label.firstChild,words[j].index+words[j][0].length);
+        row[j+1]=range.getBoundingClientRect().width;
+      }
+      return row;
+    });
+    return {label,words,widths};
+  });
+  for(const label of labels)label.style.whiteSpace='';
+  // The longest response determines the minimum line count for the entire set.
+  const longest=Math.max(...rows.map(r=>r.widths[0][r.words.length]));
+  if(!available||longest<=available)return;
+  for(let count=Math.ceil(longest/available);count<=Math.max(...rows.map(r=>r.words.length));count++){
+    const breaks=rows.map(r=>balancedLines(r.widths,Math.min(count,r.words.length),available));
+    if(breaks.some(b=>!b))continue;
+    rows.forEach(({label,words},i)=>{
+      const parts=[];
+      let start=0;
+      for(const end of breaks[i]){
+        if(start)parts.push(document.createElement('br'));
+        parts.push(words.slice(start,end).map(w=>w[0]).join(' '));
+        start=end;
+      }
+      label.replaceChildren(...parts);
+    });
+    return;
+  }
+}
+// Measure after the PPS line breaks have been applied. Keep navigation in normal flow.
+function layoutQuestion(){
+  const choices=document.querySelector('.question .choices');
+  if(!choices)return;
+  if(SCREENS[state.currentPage].type==='pps')unifyStmtWrap();
+  const section=choices.closest('.question');
+  section.style.marginTop='0px';
+  const rect=choices.getBoundingClientRect();
+  const midpoint=rect.top+window.scrollY+rect.height/2;
+  const shift=Math.max(0,window.innerHeight/2-midpoint);
+  section.style.marginTop=shift+'px';
+}
+window.addEventListener('resize',layoutQuestion);
+if(document.fonts)document.fonts.addEventListener('loadingdone',layoutQuestion);
 
 function render(){
-  var app=document.getElementById('app');
-  var idx=state.currentPage;var s=SCREENS[idx];var html='';
-  document.body.classList.remove('on-results');
-  if(s.type==='welcome')html=renderWelcome();
-  else if(s.type==='dilemma')html=renderDilemma(s.d);
-  else if(s.type==='likert')html=renderLikert(s);
-  else if(s.type==='pps')html=renderPPSItem(s.item);
-  else if(s.type==='npi')html=renderNPIItem(s.item);
-  else if(s.type==='instructions')html=renderInstructions(s);
-  else if(s.type==='demographics')html=renderDemographics();
-  else if(s.type==='thankyou')html=renderThankYou();
-  readTimerStart(); // stops any running reading timer, starts one if this is the welcome / instructions screen
-  app.innerHTML=html;attachListeners();
-  if(s.type==='pps')setTimeout(unifyStmtWrap,0);
-  if(s.type==='pps')setTimeout(fitPPSInstruction,0);
-  if(s.type==='thankyou'){clearProgress();} // stays on the thank-you page (no automatic redirect)
-  // Start each new screen at the top, but never re-snap afterwards — a delayed
-  // reset would fight the user while they scroll toward the answers/button.
+  const app=document.getElementById('app'), s=SCREENS[state.currentPage];
+  readTimerStart();
+  app.className=s.type;
+  app.innerHTML=header(s)+(s.type==='welcome'?welcome():
+    s.type==='demographics'?renderDemographics():
+    s.type==='thankyou'?`<section class="thanks"><h1>Thank you for participating.</h1><p>Your respondent ID is <strong id="responseId">${esc(state.respondentId)}</strong></p></section>`:question(s));
+  layoutQuestion();
+  attachListeners();
+  if(s.type==='thankyou')clearProgress();
+  app.focus({preventScroll:true});
   window.scrollTo(0,0);
   saveProgress();
 }
-
-function fitPPSInstruction(){
-  var pin=document.getElementById('ppsInstrPin');if(!pin)return;
-  pin.classList.remove('in-flow');
-  var hdr=document.querySelector('.progress-container');
-  var limit=hdr?hdr.getBoundingClientRect().bottom+8:8;
-  if(pin.getBoundingClientRect().top<limit)pin.classList.add('in-flow');
-}
-window.addEventListener('resize',function(){var s=SCREENS[state.currentPage];if(s&&s.type==='pps')fitPPSInstruction();});
-
-function renderWelcome(){
-  return '<div class="hero">'
-    +'<h1 class="hero-puzzle">A Murder Puzzle</h1>'
-    +'<div class="hero-card">'
-    +'<p class="hero-sub">This study examines the link between personality and how people respond to moral dilemmas.</p>'
-    +'<p class="hero-sub" style="margin-top:0.6rem;font-size:.95rem">You\u2019ll be presented with 3 moral dilemmas. After each dilemma you will take a short, validated personality scale. There are no right or wrong answers \u2014 please just answer honestly.</p>'
-    +'<p class="hero-sub" style="margin-top:0.7rem"><strong>All responses are anonymous.</strong></p>'
-    +'<p class="hero-sub" style="margin-top:0.5rem;font-size:.85rem;opacity:.85">If on desktop, you can press <strong>Enter</strong> to move to the next question.</p>'
-    +'</div>'
-    +'<button class="btn-hero" id="btnStart">Begin</button>'
-    +'</div>';
-}
-
-function renderDilemma(d){
-  var sel=state.responses[d.id];
-  var cards='';
-  d.options.forEach(function(opt,i){
-    var c=(sel===i)?' selected':'';
-    cards+='<div class="stmt-card'+c+'" data-item="'+d.id+'" data-value="'+i+'" role="button" tabindex="0" aria-pressed="'+(sel===i?'true':'false')+'">'
-      +'<div class="stmt-indicator" aria-hidden="true"><svg class="stmt-check" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-8.5"/></svg></div>'
-      +'<div class="stmt-text">'+esc(opt)+'</div></div>';
-  });
-  var scenario=esc(d.scenario).replace(/\n/g,'<br>');
-  var html='<div class="dilemma-screen">';
-  html+=progressBar(state.currentPage);
-  html+='<div class="dilemma-body">';
-  html+='<div class="dilemma-title">'+esc(d.title)+'</div>';
-  html+='<div class="dilemma-scenario">'+scenario+'</div>';
-  html+='<div class="dilemma-prompt" id="dilemmaPrompt">What should Dr. Tess do?</div>';
-  html+='<div class="stmt-stack">'+cards+'</div>';
-  html+='</div>';
-  html+=navRow();
-  html+='</div>';
-  return html;
-}
-
-function renderLikert(s){
-  var item=s.item,anchors=s.anchors,base=s.base||0,sel=state.responses[item.id];
-  var btns='';
-  anchors.forEach(function(lbl,i){
-    var v=base+i;
-    var c=(sel===v)?' selected':'';
-    btns+='<div class="scale-btn'+c+'" data-item="'+item.id+'" data-value="'+v+'" role="button" tabindex="0" aria-pressed="'+(sel===v?'true':'false')+'"><span class="scale-lbl">'+esc(lbl)+'</span></div>';
-  });
-  var html='<div class="survey-shell">';
-  html+=progressBar(state.currentPage);
-  html+='<div class="item-area '+slideClass()+'"><div class="item-center">';
-  html+='<div class="item-float-top"><div class="error-msg" id="itemError">Please choose an option before continuing.</div></div>';
-  html+='<div class="item-anchor"><div class="item-question">'+esc(item.text)+'</div><div class="scale-wrap likert">'+btns+'</div></div>';
-  html+='</div></div>';
-  html+=navRow();
-  html+='</div>';
-  return html;
-}
-
-function renderPPSItem(item){
-  var sel=state.responses[item.id];
-  var cards='';
-  item.statements.forEach(function(st){
-    var c=(sel===st.v)?' selected':'';
-    cards+='<div class="stmt-card'+c+'" data-item="'+item.id+'" data-value="'+st.v+'" role="button" tabindex="0" aria-pressed="'+(sel===st.v?'true':'false')+'">'
-      +'<div class="stmt-indicator" aria-hidden="true"><svg class="stmt-check" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-8.5"/></svg></div>'
-      +'<div class="stmt-text">'+esc(st.t)+'</div></div>';
-  });
-  var isFirst=(state.currentPage===FIRST_PPS);
-  var instrHtml=isFirst?'<div class="pps-instruction">'+esc(PPS_INSTRUCTION_MAIN)+'</div>':'';
-  var noteHtml=item.note?'<div class="item-note">'+esc(item.note)+'</div>':'';
-  var html='<div class="survey-shell">';
-  html+=progressBar(state.currentPage);
-  html+='<div class="item-area '+slideClass()+'"><div class="item-center">';
-  html+='<div class="item-float-top"><div class="error-msg" id="itemError">Please choose a statement before continuing.</div>'+noteHtml+'</div>';
-  // Instruction is pinned above the options (out of flow) so the first item's options sit in the same place as every other item
-  html+='<div class="stmt-anchor">'+(instrHtml?'<div class="pps-instr-pin" id="ppsInstrPin">'+instrHtml+'</div>':'')+'<div class="stmt-stack">'+cards+'</div></div>';
-  html+='</div></div>';
-  html+=navRow();
-  html+='</div>';
-  return html;
-}
-
-function renderNPIItem(item){
-  // Forced choice: stored as 0 = A, 1 = B
-  var sel=state.responses[item.id];
-  var btns='';
-  [item.a,item.b].forEach(function(txt,i){
-    var c=(sel===i)?' selected':'';
-    btns+='<div class="scale-btn'+c+'" data-item="'+item.id+'" data-value="'+i+'" role="button" tabindex="0" aria-pressed="'+(sel===i?'true':'false')+'"><span class="scale-lbl">'+esc(txt)+'</span></div>';
-  });
-  var html='<div class="survey-shell">';
-  html+=progressBar(state.currentPage);
-  html+='<div class="item-area '+slideClass()+'"><div class="item-center">';
-  html+='<div class="item-float-top"><div class="error-msg" id="itemError">Please choose a statement before continuing.</div></div>';
-  html+='<div class="item-anchor"><div class="scale-wrap likert npi-wrap">'+btns+'</div></div>';
-  html+='</div></div>';
-  html+=navRow();
-  html+='</div>';
-  return html;
-}
-
-function renderInstructions(s){
-  var html='<div class="survey-shell">';
-  html+=progressBar(state.currentPage);
-  html+='<div class="item-area '+slideClass()+'"><div class="item-center">';
-  var pts='';(s.points||[]).forEach(function(t){pts+='<li>'+esc(t)+'</li>';});
-  html+='<div class="instr-plain"><p class="instr-text">'+esc(s.text)+'</p>'+(pts?'<ul class="instr-list">'+pts+'</ul>':'')+'</div>';
-  html+='</div></div>';
-  html+=navRow();
-  html+='</div>';
-  return html;
-}
-
 function renderDemographics(){
   var countries=['Afghanistan','Albania','Algeria','Andorra','Angola','Antigua and Barbuda','Argentina','Armenia','Australia','Austria','Azerbaijan','Bahamas','Bahrain','Bangladesh','Barbados','Belarus','Belgium','Belize','Benin','Bhutan','Bolivia','Bosnia and Herzegovina','Botswana','Brazil','Brunei','Bulgaria','Burkina Faso','Burundi','Cabo Verde','Cambodia','Cameroon','Canada','Central African Republic','Chad','Chile','China','Colombia','Comoros','Congo (DRC)','Congo (Republic)','Costa Rica','Croatia','Cuba','Cyprus','Czech Republic','Denmark','Djibouti','Dominica','Dominican Republic','Ecuador','Egypt','El Salvador','Equatorial Guinea','Eritrea','Estonia','Eswatini','Ethiopia','Fiji','Finland','France','Gabon','Gambia','Georgia','Germany','Ghana','Greece','Grenada','Guatemala','Guinea','Guinea-Bissau','Guyana','Haiti','Honduras','Hungary','Iceland','India','Indonesia','Iran','Iraq','Ireland','Israel','Italy','Ivory Coast','Jamaica','Japan','Jordan','Kazakhstan','Kenya','Kiribati','Kosovo','Kuwait','Kyrgyzstan','Laos','Latvia','Lebanon','Lesotho','Liberia','Libya','Liechtenstein','Lithuania','Luxembourg','Madagascar','Malawi','Malaysia','Maldives','Mali','Malta','Marshall Islands','Mauritania','Mauritius','Mexico','Micronesia','Moldova','Monaco','Mongolia','Montenegro','Morocco','Mozambique','Myanmar','Namibia','Nauru','Nepal','Netherlands','New Zealand','Nicaragua','Niger','Nigeria','North Korea','North Macedonia','Norway','Oman','Pakistan','Palau','Palestine','Panama','Papua New Guinea','Paraguay','Peru','Philippines','Poland','Portugal','Qatar','Romania','Russia','Rwanda','Saint Kitts and Nevis','Saint Lucia','Saint Vincent and the Grenadines','Samoa','San Marino','Sao Tome and Principe','Saudi Arabia','Senegal','Serbia','Seychelles','Sierra Leone','Singapore','Slovakia','Slovenia','Solomon Islands','Somalia','South Africa','South Korea','South Sudan','Spain','Sri Lanka','Sudan','Suriname','Sweden','Switzerland','Syria','Taiwan','Tajikistan','Tanzania','Thailand','Timor-Leste','Togo','Tonga','Trinidad and Tobago','Tunisia','Turkey','Turkmenistan','Tuvalu','Uganda','Ukraine','United Arab Emirates','United Kingdom','United States','Uruguay','Uzbekistan','Vanuatu','Vatican City','Venezuela','Vietnam','Yemen','Zambia','Zimbabwe'];
   var csel=state.demoFields.country||'';
   var opts='<option value=""'+(csel===''?' selected':'')+'>Select your country\u2026</option>';
   countries.forEach(function(c){opts+='<option value="'+c+'"'+(csel===c?' selected':'')+'>'+c+'</option>'});
   var ynA=state.demoYN.accurate,ynC=state.demoYN.consent;
-  function ynBtn(grp,val){var cur=(grp==='accurate'?ynA:ynC);var on=(cur===val)?' selected':'';return '<button type="button" class="yn-btn'+on+'" data-yn="'+grp+'" data-val="'+val+'">'+(val==='YES'?'Yes':'No')+'</button>';}
+  function ynBtn(grp,val){var cur=(grp==='accurate'?ynA:ynC);var on=(cur===val)?' selected':'';return '<button type="button" class="yn-btn'+on+'" aria-pressed="'+(cur===val)+'" data-yn="'+grp+'" data-val="'+val+'">'+(val==='YES'?'Yes':'No')+'</button>';}
   var html='<div class="demo-screen"><div class="demo-card">';
-  html+='<h2>Almost done!</h2>';
-  html+='<p class="demo-sub">Just a couple of quick details before you finish.</p>';
-  html+='<div class="demo-error" id="demoError"></div>';
-  html+='<div class="demo-field"><label>Age</label><input type="number" id="demoAge" min="13" max="120" placeholder="Enter your age" value="'+esc(state.demoFields.age||'')+'"></div>';
+  html+='<h2>Final details</h2>';
+  html+='<p class="demo-sub">Complete all five fields to finish the study.</p>';
+  html+='<div class="demo-error" role="alert" id="demoError"></div>';
+  html+='<div class="demo-field"><label for="demoAge">Age</label><input type="number" id="demoAge" min="13" max="120" placeholder="Enter your age" value="'+esc(state.demoFields.age||'')+'"></div>';
   var gsel=state.demoFields.gender||'';var genders=['Male','Female','Non-binary','Other','Prefer not to say'];var gopts='<option value=""'+(gsel===''?' selected':'')+'>Select your gender\u2026</option>';genders.forEach(function(g){gopts+='<option value="'+g+'"'+(gsel===g?' selected':'')+'>'+g+'</option>'});
-  html+='<div class="demo-field"><label>Gender</label><select id="demoGender">'+gopts+'</select></div>';
-  html+='<div class="demo-field"><label>Country</label><select id="demoCountry">'+opts+'</select></div>';
+  html+='<div class="demo-field"><label for="demoGender">Gender</label><select id="demoGender">'+gopts+'</select></div>';
+  html+='<div class="demo-field"><label for="demoCountry">Country</label><select id="demoCountry">'+opts+'</select></div>';
   html+='<div class="demo-field"><label>Were your answers accurate?</label><div class="yn-row">'+ynBtn('accurate','YES')+ynBtn('accurate','NO')+'</div></div>';
   html+='<div class="demo-field"><label>Do you consent to your responses being used for this study?</label><div class="yn-row">'+ynBtn('consent','YES')+ynBtn('consent','NO')+'</div></div>';
-  html+='<button class="demo-submit" id="btnDemoSubmit">Submit</button>';
-  html+='<button type="button" class="demo-back" id="btnBack">Back</button>';
+  html+='<div class="nav"><button class="demo-submit" id="btnDemoSubmit">Submit</button>';
+  html+='<button type="button" class="demo-back" id="btnBack">Back</button></div>';
   html+='</div></div>';
   return html;
 }
 
-function renderThankYou(){
-  return '<div class="thankyou-screen"><div class="thankyou-card">'
-    +'<div class="thankyou-check">\u2713</div>'
-    +'<h1>Thank you for participating!</h1>'
-    +'<div class="thankyou-id">Your Respondent ID<span id="responseId">'+esc(state.respondentId)+'</span></div>'
-    +'</div></div>';
-}
-
-/* ---- Wrap-unity helper for the 5-statement PPS cards (all sizes) ---- */
-function unifyStmtWrap(){
-  var stack=document.querySelector('.stmt-stack');
-  if(!stack)return;
-  var texts=stack.querySelectorAll('.stmt-text');
-  if(texts.length<2)return;
-  for(var i=0;i<texts.length;i++){texts[i].style.maxWidth=''}
-  var firstStyle=window.getComputedStyle(texts[0]);
-  var probe=document.createElement('span');
-  probe.style.cssText='position:absolute;top:-9999px;left:-9999px;visibility:hidden;white-space:nowrap;display:inline-block';
-  probe.style.fontFamily=firstStyle.fontFamily;probe.style.fontSize=firstStyle.fontSize;probe.style.fontWeight=firstStyle.fontWeight;probe.style.letterSpacing=firstStyle.letterSpacing;
-  document.body.appendChild(probe);
-  var widths=[];
-  for(var jj=0;jj<texts.length;jj++){probe.textContent=texts[jj].textContent;widths.push(probe.offsetWidth);}
-  document.body.removeChild(probe);
-  var available=texts[0].clientWidth;
-  if(!available)return;
-  var longest=Math.max.apply(null,widths);
-  if(longest<=available)return;
-  var targetLines=Math.ceil(longest/available);
-  var wprobe=document.createElement('span');
-  wprobe.style.cssText='position:absolute;top:-9999px;left:-9999px;visibility:hidden;display:inline-block;white-space:normal;text-wrap:balance';
-  wprobe.style.fontFamily=firstStyle.fontFamily;wprobe.style.fontSize=firstStyle.fontSize;wprobe.style.fontWeight=firstStyle.fontWeight;wprobe.style.lineHeight=firstStyle.lineHeight;wprobe.style.letterSpacing=firstStyle.letterSpacing;
-  document.body.appendChild(wprobe);
-  var lineHeight=parseFloat(firstStyle.lineHeight)||(parseFloat(firstStyle.fontSize)*1.5);
-  function maxLinesAt(w){var ml=0;for(var ii=0;ii<texts.length;ii++){wprobe.style.maxWidth=w+'px';wprobe.textContent=texts[ii].textContent;var lines=Math.round(wprobe.offsetHeight/lineHeight);if(lines>ml)ml=lines;}return ml;}
-  var lo=Math.ceil(longest/targetLines);var hi=available;var best=hi;
-  if(maxLinesAt(hi)>targetLines){targetLines=maxLinesAt(hi);}
-  while(lo<hi){var mid=(lo+hi)>>1;if(mid<=0)break;if(maxLinesAt(mid)<=targetLines){hi=mid;best=mid}else{lo=mid+1}}
-  document.body.removeChild(wprobe);
-  var uniform=Math.min(best,available);
-  for(var m=0;m<texts.length;m++){texts[m].style.maxWidth=uniform+'px'}
-}
-window.addEventListener('resize',function(){var s=SCREENS[state.currentPage];if(s&&s.type==='pps')unifyStmtWrap();});
-
 // ---- Navigation ----
 // Per-item time accumulates across visits (going back to an item adds to its time rather than replacing it)
 function recordPageTime(){var st=state.pageStartTimes[state.currentPage];if(st)state.pageTimes[state.currentPage]=Math.round(((state.pageTimes[state.currentPage]||0)+(Date.now()-st)/1000)*10)/10;state.pageStartTimes[state.currentPage]=Date.now();}
-function showItemError(msg){var err=document.getElementById('itemError');if(err){err.textContent=msg;err.classList.add('visible');}}
+function showItemError(msg){var err=document.getElementById('itemError');if(err){err.textContent=msg;err.classList.add('visible');err.scrollIntoView({block:'nearest'});}}
 
 function currentResponseId(s){
-  if(s.type==='dilemma')return s.d.id;
   if(s.type==='likert'||s.type==='pps'||s.type==='npi')return s.item.id;
   return null;
 }
@@ -1060,8 +546,7 @@ function goNext(){
   var idx=state.currentPage;var s=SCREENS[idx];
   var rid=currentResponseId(s);
   if(rid!==null && state.responses[rid]===undefined){
-    if(s.type==='dilemma'){var dp=document.getElementById('dilemmaPrompt');if(dp)dp.classList.add('error-state');}
-    else showItemError((s.type==='pps'||s.type==='npi')?'Please choose a statement before continuing.':'Please choose an option before continuing.');
+    showItemError((s.type==='pps'||s.type==='npi')?'Please choose a statement before continuing.':'Please choose an option before continuing.');
     return;
   }
   if(!state.startTime)state.startTime=Date.now();
@@ -1082,10 +567,6 @@ function goBack(){
   render();
 }
 
-// Auto-advance (NPI + LSRP): move to the next item immediately on selection
-function scheduleAdvance(){goNext();}
-
-var CLICK_LOCK_MS=500,clickLockUntil=0;
 function attachListeners(){
   var bs=document.getElementById('btnStart');
   if(bs)bs.addEventListener('click',function(){goNext();});
@@ -1109,7 +590,12 @@ function attachListeners(){
     btn.addEventListener('click',function(){
       var grp=btn.getAttribute('data-yn'),val=btn.getAttribute('data-val');
       state.demoYN[grp]=val;
-      document.querySelectorAll('.yn-btn[data-yn="'+grp+'"]').forEach(function(o){o.classList.toggle('selected',o===btn);});
+      document.querySelectorAll('.yn-btn').forEach(function(option){
+        if(option.dataset.yn!==grp)return;
+        const checked=option.dataset.val===val;
+        option.classList.toggle('selected',checked);
+        option.setAttribute('aria-pressed',String(checked));
+      });
       saveProgress();
       var e=document.getElementById('demoError');if(e)e.classList.remove('visible');
     });
@@ -1118,12 +604,7 @@ function attachListeners(){
   // selectable option cards / likert buttons
   document.querySelectorAll('.scale-btn, .stmt-card').forEach(function(opt){
     opt.addEventListener('click',function(){
-      // Ignore taps for 0.5s after an auto-advancing selection so a double-tap can't also answer the next item
-      if(Date.now()<clickLockUntil)return;
       var itemId=opt.dataset.item,value=parseInt(opt.dataset.value);
-      var autoAdv=!!(SCREENS[state.currentPage]&&SCREENS[state.currentPage].auto);
-      if(autoAdv)clickLockUntil=Date.now()+CLICK_LOCK_MS;
-      if(state.responses[itemId]===value&&autoAdv){scheduleAdvance();return;}
       if(state.responses[itemId]===value){
         delete state.responses[itemId];
         opt.classList.remove('selected');
@@ -1138,14 +619,13 @@ function attachListeners(){
       });
       opt.classList.add('selected');
       if(opt.hasAttribute('aria-pressed'))opt.setAttribute('aria-pressed','true');
-      var err=document.getElementById('itemError');if(err)err.classList.remove('visible');var dp=document.getElementById('dilemmaPrompt');if(dp)dp.classList.remove('error-state');
+      var err=document.getElementById('itemError');if(err)err.classList.remove('visible');
       saveProgress();
       // Prevent mobile browser from auto-scrolling the selected element into view
       if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
-      if(autoAdv)scheduleAdvance();
     });
     opt.addEventListener('keydown',function(e){
-      if(e.key===' '){e.preventDefault();e.stopPropagation();opt.click();}
+      if(e.key===' '||e.key==='Enter'){e.preventDefault();e.stopPropagation();opt.click();}
     });
     // Prevent mobile browser from auto-scrolling the card into view on tap
     opt.addEventListener('touchend',function(){try{if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();}catch(e){}},{passive:true});
@@ -1157,7 +637,7 @@ function attachListeners(){
 // current question has not been answered. Back always works.
 (function(){
   var sx=0,sy=0,st=0,tracking=false;
-  var SWIPE_TYPES={dilemma:1,likert:1,pps:1,npi:1,instructions:1};
+  var SWIPE_TYPES={likert:1,pps:1,npi:1};
   function canSwipe(){var s=SCREENS[state.currentPage];if(window.visualViewport&&window.visualViewport.scale>1.01)return false;return !!(s&&SWIPE_TYPES[s.type]);}
   document.addEventListener('touchstart',function(e){
     if(e.touches.length!==1){tracking=false;return;}
@@ -1172,7 +652,7 @@ function attachListeners(){
     if(adx<60)return;            // not far enough to count as a swipe
     if(adx<ady*1.5)return;       // too vertical — likely a scroll, ignore
     if(dt>800)return;            // too slow to be an intentional swipe
-    if(dx<0)goNext();            // swipe left  -> forward (gated by answer)
+    if(dx<0){if(SCREENS[state.currentPage].type!=='likert')goNext();}            // swipe left  -> forward (gated by answer)
     else goBack();               // swipe right -> back
   },{passive:true});
 })();
@@ -1190,16 +670,16 @@ function submitToSheet(payload,callback){
 }
 
 function buildPayload(demos){
-  var p={};
+  var p={Notes:''};
   // Times are Los Angeles local time (PST/PDT)
   p.StartDate=fmtLA(state.startTime);
   p.EndDate=fmtLA(state.endTime);
+  p.homescreentime=Math.round((state.homeMs||0)/100)/10;
+  p.NPIinstructiontime=''; // retained for legacy spreadsheets
   p.respondent_id=state.respondentId;
   p.section='complete';
   var tt=(state.endTime&&state.startTime)?Math.round((state.endTime-state.startTime-(state.pausedMs||0))/100)/10:0;
   p.total_time_seconds=tt;
-  p.homescreentime=Math.round((state.homeMs||0)/100)/10;
-  p.NPIinstructiontime=Math.round((state.npiInstrMs||0)/100)/10;
   p.ip_address=state.ipData.ip||'';
   p.ip_country=state.ipData.country||'';
   p.ip_city=state.ipData.city||'';
@@ -1211,8 +691,6 @@ function buildPayload(demos){
   p.demo_country=demos?demos.country||'':'';
   p.demo_accurate=demos?demos.accurate||'':'';
   p.demo_consent=demos?demos.consent||'':'';
-  // Moral dilemmas (recorded option index 0/1)
-  DILEMMAS.forEach(function(d){p[d.id]=state.responses[d.id]!==undefined?state.responses[d.id]:'';});
   // Scale 1: NPI-16 (forced choice) — each item scored 1 = narcissistic response, 0 = non-narcissistic; total = sum (0-16)
   var npiTotal=0,npiDone=0;
   NPI_ITEMS.forEach(function(it){
@@ -1221,25 +699,10 @@ function buildPayload(demos){
     else p[it.id]='';
   });
   p.NPI_total=(npiDone===NPI_ITEMS.length)?npiTotal:'';
-  // Scale 2: PPS grouped by factor, test order within factor (0-4)
-  ['INT','AFF','LIF'].forEach(function(f){
-    S1_ITEMS.forEach(function(it){if(it.factor===f)p[it.id]=state.responses[it.id]!==undefined?state.responses[it.id]:'';});
-  });
-  // Scale 3: LSRP grouped by factor, numbered order within factor (1-4, raw — reverse-keyed items not recoded)
-  ['Egocentric','Callous','Antisocial','Validity'].forEach(function(f){
-    LSRP_ITEMS.filter(function(it){return it.factor===f;}).sort(function(a,b){return a.order-b.order;})
-      .forEach(function(it){p[it.id]=state.responses[it.id]!==undefined?state.responses[it.id]:'';});
-  });
-  // Scale 4: Triarchic items grouped by factor, numbered order within factor (BOLD/MEAN/DIS 0-3, VALIDZANZIBAR 1-4; raw — reverse-keyed items not recoded)
-  ['Boldness','Meanness','Disinhibition','Validity'].forEach(function(f){
-    TRI_ITEMS.filter(function(it){return it.factor===f;}).sort(function(a,b){return a.order-b.order;})
-      .forEach(function(it){p[it.id]=state.responses[it.id]!==undefined?state.responses[it.id]:'';});
-  });
-  // Per-item time columns, in overall test order
-  ANSWERABLE.forEach(function(si){
-    var s=SCREENS[si];var id=(s.type==='dilemma')?s.d.id:s.item.id;
-    p['Time'+id]=state.pageTimes[si]||0;
-  });
+  // Response columns follow CELLS-Ordered.csv. Timings follow the displayed test.
+  const responseColumns=["PPSInterpersonal1manipulationnaturally", "PPSInterpersonal2bullshitartist", "PPSInterpersonal3charmonandoff", "PPSInterpersonal4falsepersona", "PPSInterpersonal5talkmyway", "PPSInterpersonal6outsmartoutclass", "PPSInterpersonal7getothersdowant", "PPSInterpersonal8winningsmile", "PPSInterpersonal9cheekygetaway", "PPSInterpersonal10intellectualcircles", "PPSInterpersonal11turnonthecharm", "PPSInterpersonal12cleverschemes", "PPSInterpersonal13tellabiglie", "PPSInterpersonal14manipulatoratheart", "PPSAffective1coldunemotional", "PPSAffective2lackremorse", "PPSAffective3friendpain", "PPSAffective4shallowfeelings", "PPSAffective5guiltfree", "PPSAffective6welfareregisters", "PPSAffective7notsorry", "PPSAffective8lackempathy", "PPSAffective9personalresponsibility", "PPSAffective10badthingsstrangers", "PPSAffective11othersfeelings", "PPSAffective12acceptresponsibility", "PPSAffective13localdeath", "PPSLifestyle1disregardtasks", "PPSLifestyle2rashdecisions", "PPSLifestyle3irresponsibly", "PPSLifestyle4disregardconsequences", "PPSLifestyle5payownway", "PPSLifestyle6immediatepleasures", "PPSLifestyle7unreliable", "PPSLifestyle8disregardobligations", "PPSLifestyle9longtermgoals", "PPSLifestyle10livingoffothers", "PPSLifestyle11wilduninhibited", "PPSLifestyle12disregardrules", "LSRPEgocentric1Justifiedanything", "LSRPEgocentric2Survivaloffittest", "LSRPEgocentric3Enjoymanipulating", "LSRPEgocentric4Moneymostimportant", "LSRPEgocentric5Tellwhattheywanttohear", "LSRPEgocentric6Whatsrightgetaway", "LSRPEgocentric7Rippedoffdeserveit", "LSRPEgocentric8Lookingoutformyself", "LSRPEgocentric9Admirecleverscam", "LSRPEgocentric10Goodies", "LSRPEgocentric11Bottomline", "LSRPCallous1Feelbademotionalpain", "LSRPCallous2Nothurtothers", "LSRPCallous3Emotionalatfunerals", "LSRPCallous4Upsetothersexpense", "LSRPCallous5Cheatingnotjustifiable", "LSRPCallous6Crysadmovies", "LSRPCallous7Notthinkfeelings", "LSRPCallous8Wouldntlie", "LSRPCallous9Feelbaddowrong", "LSRPCallous10Feelsadmyself", "LSRPCallous11Warmperson", "LSRPCallous12Notemotional", "LSRPAntisocial1Dontfollowrules", "LSRPAntisocial2Oftenbored", "LSRPAntisocial3Sametrouble", "LSRPAntisocial4Beforethinking", "LSRPAntisocial5Shoutingmatches", "LSRPAntisocial6Planningthingsout", "LSRPAntisocial7Troubledoesntbother", "LSRPAntisocial8Blowingtop", "LSRPAntisocial9Cantkeepoutoftrouble", "LSRPAntisocial10Loseinterest", "LSRPAntisocial11Considerconsequences", "LSRPAntisocial12Rebel", "LSRPAntisocial13Dontplanahead", "BOLD1", "BOLD2", "BOLD3", "BOLD4", "BOLD5", "MEAN1", "MEAN2", "MEAN3", "MEAN4", "MEAN5", "DIS1", "DIS2", "DIS3", "DIS4", "DIS5", "VALID1PPSHORSE", "VALID2PPSCEMENT", "VALID3MORSECODE", "VALID5ZANZIBAR"];
+  for(const id of responseColumns)p[id]=state.responses[id]??'';
+  for(const i of ANSWERABLE)p['Time'+SCREENS[i].item.id]=state.pageTimes[i]??0;
   p.auth_token=generateToken(state.respondentId);
   return p;
 }
@@ -1252,6 +715,7 @@ function autofillDemo(){
 }
 
 function submitFinal(){
+  if(document.getElementById('submitting').classList.contains('visible'))return;
   var ageEl=document.getElementById('demoAge');
   var genderEl=document.getElementById('demoGender');
   var countryEl=document.getElementById('demoCountry');
@@ -1287,7 +751,6 @@ function submitFinal(){
 }
 
 // ---- Keyboard ----
-// "+" : auto-answer current item with 0 and advance (test shortcut).
 // Enter : activate the primary button on the current screen.
 document.addEventListener('keydown',function(e){
   if(e.ctrlKey||e.metaKey||e.altKey)return;
@@ -1301,15 +764,15 @@ document.addEventListener('keydown',function(e){
 
 // ---- Silent progress saving (survives reloads, app backgrounding, and iOS tab eviction) ----
 // Stored locally on this device only; cleared automatically once the survey is submitted.
-var SAVE_KEY='pps_progress_v15';
+var SAVE_KEY='pps_progress_v18';
 var SAVE_TTL=12*60*60*1000; // forget abandoned sessions after 12h
 function saveProgress(){
   try{
     var sc=SCREENS[state.currentPage];
     if(!sc||sc.type==='thankyou')return;       // never persist the finished state
-    if(state.currentPage<=0)return;            // nothing meaningful to save yet
+    if(state.currentPage<=0){clearProgress();return;}
     localStorage.setItem(SAVE_KEY,JSON.stringify({
-      t:Date.now(), currentPage:state.currentPage, responses:state.responses,
+      orderedTags:true, lsrpHorseRemoved:true, t:Date.now(), currentPage:state.currentPage, responses:state.responses,
       demoYN:state.demoYN, demoFields:state.demoFields, startTime:state.startTime,
       endTime:state.endTime, homeMs:state.homeMs, npiInstrMs:state.npiInstrMs, pausedMs:state.pausedMs, pauseStart:state.pauseStart, pageTimes:state.pageTimes, pageStartTimes:state.pageStartTimes,
       respondentId:state.respondentId
@@ -1322,9 +785,25 @@ function restoreProgress(){
     var raw=localStorage.getItem(SAVE_KEY); if(!raw)return false;
     var b=JSON.parse(raw); if(!b||typeof b.currentPage!=='number')return false;
     if(SAVE_TTL&&b.t&&(Date.now()-b.t)>SAVE_TTL){clearProgress();return false;}
+    if(!b.lsrpHorseRemoved){
+      // Align older saved sessions with the removal of the LSRP horse item.
+      const removedPage=87;
+      if(b.currentPage>removedPage)b.currentPage--;
+      if(Array.isArray(b.pageTimes))b.pageTimes.splice(removedPage,1);
+      if(Array.isArray(b.pageStartTimes))b.pageStartTimes.splice(removedPage,1);
+      if(b.responses){
+        delete b.responses.VALID4ADULTHORSE;
+        delete b.responses.VALIDADULTHORSE;
+      }
+    }
     if(b.currentPage<=0||b.currentPage>=THANKYOU_INDEX){clearProgress();return false;}
     state.currentPage=b.currentPage;
     state.responses=b.responses||{};
+    if(!b.orderedTags){
+      // Translate saved answers in one pass so shifted BOLD numbers do not collide.
+      const renamed={"PPSInterpersonal4charmonandoff": "PPSInterpersonal3charmonandoff", "PPSInterpersonal3bullshitartist": "PPSInterpersonal2bullshitartist", "PPSInterpersonal11intellectualcircles": "PPSInterpersonal10intellectualcircles", "VALIDPPSHORSE": "VALID1PPSHORSE", "PPSLifestyle11livingoffothers": "PPSLifestyle10livingoffothers", "PPSInterpersonal5falsepersona": "PPSInterpersonal4falsepersona", "PPSInterpersonal6talkmyway": "PPSInterpersonal5talkmyway", "PPSInterpersonal12turnonthecharm": "PPSInterpersonal11turnonthecharm", "VALIDPPSCEMENT": "VALID2PPSCEMENT", "PPSInterpersonal13cleverschemes": "PPSInterpersonal12cleverschemes", "PPSInterpersonal7outsmartoutclass": "PPSInterpersonal6outsmartoutclass", "PPSInterpersonal8getothersdowant": "PPSInterpersonal7getothersdowant", "PPSInterpersonal9winningsmile": "PPSInterpersonal8winningsmile", "PPSInterpersonal10cheekygetaway": "PPSInterpersonal9cheekygetaway", "PPSLifestyle12wilduninhibited": "PPSLifestyle11wilduninhibited", "PPSInterpersonal14tellabiglie": "PPSInterpersonal13tellabiglie", "PPSLifestyle13disregardrules": "PPSLifestyle12disregardrules", "PPSInterpersonal15manipulatoratheart": "PPSInterpersonal14manipulatoratheart", "VALIDZANZIBAR": "VALID5ZANZIBAR", "BOLD4": "BOLD3", "BOLD5": "BOLD4", "BOLD6": "BOLD5"};
+      state.responses=Object.fromEntries(Object.entries(state.responses).map(([k,v])=>[renamed[k]||k,v]));
+    }
     state.demoYN=b.demoYN||{accurate:null,consent:null};
     state.demoFields=b.demoFields||{age:'',gender:'',country:''};
     state.startTime=b.startTime||null;
